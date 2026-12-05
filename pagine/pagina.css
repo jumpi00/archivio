@@ -152,19 +152,30 @@ html:not(.owner) .back { display: none; }
 .arch-cancel { font: inherit; font-size: 13px; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .arch-start { flex-wrap: wrap; }
 
-/* pagine/lingua.js: footer con la scelta della lingua */
-footer.lingua { margin-top: 48px; padding-top: 14px; border-top: 1.5px solid var(--ink); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; font-size: 13px; }
-.lingua-label { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink2); }
-footer.lingua nav { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
-footer.lingua b { font-weight: 500; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
-footer.lingua a { color: var(--ink2); text-decoration: none; }
-footer.lingua a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
-.lingua-more { font: inherit; font-size: 13px; color: var(--ink2); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-#gtranslate { flex-basis: 100%; }
-#gtranslate small { display: block; color: var(--ink2); margin-bottom: 6px; }
-#gtranslate select { font: inherit; font-size: 13px; padding: 6px 8px; border: 1.5px solid var(--ink); border-radius: 8px; background: var(--panel); color: var(--ink); }
-#gtranslate .goog-logo-link, #gtranslate .goog-te-gadget > span { display: none; }
-#gtranslate .goog-te-gadget { font-size: 0; color: transparent; }
+/* pagine/lingua.js: pulsante lingua (IT ▾) nel footer, con menu a tendina / pannello su telefono */
+footer.lingua { position: relative; margin-top: 48px; padding-top: 14px; border-top: 1.5px solid var(--ink); }
+.lingua-btn { display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 10px 0 11px; font: inherit; font-size: 13px; font-weight: 500; color: var(--ink); background: var(--panel); border: 1.5px solid var(--ink); border-radius: 999px; cursor: pointer; }
+.lingua-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.lingua-btn .chev { width: 15px; height: 15px; }
+.lingua-btn.busy span { opacity: .4; }
+.lingua-popup { position: absolute; left: 0; bottom: calc(100% - 4px); top: auto; margin: 0; width: 260px; padding: 10px; border: 1.5px solid var(--ink); border-radius: 12px; background: var(--bg); color: var(--ink); font: inherit; box-shadow: 0 6px 24px rgba(17,17,17,.12); }
+.lp-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.lp-list button { width: 100%; height: 38px; font: inherit; font-size: 13px; font-weight: 500; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.lp-list button:hover { border-color: var(--ink); }
+.lp-list button[aria-current] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.lp-note { margin: 12px 2px 8px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 11px; line-height: 1.45; color: var(--ink2); }
+@media (max-width: 600px) {
+  .lingua-popup:modal { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: 100%; max-width: none; max-height: 80vh; overflow-y: auto; padding: 18px 16px calc(18px + env(safe-area-inset-bottom)); border: 0; border-top: 1.5px solid var(--ink); border-radius: 16px 16px 0 0; box-shadow: none; }
+  .lingua-popup::backdrop { background: rgba(17,17,17,.35); }
+  .lp-list { grid-template-columns: repeat(5, 1fr); }
+  .lp-list button { height: 44px; font-size: 14px; }
+}
+
+/* Google Translate: il suo menu resta nascosto, e niente barra in cima */
+#gtranslate { position: absolute; left: -9999px; top: 0; }
+body > .skiptranslate, iframe.skiptranslate, .goog-te-banner-frame, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+body { top: 0 !important; }
+font[style*="background-color"] { background: none !important; box-shadow: none !important; }
 
 /* Stampa (pulsante in condividi.js): solo la ricetta, con porzioni e versione scelte */
 @media print {
