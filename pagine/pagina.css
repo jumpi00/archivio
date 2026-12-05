@@ -152,13 +152,27 @@ html:not(.owner) .back { display: none; }
 .arch-cancel { font: inherit; font-size: 13px; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .arch-start { flex-wrap: wrap; }
 
+/* pagine/lingua.js: footer con la scelta della lingua */
+footer.lingua { margin-top: 48px; padding-top: 14px; border-top: 1.5px solid var(--ink); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; font-size: 13px; }
+.lingua-label { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink2); }
+footer.lingua nav { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
+footer.lingua b { font-weight: 500; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+footer.lingua a { color: var(--ink2); text-decoration: none; }
+footer.lingua a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.lingua-more { font: inherit; font-size: 13px; color: var(--ink2); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+#gtranslate { flex-basis: 100%; }
+#gtranslate small { display: block; color: var(--ink2); margin-bottom: 6px; }
+#gtranslate select { font: inherit; font-size: 13px; padding: 6px 8px; border: 1.5px solid var(--ink); border-radius: 8px; background: var(--panel); color: var(--ink); }
+#gtranslate .goog-logo-link, #gtranslate .goog-te-gadget > span { display: none; }
+#gtranslate .goog-te-gadget { font-size: 0; color: transparent; }
+
 /* Stampa (pulsante in condividi.js): solo la ricetta, con porzioni e versione scelte */
 @media print {
   @page { margin: 14mm; }
   :root { --bg: #fff; --panel: #fff; }
   body { font-size: 11pt; line-height: 1.5; }
   .page { max-width: none; padding: 0; }
-  .back, .links, .spesa-reset, .stepper button, .versioni button:not(.active), #commenti, .archivia, .tags, h2:has(+ .tags), ul.ingredients.check input { display: none !important; }
+  .back, .links, .spesa-reset, .stepper button, .versioni button:not(.active), #commenti, .archivia, footer.lingua, .tags, h2:has(+ .tags), ul.ingredients.check input { display: none !important; }
   figure.hero { break-inside: avoid; }
   figure.hero img { max-height: 6cm; width: auto; max-width: 100%; }
   .stepper, .versioni { border: 0; background: none; }

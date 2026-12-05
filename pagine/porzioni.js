@@ -31,7 +31,7 @@
     const nums = el.dataset.q.split("-").map(q => +q * f);
     if (one === "g" || one === "ml") {
       const r = v => {
-        if (v < 10) return String(Math.max(0.1, Math.round(v * 10) / 10)).replace(".", ",");  // es. lievito 0,8 g
+        if (v < 10) return String(Math.max(0.1, Math.round(v * 10) / 10)).replace(".", document.documentElement.lang === "en" ? "." : ",");  // es. lievito 0,8 g
         const step = precise || v < 50 ? 1 : v < 200 ? 5 : 10;
         return Math.round(v / step) * step;
       };

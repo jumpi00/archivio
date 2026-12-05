@@ -5,7 +5,7 @@
   Le liste già interattive (class="check", es. il burfi) vengono lasciate stare.
 */
 (() => {
-  const key = "hub.spesa." + location.pathname;
+  const key = "hub.spesa." + location.pathname.replace(/\.(en|es)\.html$/, ".html"); // stesse spunte in tutte le lingue
   const load = () => { try { return new Set(JSON.parse(localStorage.getItem(key)) || []); } catch { return new Set(); } };
   const save = s => { try { s.size ? localStorage.setItem(key, JSON.stringify([...s])) : localStorage.removeItem(key); } catch {} };
 
@@ -41,7 +41,7 @@
   const reset = document.createElement("button");
   reset.type = "button";
   reset.className = "spesa-reset";
-  reset.textContent = "Togli tutte le spunte";
+  reset.textContent = (window.t || (d => d.it))({ it: "Togli tutte le spunte", en: "Clear all ticks", es: "Quitar todas las marcas" });
   reset.hidden = !done.size;
   reset.addEventListener("click", () => {
     done.clear();

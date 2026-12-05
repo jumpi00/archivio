@@ -17,6 +17,8 @@
   if (owner) document.documentElement.classList.add("owner");
 
   document.addEventListener("DOMContentLoaded", () => {
+    const tr = window.t || (d => d.it);
+    const SHARE = tr({ it: "Condividi", en: "Share", es: "Compartir" });
     const header = document.querySelector(".page > header");
     if (!header) return;
     let links = header.querySelector(".links");
@@ -24,12 +26,12 @@
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "share";
-    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span>Condividi</span>';
+    btn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span>${SHARE}</span>`;
     const label = btn.querySelector("span");
     const print = document.createElement("button");
     print.type = "button";
     print.className = "share print";
-    print.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg><span>Stampa</span>';
+    print.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg><span>${tr({ it: "Stampa", en: "Print", es: "Imprimir" })}</span>`;
     print.addEventListener("click", () => window.print());
     links.append(btn, print);
 
@@ -42,11 +44,11 @@
       }
       try {
         await navigator.clipboard.writeText(url);
-        label.textContent = "Link copiato";
+        label.textContent = tr({ it: "Link copiato", en: "Link copied", es: "Enlace copiado" });
       } catch {
-        prompt("Copia il link:", url);
+        prompt(tr({ it: "Copia il link:", en: "Copy the link:", es: "Copia el enlace:" }), url);
       }
-      setTimeout(() => label.textContent = "Condividi", 2000);
+      setTimeout(() => label.textContent = SHARE, 2000);
     });
   });
 })();
