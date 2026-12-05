@@ -1,0 +1,100 @@
+@en
+5	<title>Massimo's (Simo's) pan pizza — Archivio</title>
+11	<a class="back" href="../../index.html#voce=pizza-teglia-simo">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Massimo's (Simo's) pan pizza</h1>
+15	<p class="sub">Cousin Massimo's (Simo's) recipe, scaled down from 5 kg of flour to one home baking pan. 80% type 0 flour and 20% semolina, 70% hydration, with water and ice.</p>
+18	<span class="field-label">Rise</span>
+20	<button type="button" data-v="corta">Short<small>2–4 hours</small></button>
+21	<button type="button" data-v="lunga">Long, in the fridge<small>24–48 hours</small></button>
+25	<div><dt>Pans</dt><dd data-porzioni>1</dd></div>
+26	<div><dt>Pan</dt><dd>~30×40 cm</dd></div>
+27	<div><dt>Hydration</dt><dd>70%</dd></div>
+28	<div><dt>Time</dt><dd><span data-ver="corta">~3 hours</span><span data-ver="lunga">24–48 hours</span></dd></div>
+31	<h2>Ingredients</h2>
+34	<li><span>Type 0 flour</span>{1}</li>
+35	<li><span>Re-milled durum semolina</span>{1}</li>
+36	<li data-ver="corta"><span>Fresh yeast</span><span>{1} for ~2 h · {2} for 3–4 h</span></li>
+37	<li data-ver="lunga"><span>Fresh yeast</span><span>{1} for 24 h · {2} for 48 h</span></li>
+38	<li data-ver="corta"><span>Room-temperature water (first part)</span>{1}</li>
+39	<li data-ver="corta"><span>Room-temperature water (second part)</span>{1}</li>
+40	<li data-ver="lunga"><span>Cold water (first part)</span>{1}</li>
+41	<li data-ver="lunga"><span>Ice (first part)</span>{1}</li>
+42	<li data-ver="lunga"><span>Cold water (second part)</span>{1}</li>
+43	<li data-ver="lunga"><span>Ice (second part)</span>{1}</li>
+44	<li><span>Salt</span>{1}</li>
+45	<li><span>Extra virgin olive oil</span>{1}</li>
+47	<p class="group">Finished dough: about {1}. Water and ice in total: {2}.</p>
+49	<h2>Method</h2>
+51	<li><span><b>First part</b>In a bowl put {1} of type 0 flour, {2} of semolina and the yeast. Straight away add <span data-ver="lunga">{3} of cold water and {4} of ice</span><span data-ver="corta">{5} of room-temperature water</span> and knead until the water is absorbed.</span></li>
+52	<li><span><b>Second part</b>Dissolve {1} of salt in <span data-ver="lunga">{2} of water with {3} of ice</span><span data-ver="corta">{4} of water</span> and add it a little at a time, waiting for it to be absorbed.</span></li>
+53	<li><span><b>Oil last</b>Add {1} of oil and knead until the dough is smooth and comes away from the bowl.</span></li>
+55	<li data-ver="corta"><span><b>First rise</b>Cover the bowl and leave to rise for 1 hour 30.</span></li>
+56	<li data-ver="corta" class="key"><span><b>Shaping a ball</b>Bring the edges into the centre, as if closing a handkerchief, and form a ball. Leave it to rest for 30 minutes.</span></li>
+57	<li data-ver="corta"><span><b>Stretching</b>Stretch the dough in the oiled pan and leave it to rise there for 45–60 minutes.</span></li>
+59	<li data-ver="lunga"><span><b>An hour out</b>Leave the dough at room temperature for 1 hour.</span></li>
+60	<li data-ver="lunga" class="key"><span><b>Ball and fridge</b>Bring the edges into the centre, as if closing a handkerchief, and form a ball. Put it in a covered container in the fridge for 24–48 hours.</span></li>
+61	<li data-ver="lunga"><span><b>Out of the fridge</b>Take it out 2–3 hours before stretching, until it's no longer cold.</span></li>
+62	<li data-ver="lunga"><span><b>Stretching</b>Stretch the dough in the oiled pan and leave it to rise there for 45–60 minutes.</span></li>
+64	<li><span><b>Oven</b>We still have to ask Massimo for his oven temperature and baking times.</span></li>
+68	<h2>If you have no ice</h2>
+70	<p>Use the same total weight of water ({1}), but ice-cold: put it in the fridge the night before, or 20–30 minutes in the freezer. The ice is only there to stop the dough warming up while you work it, so ice-cold water works too.</p>
+74	<h2>Notes</h2>
+76	<p>The yeast is fresh yeast. With dry yeast use a third of the amount.</p>
+77	<p data-ver="lunga">Yeast under 1 g: without a precision scale, dissolve 2 g of yeast in 20 g of water (taken from the recipe's water). Every 10 g of this water holds 1 g of yeast: for 0.8 g use 8 g, for 1 g use 10 g.</p>
+78	<p>The times assume a kitchen at 22–24 °C: if it's colder, allow a bit longer. The dough is ready to stretch when it has roughly doubled and a fingertip dent springs back slowly. Watch the dough more than the clock.</p>
+79	<p>Only the yeast and the water temperature change between the two versions. Flour, salt and oil stay the same.</p>
+80	<p>Massimo gave the quantities and the order of the ingredients. The two rises are worked out from his quantities; his baking and timings are still to be asked.</p>
+83	<h2>Tags</h2>
+84	<div class="tags"><span class="tag">Pizza</span><span class="tag">Leavened</span><span class="tag">Oven</span><span class="tag">Family</span></div>
+88	<p class="source">Cousin Massimo's (Simo's) recipe, scaled down to one home baking pan. Translated from Italian.</p>
+@es
+5	<title>Pizza en bandeja de Massimo (Simo) — Archivio</title>
+11	<a class="back" href="../../index.html#voce=pizza-teglia-simo">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Pizza en bandeja de Massimo (Simo)</h1>
+15	<p class="sub">La receta del primo Massimo (Simo), reducida de 5 kg de harina a una bandeja de horno de casa. 80% harina 0 y 20% sémola, hidratación al 70%, con agua y hielo.</p>
+18	<span class="field-label">Fermentación</span>
+20	<button type="button" data-v="corta">Corta<small>2–4 horas</small></button>
+21	<button type="button" data-v="lunga">Larga en nevera<small>24–48 horas</small></button>
+25	<div><dt>Bandejas</dt><dd data-porzioni>1</dd></div>
+26	<div><dt>Bandeja</dt><dd>~30×40 cm</dd></div>
+27	<div><dt>Hidratación</dt><dd>70%</dd></div>
+28	<div><dt>Tiempo</dt><dd><span data-ver="corta">~3 horas</span><span data-ver="lunga">24–48 horas</span></dd></div>
+31	<h2>Ingredientes</h2>
+34	<li><span>Harina 0</span>{1}</li>
+35	<li><span>Sémola de trigo duro remolida</span>{1}</li>
+36	<li data-ver="corta"><span>Levadura fresca</span><span>{1} para ~2 h · {2} para 3–4 h</span></li>
+37	<li data-ver="lunga"><span>Levadura fresca</span><span>{1} para 24 h · {2} para 48 h</span></li>
+38	<li data-ver="corta"><span>Agua a temperatura ambiente (primera parte)</span>{1}</li>
+39	<li data-ver="corta"><span>Agua a temperatura ambiente (segunda parte)</span>{1}</li>
+40	<li data-ver="lunga"><span>Agua fría (primera parte)</span>{1}</li>
+41	<li data-ver="lunga"><span>Hielo (primera parte)</span>{1}</li>
+42	<li data-ver="lunga"><span>Agua fría (segunda parte)</span>{1}</li>
+43	<li data-ver="lunga"><span>Hielo (segunda parte)</span>{1}</li>
+44	<li><span>Sal</span>{1}</li>
+45	<li><span>Aceite de oliva virgen extra</span>{1}</li>
+47	<p class="group">Masa terminada: unos {1}. Agua y hielo en total: {2}.</p>
+49	<h2>Preparación</h2>
+51	<li><span><b>Primera parte</b>En un bol pon {1} de harina 0, {2} de sémola y la levadura. Añade enseguida <span data-ver="lunga">{3} de agua fría y {4} de hielo</span><span data-ver="corta">{5} de agua a temperatura ambiente</span> y amasa hasta que el agua se absorba.</span></li>
+52	<li><span><b>Segunda parte</b>Disuelve {1} de sal en <span data-ver="lunga">{2} de agua con {3} de hielo</span><span data-ver="corta">{4} de agua</span> y añádela poco a poco, esperando a que se absorba.</span></li>
+53	<li><span><b>El aceite al final</b>Añade {1} de aceite y amasa hasta que la masa esté lisa y se despegue del bol.</span></li>
+55	<li data-ver="corta"><span><b>Primera fermentación</b>Tapa el bol y deja fermentar 1 hora y media.</span></li>
+56	<li data-ver="corta" class="key"><span><b>Boleado</b>Lleva los bordes hacia el centro, como para cerrar un pañuelo, y forma una bola. Déjala reposar 30 minutos.</span></li>
+57	<li data-ver="corta"><span><b>Estirado</b>Extiende la masa en la bandeja aceitada y déjala fermentar ahí 45–60 minutos.</span></li>
+59	<li data-ver="lunga"><span><b>Una hora fuera</b>Deja la masa 1 hora a temperatura ambiente.</span></li>
+60	<li data-ver="lunga" class="key"><span><b>Boleado y nevera</b>Lleva los bordes hacia el centro, como para cerrar un pañuelo, y forma una bola. Ponla en un recipiente tapado en la nevera 24–48 horas.</span></li>
+61	<li data-ver="lunga"><span><b>Fuera de la nevera</b>Sácala 2–3 horas antes de estirarla, hasta que ya no esté fría.</span></li>
+62	<li data-ver="lunga"><span><b>Estirado</b>Extiende la masa en la bandeja aceitada y déjala fermentar ahí 45–60 minutos.</span></li>
+64	<li><span><b>Horno</b>La temperatura y los tiempos de cocción de Massimo aún tenemos que preguntárselos.</span></li>
+68	<h2>Si no tienes hielo</h2>
+70	<p>Usa el mismo peso total de agua ({1}), pero muy fría: métela en la nevera la noche anterior, o 20–30 minutos en el congelador. El hielo solo sirve para que la masa no se caliente mientras la trabajas, así que el agua helada también vale.</p>
+74	<h2>Notas</h2>
+76	<p>La levadura es fresca. Con levadura seca usa un tercio de la cantidad.</p>
+77	<p data-ver="lunga">Levadura por debajo de 1 g: sin una báscula de precisión, disuelve 2 g de levadura en 20 g de agua (tomada del agua de la receta). Cada 10 g de esta agua llevan 1 g de levadura: para 0,8 g usa 8 g, para 1 g usa 10 g.</p>
+78	<p>Los tiempos son para una cocina a 22–24 °C: si hace más frío, alarga un poco. La masa está lista para estirar cuando casi ha doblado su volumen y, al presionarla con un dedo, el hueco vuelve despacio. Mira más la masa que el reloj.</p>
+79	<p>Entre las dos versiones solo cambian la levadura y la temperatura del agua. Harina, sal y aceite son los mismos.</p>
+80	<p>Massimo nos dio las cantidades y el orden de los ingredientes. Las dos fermentaciones están calculadas sobre sus cantidades; su cocción y sus tiempos aún hay que preguntárselos.</p>
+83	<h2>Etiquetas</h2>
+84	<div class="tags"><span class="tag">Pizza</span><span class="tag">Masas</span><span class="tag">Horno</span><span class="tag">De familia</span></div>
+88	<p class="source">Receta del primo Massimo (Simo), cantidades reducidas a una bandeja de casa. Traducida del italiano.</p>

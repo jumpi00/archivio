@@ -1,0 +1,106 @@
+@en
+5	<title>Sea bass with creamy lemon sauce — Archivio</title>
+11	<a class="back" href="../../index.html#voce=branzino-salsa-limone">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Sea bass with creamy lemon sauce</h1>
+15	<p class="sub">Sea bass fillets with crispy skin and a silky butter, cream and lemon sauce with chives.</p>
+17	<a class="primary" href="https://maryberryrecipes.co.uk/mary-berry-sea-bass-with-creamy-lemon-sauce/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#surgelato">Frozen fish ↓</a>
+23	<img src="https://maryberryrecipes.co.uk/wp-content/uploads/2025/02/Sea-Bass-With-Creamy-Lemon-Sauce.webp" alt="Sea bass fillets with creamy lemon sauce" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://maryberryrecipes.co.uk/mary-berry-sea-bass-with-creamy-lemon-sauce/" target="_blank" rel="noopener">Mary Berry Recipes</a></figcaption>
+28	<div><dt>Servings</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Prep</dt><dd>10 min</dd></div>
+30	<div><dt>Cooking</dt><dd>15 min</dd></div>
+31	<div><dt>Total</dt><dd>25 min</dd></div>
+34	<h2>Ingredients</h2>
+36	<p class="group">Fish</p>
+38	<li><span>Skin-on sea bass fillets (about 100 g each)</span>{1}</li>
+39	<li><span>Olive oil for brushing</span><span>as needed</span></li>
+40	<li><span>Salt and black pepper</span><span>to taste</span></li>
+42	<p class="group">Sauce</p>
+44	<li><span>Butter</span>{1}</li>
+45	<li><span>Single cream</span>{1}</li>
+46	<li><span>Lemon, juice and zest</span>{1}</li>
+47	<li><span>Egg yolk</span>{1}</li>
+48	<li><span>Plain (00) flour</span>{1}</li>
+49	<li><span>White pepper</span><span>to taste</span></li>
+50	<li><span>Chives, chopped</span>{1}</li>
+53	<h2>Method</h2>
+55	<li><span><b>The sauce</b>In a small pan melt {1} of butter over low heat, then take it off the heat. Whisk in {2} of cream, the juice and zest of {3}, {4} egg yolk and {5} of flour, until smooth.</span></li>
+56	<li class="key"><span><b>Thicken</b>Return to low heat and stir constantly until the sauce coats the spoon. Don't let it boil, or the yolk will scramble. Season with salt and white pepper and set aside.</span></li>
+57	<li><span><b>The fish</b>Pat {1} fillets dry with kitchen paper and score the skin with a few shallow diagonal cuts. Brush them with oil on both sides and season well.</span></li>
+58	<li class="key"><span><b>Cooking</b>Heat a frying pan or griddle well, then lower the heat a little. Lay the fillets skin side down and leave them 3–4 minutes without touching. Turn them gently and cook another 1–2 minutes, until just cooked.</span></li>
+59	<li><span><b>Finish the sauce</b>Warm it over the lowest heat and stir in {1} of chives.</span></li>
+60	<li><span><b>Serve</b>Put the fish on the plates skin side up, with a little sauce on top and the rest in a jug. Green beans and buttered new potatoes go well with it.</span></li>
+63	<h2 id="surgelato">With frozen fish</h2>
+65	<h3>Frozen sea bass fillets</h3>
+67	<li><b>Always thaw</b><span>Here the fish goes into a frying pan: from frozen the skin won't crisp and the fillet stews in its own water. Best in the fridge the night before, in a sieve set over a plate. If you're in a hurry: in its sealed bag in cold water for 30–60 minutes.</span></li>
+68	<li><b>Dry very well</b><span>Pat the flesh and skin with kitchen paper and leave them 10 minutes on a dry sheet, skin side up. The drier it is, the crisper it gets.</span></li>
+69	<li><b>A hot pan</b><span>Don't crowd the fillets: if the pan cools down the fish releases water and sticks. Better to cook them in two batches.</span></li>
+70	<li><b>Thin fillets</b><span>Frozen fillets are often thinner: after turning them, 1 minute may be enough.</span></li>
+71	<li><b>Alternatives</b><span>If you can't find frozen sea bass, skin-on sea bream or trout fillets work well, frozen too.</span></li>
+73	<p>The recipe site doesn't mention frozen fish: these tips are mine.</p>
+76	<h2>Notes</h2>
+78	<p>To turn the fillets without breaking them, use a metal fish slice.</p>
+79	<p>Warm the plates a little: the sauce stays hot longer. If it turns lumpy, pass it through a sieve before serving.</p>
+80	<p>Grate the zest before squeezing the lemon: it's much easier.</p>
+81	<p>British single cream corresponds to Italian liquid fresh cream. With crème fraîche the sauce is tangier; parsley works instead of chives.</p>
+82	<p>Instead of sea bass you can use skin-on sea bream or trout.</p>
+83	<p>Fish and sauce keep 2 days in the fridge, in separate containers. Don't freeze: the sauce splits and the fish turns mushy.</p>
+84	<p>The site is a fan collection of Mary Berry's recipes, not her official website.</p>
+87	<h2>Tags</h2>
+88	<div class="tags"><span class="tag">Fish</span><span class="tag">Sea bass</span><span class="tag">Lemon</span><span class="tag">Quick</span><span class="tag">Main course</span></div>
+92	<p class="source">Original recipe: <a href="https://maryberryrecipes.co.uk/mary-berry-sea-bass-with-creamy-lemon-sauce/" target="_blank" rel="noopener">Mary Berry Recipes</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Lubina con salsa cremosa de limón — Archivio</title>
+11	<a class="back" href="../../index.html#voce=branzino-salsa-limone">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Lubina con salsa cremosa de limón</h1>
+15	<p class="sub">Lomos de lubina con la piel crujiente y una salsa aterciopelada de mantequilla, nata y limón con cebollino.</p>
+17	<a class="primary" href="https://maryberryrecipes.co.uk/mary-berry-sea-bass-with-creamy-lemon-sauce/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#surgelato">Pescado congelado ↓</a>
+23	<img src="https://maryberryrecipes.co.uk/wp-content/uploads/2025/02/Sea-Bass-With-Creamy-Lemon-Sauce.webp" alt="Lomos de lubina con salsa cremosa de limón" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://maryberryrecipes.co.uk/mary-berry-sea-bass-with-creamy-lemon-sauce/" target="_blank" rel="noopener">Mary Berry Recipes</a></figcaption>
+28	<div><dt>Raciones</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Preparación</dt><dd>10 min</dd></div>
+30	<div><dt>Cocción</dt><dd>15 min</dd></div>
+31	<div><dt>Total</dt><dd>25 min</dd></div>
+34	<h2>Ingredientes</h2>
+36	<p class="group">Pescado</p>
+38	<li><span>Lomos de lubina con piel (unos 100 g cada uno)</span>{1}</li>
+39	<li><span>Aceite de oliva para pintar</span><span>al gusto</span></li>
+40	<li><span>Sal y pimienta negra</span><span>al gusto</span></li>
+42	<p class="group">Salsa</p>
+44	<li><span>Mantequilla</span>{1}</li>
+45	<li><span>Nata líquida fresca</span>{1}</li>
+46	<li><span>Limón, zumo y ralladura</span>{1}</li>
+47	<li><span>Yema de huevo</span>{1}</li>
+48	<li><span>Harina de trigo 00</span>{1}</li>
+49	<li><span>Pimienta blanca</span><span>al gusto</span></li>
+50	<li><span>Cebollino picado</span>{1}</li>
+53	<h2>Preparación</h2>
+55	<li><span><b>La salsa</b>En un cazo derrite {1} de mantequilla a fuego bajo y retira del fuego. Incorpora con las varillas {2} de nata, el zumo y la ralladura de {3}, {4} yema y {5} de harina, hasta que quede lisa.</span></li>
+56	<li class="key"><span><b>Espesa</b>Vuelve a poner a fuego bajo y remueve sin parar hasta que la salsa napé la cuchara. No dejes que hierva, o la yema se cuaja. Ajusta de sal y pimienta blanca y resérvala.</span></li>
+57	<li><span><b>El pescado</b>Seca {1} lomos con papel de cocina y haz algunos cortes diagonales poco profundos en la piel. Píntalos con aceite por ambos lados y sazona bien.</span></li>
+58	<li class="key"><span><b>La cocción</b>Calienta bien una sartén o una plancha y baja un poco el fuego. Pon los lomos con la piel hacia abajo y déjalos 3–4 minutos sin tocarlos. Dales la vuelta con cuidado y cocina otros 1–2 minutos, hasta que estén justo hechos.</span></li>
+59	<li><span><b>Termina la salsa</b>Caliéntala a fuego muy bajo y añade {1} de cebollino.</span></li>
+60	<li><span><b>Sirve</b>Pon el pescado en los platos con la piel hacia arriba, un poco de salsa por encima y el resto en una salsera. Le van bien unas judías verdes y patatas nuevas con mantequilla.</span></li>
+63	<h2 id="surgelato">Con pescado congelado</h2>
+65	<h3>Lomos de lubina congelados</h3>
+67	<li><b>Descongelar siempre</b><span>Aquí el pescado va a la sartén: congelado, la piel no queda crujiente y el lomo se cuece en su propia agua. Mejor en la nevera la noche anterior, en un colador sobre un plato. Si tienes prisa: en la bolsa bien cerrada en agua fría 30–60 minutos.</span></li>
+68	<li><b>Secar muy bien</b><span>Seca la carne y la piel con papel de cocina y déjalos 10 minutos sobre una hoja seca, con la piel hacia arriba. Cuanto más seca, más crujiente.</span></li>
+69	<li><b>Sartén bien caliente</b><span>No pongas demasiados lomos a la vez: si la sartén se enfría, el pescado suelta agua y se pega. Mejor hacerlos en dos tandas.</span></li>
+70	<li><b>Lomos finos</b><span>Los lomos congelados suelen ser más finos: después de darles la vuelta puede bastar 1 minuto.</span></li>
+71	<li><b>Alternativas</b><span>Si no encuentras lubina congelada, van bien lomos de dorada o de trucha con piel, también congelados.</span></li>
+73	<p>La web de la receta no habla de pescado congelado: estas indicaciones son mías.</p>
+76	<h2>Notas</h2>
+78	<p>Para dar la vuelta a los lomos sin romperlos usa una espátula de pescado de metal.</p>
+79	<p>Calienta un poco los platos: la salsa se mantiene caliente más tiempo. Si salen grumos, pásala por el colador antes de servir.</p>
+80	<p>Ralla la piel antes de exprimir el limón: es mucho más fácil.</p>
+81	<p>La «single cream» inglesa corresponde a la nata líquida fresca. Con crème fraîche la salsa sale más ácida; en lugar del cebollino va bien el perejil.</p>
+82	<p>En lugar de lubina puedes usar dorada o trucha con piel.</p>
+83	<p>En la nevera el pescado y la salsa aguantan 2 días, en recipientes separados. No congelar: la salsa se corta y el pescado queda blando.</p>
+84	<p>La web es una recopilación de fans de las recetas de Mary Berry, no su web oficial.</p>
+87	<h2>Etiquetas</h2>
+88	<div class="tags"><span class="tag">Pescado</span><span class="tag">Lubina</span><span class="tag">Limón</span><span class="tag">Rápido</span><span class="tag">Segundo</span></div>
+92	<p class="source">Receta original: <a href="https://maryberryrecipes.co.uk/mary-berry-sea-bass-with-creamy-lemon-sauce/" target="_blank" rel="noopener">Mary Berry Recipes</a> · cantidades pasadas a gramos y preparación resumida.</p>

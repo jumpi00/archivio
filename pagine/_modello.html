@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-langs="it en es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Titolo — Archivio</title>
-<!-- Se sposti il file in una sottocartella (es. pagine/ricette/), usa ../condividi.js, ../pagina.css, ../spesa.js, ../commenti.js e ../../index.html -->
-<script src="condividi.js?v=3"></script>
-<link rel="stylesheet" href="pagina.css?v=19">
+<!-- Se sposti il file in una sottocartella (es. pagine/ricette/), usa ../lingua.js, ../condividi.js, ../pagina.css, ../spesa.js, ../commenti.js e ../../index.html -->
+<!-- Traduzioni: ogni ricetta ha anche nome.en.html e nome.es.html, generate con tools/traduci.py (vedi le istruzioni in cima al file). Se una pagina esiste solo in italiano, togli data-langs dal tag html. -->
+<script src="lingua.js?v=4"></script>
+<script src="condividi.js?v=4"></script>
+<link rel="stylesheet" href="pagina.css?v=21">
 </head>
 <body>
 <div class="page">
@@ -47,8 +49,8 @@
   <section id="commenti" data-page="id-della-voce"></section>
 </div>
 <!-- spesa.js: rende spuntabili gli ingredienti (lista della spesa) -->
-<script src="spesa.js?v=1"></script>
-<script src="archivia.js?v=1"></script>
-<script src="commenti.js?v=1"></script>
+<script src="spesa.js?v=2"></script>
+<script src="archivia.js?v=2"></script>
+<script src="commenti.js?v=2"></script>
 </body>
 </html>

@@ -1,0 +1,110 @@
+@en
+5	<title>Lemon and poppy seed cake (Ottolenghi) — Archivio</title>
+11	<a class="back" href="../../index.html#voce=torta-limone-papavero-ottolenghi">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Lemon and poppy seed cake</h1>
+15	<p class="sub">Ottolenghi and Helen Goh's loaf cake from the book "Sweet", with melted butter, sour cream and a lemon glaze spread while it's hot.</p>
+17	<a class="primary" href="https://niksharmacooks.com/ottolenghis-lemon-pound-cake/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#panna-acida">No sour cream ↓</a>
+23	<img src="https://www.withspice.com/wp-content/uploads/2018/03/lemonpoppyseedloafcake.jpg" alt="Glazed lemon and poppy seed loaf cake, with one slice cut" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Reference photo: <a href="https://www.withspice.com/blog/lemon-poppy-seed-loaf-cake/" target="_blank" rel="noopener">With Spice</a></figcaption>
+28	<div><dt>Loaf cakes</dt><dd data-porzioni>1</dd></div>
+29	<div><dt>Tin</dt><dd>~20 cm</dd></div>
+30	<div><dt>Baking</dt><dd>55–65 min</dd></div>
+31	<div><dt>Oven</dt><dd>165 °C, no fan</dd></div>
+34	<h2>Ingredients</h2>
+36	<p class="group">Cake</p>
+38	<li><span>Large eggs</span>{1}</li>
+39	<li><span>Caster sugar</span>{1}</li>
+40	<li><span>Sour cream (or an alternative, see below)</span>{1}</li>
+41	<li><span>Unsalted butter, diced, plus a little for the tin</span>{1}</li>
+42	<li><span>Poppy seeds</span>{1}</li>
+43	<li><span>Finely grated lemon zest (about 1 tablespoon)</span>{1}</li>
+44	<li><span>Plain (00) flour</span>{1}</li>
+45	<li><span>Baking powder (1¼ teaspoons per loaf cake)</span>{1}</li>
+46	<li><span>Fine salt (¼ teaspoon per loaf cake)</span>{1}</li>
+48	<p class="group">Glaze</p>
+50	<li><span>Icing sugar, sifted</span>{1}</li>
+51	<li><span>Lemon juice (about 2 tablespoons)</span>{1}</li>
+54	<h2>Method</h2>
+56	<li><span><b>Oven and tin</b>Heat the oven to 165 °C, no fan. Butter the loaf tin and line it with baking paper.</span></li>
+57	<li><span><b>Eggs and sugar</b>With an electric whisk (or a stand mixer with the whisk) beat {1} eggs and {2} of sugar on medium-high speed for about 2 minutes, until pale and fluffy.</span></li>
+58	<li><span><b>Sour cream</b>Add {1} of sour cream and whisk about 2 more minutes, until well combined.</span></li>
+59	<li><span><b>Flavoured butter</b>Meanwhile melt {1} of butter in a small pan over low heat. Take it off the heat, stir in {2} of poppy seeds and the zest of {3} and set aside.</span></li>
+60	<li><span><b>Dry ingredients</b>Sift together {1} of flour, {2} of baking powder and {3} of salt. Fold them into the egg mixture with a spatula, gently, from the bottom up.</span></li>
+61	<li><span><b>The butter</b>Add the melted butter with the seeds and zest and stir until the batter is smooth.</span></li>
+62	<li class="key"><span><b>Baking</b>Pour the batter into the tin, filling it about three quarters full. Set it on a baking tray and bake 55–65 minutes, until a skewer inserted in the centre comes out clean. Don't open the oven in the first 45 minutes.</span></li>
+63	<li><span><b>Glaze</b>While the cake bakes, mix {1} of icing sugar with {2} of lemon juice.</span></li>
+64	<li class="key"><span><b>Glaze while hot</b>As soon as it comes out of the oven, pour the glaze over the hot cake and spread it: it soaks in a little and forms a thin crust. Let it cool 30 minutes in the tin, then turn it out and let it come to room temperature before serving.</span></li>
+67	<h2 id="panna-acida">No sour cream</h2>
+69	<h3>Instead of {1} of sour cream</h3>
+71	<li><b>Full-fat Greek yogurt</b><span>{1}, same amount. The simplest: a reader of Nik Sharma's blog used it successfully. <span class="q">Try this first.</span></span></li>
+72	<li><b>Thick full-fat plain yogurt</b><span>{1}, same amount. If it's runny, drain it for 15–20 minutes in a sieve lined with a cloth. <span class="q">Try this first.</span></span></li>
+73	<li><b>Crème fraîche</b><span>{1}, same amount. Very similar to sour cream, but richer and less tangy.</span></li>
+74	<li><b>Cream and lemon</b><span>{1} of fresh cream with {2} of lemon juice. One of the online versions uses plain fresh cream.</span></li>
+75	<li><b>Mascarpone and yogurt</b><span>{1} of mascarpone and {2} of Greek yogurt. A richer, more buttery batter: loosen the mascarpone well before adding it.</span></li>
+76	<li><b>Ricotta and yogurt</b><span>{1} of very smooth ricotta and {2} of yogurt. A little less creamy: blend or sieve the ricotta.</span></li>
+78	<p>Sour cream adds moisture, softness and a slight tang: any creamy, slightly acidic ingredient will do. The last four alternatives aren't from the book and haven't been tested.</p>
+81	<h2>Notes</h2>
+83	<p>The online versions differ a little. With Spice uses fresh cream, bakes at about 175 °C for about 50 minutes and uses the paddle. Nik Sharma uses sour cream, bakes at 165 °C for 55–65 minutes and uses the whisk. With sour cream follow the longer times, as here.</p>
+84	<p>Putting the poppy seeds in the melted butter softens them and brings out their flavour.</p>
+85	<p>It keeps well for a few days in a closed container, and freezes well in slices.</p>
+86	<p>The quantities are for a loaf tin of about 20 cm. If you make several loaf cakes, bake them on the same shelf. There's no tested version for a 22–24 cm round tin: check with a skewer before the stated time.</p>
+89	<h2>Tags</h2>
+90	<div class="tags"><span class="tag">Dessert</span><span class="tag">Lemon</span><span class="tag">Oven</span><span class="tag">Breakfast</span></div>
+94	<p class="source">Recipe from the book <i>Sweet</i> by Yotam Ottolenghi and Helen Goh (Ten Speed Press, 2017), rewritten from the versions by <a href="https://niksharmacooks.com/ottolenghis-lemon-pound-cake/" target="_blank" rel="noopener">Nik Sharma</a>, <a href="https://www.withspice.com/blog/lemon-poppy-seed-loaf-cake/" target="_blank" rel="noopener">With Spice</a> and <a href="https://food52.com/recipes/73241-lemon-poppy-seed-cake-national-trust-version" target="_blank" rel="noopener">Food52</a>.</p>
+@es
+5	<title>Bizcocho de limón y semillas de amapola (Ottolenghi) — Archivio</title>
+11	<a class="back" href="../../index.html#voce=torta-limone-papavero-ottolenghi">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Bizcocho de limón y semillas de amapola</h1>
+15	<p class="sub">El bizcocho de Ottolenghi y Helen Goh del libro «Sweet», con mantequilla derretida, nata agria y glaseado de limón extendido en caliente.</p>
+17	<a class="primary" href="https://niksharmacooks.com/ottolenghis-lemon-pound-cake/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#panna-acida">Sin nata agria ↓</a>
+23	<img src="https://www.withspice.com/wp-content/uploads/2018/03/lemonpoppyseedloafcake.jpg" alt="Bizcocho glaseado de limón y semillas de amapola, con una porción cortada" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto de referencia: <a href="https://www.withspice.com/blog/lemon-poppy-seed-loaf-cake/" target="_blank" rel="noopener">With Spice</a></figcaption>
+28	<div><dt>Bizcochos</dt><dd data-porzioni>1</dd></div>
+29	<div><dt>Molde</dt><dd>~20 cm</dd></div>
+30	<div><dt>Cocción</dt><dd>55–65 min</dd></div>
+31	<div><dt>Horno</dt><dd>165 °C estático</dd></div>
+34	<h2>Ingredientes</h2>
+36	<p class="group">Bizcocho</p>
+38	<li><span>Huevos grandes</span>{1}</li>
+39	<li><span>Azúcar blanco</span>{1}</li>
+40	<li><span>Nata agria (o una alternativa, ver abajo)</span>{1}</li>
+41	<li><span>Mantequilla sin sal en dados, y un poco más para el molde</span>{1}</li>
+42	<li><span>Semillas de amapola</span>{1}</li>
+43	<li><span>Ralladura fina de limón (aprox. 1 cucharada)</span>{1}</li>
+44	<li><span>Harina de trigo 00</span>{1}</li>
+45	<li><span>Levadura química (1¼ cucharaditas por bizcocho)</span>{1}</li>
+46	<li><span>Sal fina (¼ de cucharadita por bizcocho)</span>{1}</li>
+48	<p class="group">Glaseado</p>
+50	<li><span>Azúcar glas tamizado</span>{1}</li>
+51	<li><span>Zumo de limón (aprox. 2 cucharadas)</span>{1}</li>
+54	<h2>Preparación</h2>
+56	<li><span><b>Horno y molde</b>Calienta el horno estático a 165 °C. Engrasa el molde de bizcocho con mantequilla y fórralo con papel de horno.</span></li>
+57	<li><span><b>Huevos y azúcar</b>Con las varillas eléctricas (o la batidora amasadora con varillas) bate {1} huevos y {2} de azúcar a velocidad media-alta unos 2 minutos, hasta que la mezcla esté clara y espumosa.</span></li>
+58	<li><span><b>Nata agria</b>Añade {1} de nata agria y bate unos 2 minutos más, hasta que esté bien integrada.</span></li>
+59	<li><span><b>Mantequilla aromatizada</b>Mientras tanto derrite {1} de mantequilla en un cazo a fuego bajo. Retira del fuego, añade {2} de semillas de amapola y la ralladura de {3} y reserva.</span></li>
+60	<li><span><b>Secos</b>Tamiza juntos {1} de harina, {2} de levadura y {3} de sal. Incorpóralos a la mezcla de huevos con una espátula, despacio, con movimientos envolventes.</span></li>
+61	<li><span><b>La mantequilla</b>Añade la mantequilla derretida con las semillas y la ralladura y mezcla hasta que la masa sea homogénea.</span></li>
+62	<li class="key"><span><b>Cocción</b>Vierte la masa en el molde, llenándolo unas tres cuartas partes. Ponlo sobre una bandeja y hornea 55–65 minutos, hasta que un palillo clavado en el centro salga limpio. No abras el horno los primeros 45 minutos.</span></li>
+63	<li><span><b>Glaseado</b>Mientras el bizcocho se hornea, mezcla {1} de azúcar glas con {2} de zumo de limón.</span></li>
+64	<li class="key"><span><b>Glaseado en caliente</b>Nada más sacarlo del horno, vierte el glaseado sobre el bizcocho caliente y extiéndelo: penetra un poco y forma una costrita. Deja enfriar 30 minutos en el molde, luego desmóldalo y deja que llegue a temperatura ambiente antes de servir.</span></li>
+67	<h2 id="panna-acida">Sin nata agria</h2>
+69	<h3>En lugar de {1} de nata agria</h3>
+71	<li><b>Yogur griego entero</b><span>{1}, la misma cantidad. La más sencilla: una lectora del blog de Nik Sharma la usó con éxito. <span class="q">Para probar primero.</span></span></li>
+72	<li><b>Yogur natural entero espeso</b><span>{1}, la misma cantidad. Si es líquido, escúrrelo 15–20 minutos en un colador con un paño. <span class="q">Para probar primero.</span></span></li>
+73	<li><b>Crème fraîche</b><span>{1}, la misma cantidad. Muy parecida a la nata agria, pero más grasa y menos ácida.</span></li>
+74	<li><b>Nata fresca y limón</b><span>{1} de nata fresca con {2} de zumo de limón. Una de las versiones online usa directamente nata fresca.</span></li>
+75	<li><b>Mascarpone y yogur</b><span>{1} de mascarpone y {2} de yogur griego. Masa más rica y mantecosa: deshaz bien el mascarpone antes de añadirlo.</span></li>
+76	<li><b>Ricotta y yogur</b><span>{1} de ricotta bien lisa y {2} de yogur. Algo menos cremosa: tritura o tamiza la ricotta.</span></li>
+78	<p>La nata agria aporta humedad, esponjosidad y un toque ácido: sirve cualquier ingrediente cremoso y un poco ácido. Las cuatro últimas alternativas no vienen del libro y no se han probado.</p>
+81	<h2>Notas</h2>
+83	<p>Las versiones online son un poco distintas. With Spice usa nata fresca, hornea a unos 175 °C unos 50 minutos y usa la pala. Nik Sharma usa nata agria, hornea a 165 °C 55–65 minutos y usa las varillas. Con nata agria sigue los tiempos más largos, como aquí.</p>
+84	<p>Poner las semillas de amapola en la mantequilla derretida las ablanda y saca su sabor.</p>
+85	<p>Se conserva bien unos días en un recipiente cerrado, y se congela bien en porciones.</p>
+86	<p>Las cantidades son para un molde de bizcocho de unos 20 cm. Si haces varios bizcochos, hornéalos en la misma bandeja del horno. Para un molde redondo de 22–24 cm no hay una versión probada: comprueba con el palillo antes del tiempo indicado.</p>
+89	<h2>Etiquetas</h2>
+90	<div class="tags"><span class="tag">Dulce</span><span class="tag">Limón</span><span class="tag">Horno</span><span class="tag">Desayuno</span></div>
+94	<p class="source">Receta del libro <i>Sweet</i> de Yotam Ottolenghi y Helen Goh (Ten Speed Press, 2017), reescrita a partir de las versiones de <a href="https://niksharmacooks.com/ottolenghis-lemon-pound-cake/" target="_blank" rel="noopener">Nik Sharma</a>, <a href="https://www.withspice.com/blog/lemon-poppy-seed-loaf-cake/" target="_blank" rel="noopener">With Spice</a> y <a href="https://food52.com/recipes/73241-lemon-poppy-seed-cake-national-trust-version" target="_blank" rel="noopener">Food52</a>.</p>

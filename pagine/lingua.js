@@ -5,13 +5,16 @@
   - Il menu apre un popup con altre lingue, tradotte in automatico da Google.
     Lo script di Google si carica solo dopo che ne hai scelta una; poi la scelta vale anche
     nelle altre pagine finché non torni a una delle tre lingue nostre.
-  Per usarlo: <html lang="it" data-langs="it en es"> e <script src="../lingua.js?v=3"></script>
+  Per usarlo: <html lang="it" data-langs="it en es"> e <script src="../lingua.js?v=4"></script>
   dentro <head>, come primo script.
+  L'hub (index.html) è un solo file per tutte le lingue: lì <html data-lang-dynamic> fa sì che
+  la lingua si imposti sulla pagina stessa invece di aprire un altro file.
 */
 (() => {
   const LANGS = ["it", "en", "es"];
   const root = document.documentElement;
-  const here = root.lang || "it";
+  const dynamic = root.hasAttribute("data-lang-dynamic");
+  let here = root.lang || "it";
   const have = (root.dataset.langs || here).split(/\s+/);
   const store = {
     get(k) { try { return localStorage.getItem(k); } catch { return null; } },
@@ -26,7 +29,8 @@
   const base = location.pathname.replace(/(\.(en|es))?\.html$/, "");
   const urlFor = l => base + (l === "it" ? "" : "." + l) + ".html" + location.hash;
 
-  if (want !== here && have.includes(want)) { location.replace(urlFor(want)); return; }
+  if (dynamic) { if (have.includes(want)) root.lang = here = want; }
+  else if (want !== here && have.includes(want)) { location.replace(urlFor(want)); return; }
 
   // testi dell'interfaccia: t({ it: "…", en: "…", es: "…" })
   window.hubLang = here;
@@ -86,7 +90,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const page = document.querySelector(".page");
+    const page = document.querySelector(".page, .shell");
     if (!page) return;
 
     // se avevi scelto una lingua Google in un'altra pagina, continua a tradurre
@@ -132,7 +136,7 @@
         store.set("hub.lang", b.dataset.lang);
         const wasGoogle = gCookie();
         clearGoogle();
-        if (b.dataset.lang !== here) location.href = urlFor(b.dataset.lang);
+        if (b.dataset.lang !== here) dynamic ? location.reload() : location.href = urlFor(b.dataset.lang);
         else if (wasGoogle) location.reload();
         else dlg.close();
         return;

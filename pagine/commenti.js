@@ -9,6 +9,8 @@
   const SUPABASE_URL = "https://uwkwhuxhsqtyeqejqapv.supabase.co";
   const SUPABASE_KEY = "sb_publishable_Iu5sGXn2BwxZWjse-sJ8Yw_ZoovbbQh";
 
+  const T = d => (window.t || (x => x.it))(d);
+  const LOCALE = { it: "it-IT", en: "en-GB", es: "es-ES" }[window.hubLang] || "it-IT";
   const root = document.getElementById("commenti");
   if (!root) return;
   const page = root.dataset.page;
@@ -18,7 +20,7 @@
     const r = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, { ...opts, headers: { ...headers, ...opts.headers } });
     const text = await r.text();
     const data = text ? JSON.parse(text) : null;
-    if (!r.ok) throw new Error((data && data.message) || `Errore ${r.status}`);
+    if (!r.ok) throw new Error((data && data.message) || `${T({ it: "Errore", en: "Error", es: "Error" })} ${r.status}`);
     return data;
   };
 
@@ -28,16 +30,16 @@
   };
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const when = iso => new Date(iso).toLocaleString("it-IT", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  const when = iso => new Date(iso).toLocaleString(LOCALE, { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
 
   root.innerHTML = `
-    <h2>Commenti <span class="c-count"></span></h2>
+    <h2>${T({ it: "Commenti", en: "Comments", es: "Comentarios" })} <span class="c-count"></span></h2>
     <ul class="comments"></ul>
     <form class="c-form" autocomplete="off">
-      <input class="c-name" name="name" maxlength="40" placeholder="Nome (facoltativo)">
-      <textarea class="c-body" name="body" maxlength="1000" rows="3" placeholder="Scrivi un commento…" required></textarea>
+      <input class="c-name" name="name" maxlength="40" placeholder="${T({ it: "Nome (facoltativo)", en: "Name (optional)", es: "Nombre (opcional)" })}">
+      <textarea class="c-body" name="body" maxlength="1000" rows="3" placeholder="${T({ it: "Scrivi un commento…", en: "Write a comment…", es: "Escribe un comentario…" })}" required></textarea>
       <input class="c-hp" name="website" tabindex="-1" aria-hidden="true">
-      <div class="c-actions"><span class="c-status" role="status"></span><button class="c-send" type="submit">Pubblica</button></div>
+      <div class="c-actions"><span class="c-status" role="status"></span><button class="c-send" type="submit">${T({ it: "Pubblica", en: "Post", es: "Publicar" })}</button></div>
     </form>`;
 
   const list = root.querySelector(".comments");
@@ -54,13 +56,13 @@
       root.querySelector(".c-count").textContent = rows.length ? `(${rows.length})` : "";
       list.innerHTML = rows.length
         ? rows.map(c => `<li data-id="${c.id}">
-            <div class="c-head"><span>${esc(c.name || "Anonimo")} · ${when(c.created_at)}</span>
-              <button class="c-del" type="button" aria-label="Elimina commento">×</button></div>
+            <div class="c-head"><span>${esc(c.name || T({ it: "Anonimo", en: "Anonymous", es: "Anónimo" }))} · ${when(c.created_at)}</span>
+              <button class="c-del" type="button" aria-label="${T({ it: "Elimina commento", en: "Delete comment", es: "Eliminar comentario" })}">×</button></div>
             <p class="c-text">${esc(c.body)}</p>
           </li>`).join("")
-        : `<li class="c-empty">Ancora nessun commento.</li>`;
+        : `<li class="c-empty">${T({ it: "Ancora nessun commento.", en: "No comments yet.", es: "Todavía no hay comentarios." })}</li>`;
     } catch (e) {
-      list.innerHTML = `<li class="c-empty">Non riesco a caricare i commenti.</li>`;
+      list.innerHTML = `<li class="c-empty">${T({ it: "Non riesco a caricare i commenti.", en: "Couldn't load the comments.", es: "No se pueden cargar los comentarios." })}</li>`;
     }
   }
 
@@ -71,7 +73,7 @@
     const name = nameInput.value.trim();
     if (!body) return;
     const btn = form.querySelector(".c-send");
-    btn.disabled = true; say("Invio…");
+    btn.disabled = true; say(T({ it: "Invio…", en: "Sending…", es: "Enviando…" }));
     try {
       await api("archivio_comments", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ page, name: name || null, body }) });
       store.set(localStorage, "hub.commentName", name || null);
@@ -87,7 +89,7 @@
 
   async function remove(li, pin) {
     const ok = await api("rpc/archivio_delete_comment", { method: "POST", body: JSON.stringify({ p_id: Number(li.dataset.id), p_pin: pin }) });
-    if (!ok) throw new Error("PIN sbagliato");
+    if (!ok) throw new Error(T({ it: "PIN sbagliato", en: "Wrong PIN", es: "PIN incorrecto" }));
     store.set(sessionStorage, "hub.commentPin", pin);
     await load();
   }
@@ -99,7 +101,7 @@
     if (e.target.closest(".c-del")) {
       const saved = store.get(sessionStorage, "hub.commentPin");
       if (saved) {
-        if (!confirm("Eliminare questo commento?")) return;
+        if (!confirm(T({ it: "Eliminare questo commento?", en: "Delete this comment?", es: "¿Eliminar este comentario?" }))) return;
         try { await remove(li, saved); }
         catch (err) { store.set(sessionStorage, "hub.commentPin", null); say(err.message, true); }
         return;
@@ -107,7 +109,7 @@
       list.querySelectorAll(".c-pin").forEach(f => f.remove());
       li.insertAdjacentHTML("beforeend", `<form class="c-pin">
         <input type="password" inputmode="numeric" placeholder="PIN" aria-label="PIN" required>
-        <button type="submit">Elimina</button><button type="button" class="c-cancel">Annulla</button>
+        <button type="submit">${T({ it: "Elimina", en: "Delete", es: "Eliminar" })}</button><button type="button" class="c-cancel">${T({ it: "Annulla", en: "Cancel", es: "Cancelar" })}</button>
         <span class="c-pin-msg" role="status"></span></form>`);
       li.querySelector(".c-pin input").focus();
       return;

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-langs="it en es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coconut and pistachio burfi — Archivio</title>
+<script src="../lingua.js?v=4"></script>
+<script src="../condividi.js?v=4"></script>
+<link rel="stylesheet" href="../pagina.css?v=21">
+</head>
+<body>
+<div class="page">
+  <a class="back" href="../../index.html#voce=burfi-cocco-pistacchio">← Archive</a>
+  <header>
+    <span class="badge">Recipe</span>
+    <h1>Coconut burfi with chopped pistachios</h1>
+    <p class="sub">Hebbar's Kitchen's nariyal barfi, translated, less sweet and topped with pistachios.</p>
+    <div class="links">
+      <a class="primary" href="https://hebbarskitchen.com/coconut-burfi-recipe-nariyal-barfi/" target="_blank" rel="noopener">Original recipe ↗</a>
+      <a href="https://www.youtube.com/watch?v=8xGKiz3cwa8" target="_blank" rel="noopener">▶ Video recipe</a>
+      <a href="https://www.youtube.com/watch?v=lZP2ydT3hQw" target="_blank" rel="noopener">▶ Video 2</a>
+    </div>
+  </header>
+
+  <dl class="facts">
+    <div><dt>Prep</dt><dd>10 min</dd></div>
+    <div><dt>Cooking</dt><dd>30–35 min</dd></div>
+    <div><dt>Thickness</dt><dd>~1.5 cm</dd></div>
+    <div><dt>Pieces</dt><dd id="pz">25</dd></div>
+  </dl>
+
+  <h2>Ingredients</h2>
+  <label class="field-label" for="pan">IKEA glass dish</label>
+  <select class="field" id="pan">
+    <option value="1.25" data-pz="25">MIXTUR 27×18 cm · about 25 pieces</option>
+    <option value="1.4" data-pz="28">FÖLJSAM 24.5×24.5 cm · about 28 pieces</option>
+    <option value="2" data-pz="40">MIXTUR 35×25 cm · about 40 pieces</option>
+  </select>
+  <ul class="ingredients check" id="ing"></ul>
+
+  <h2>Method</h2>
+  <ol class="steps">
+    <li><span><b>Soak the coconut</b>Mix <span class="qty" data-i="0">200 g</span> of desiccated coconut with <span class="qty" data-i="1">60 ml</span> of warm milk and leave to stand 10 minutes. If you use fresh coconut (<span class="qty" data-i="fresh">250 g</span>), blitz it coarsely and skip the soaking.</span></li>
+    <li><span><b>Prepare the dish</b>Grease it and line it with baking paper, letting it hang over the sides: you'll use it to lift out the slab.</span></li>
+    <li><span><b>Dissolve the sugar</b>In a wide non-stick pan (or wok) put the soaked coconut, <span class="qty" data-i="2">300 g</span> of sugar and <span class="qty" data-i="3">120 ml</span> of milk. Stir over medium heat until the sugar has dissolved.</span></li>
+    <li><span><b>Let it thicken</b>Keep stirring without stopping for about 10 minutes, until the mixture starts to thicken.</span></li>
+    <li><span><b>Add the cream</b>Stir in <span class="qty" data-i="4">30 ml</span> of cream and cook about 15 more minutes, stirring and scraping the bottom, until the mixture pulls away from the sides.</span></li>
+    <li><span><b>Saucer test</b>Cook until it holds its shape: a pinch on a saucer should set within a couple of minutes. Less cooking = softer, more cooking = firmer.</span></li>
+    <li><span><b>Flavour</b>Turn off the heat, add <span class="qty" data-i="5">¼ cucchiaino</span> of cardamom and stir.</span></li>
+    <li><span><b>Spread</b>Pour straight into the dish and level to about 1.5 cm, pressing with a spatula.</span></li>
+    <li class="key"><span><b>Chopped pistachios</b>While still hot, sprinkle <span class="qty" data-i="6">32 g</span> of chopped pistachios all over, cover with baking paper and press with your palm or the bottom of a glass so they stick.</span></li>
+    <li><span><b>Score while warm</b>After 10–15 minutes, when it has set but is still warm, cut into squares or diamonds with an oiled knife. Once cold it cracks.</span></li>
+    <li><span><b>Turn out and store</b>When cold, lift the slab out with the paper and separate the pieces. In the fridge, in an airtight container, it keeps about a week.</span></li>
+  </ol>
+
+  <h2>Notes</h2>
+  <div class="note">
+    <p>Glass holds the heat: the burfi may take a few extra minutes to set.</p>
+    <p>With the larger quantities the cooking in the pan takes longer; go by the saucer test and use the widest pan you have.</p>
+    <p>Less sweet version: the sugar is already 25% lower than the original recipe. Don't cut it further, because the sugar is what makes the burfi set.</p>
+  </div>
+
+  <h2>Tags</h2>
+  <div class="tags"><span class="tag">Dessert</span><span class="tag">India</span><span class="tag">Coconut</span><span class="tag">Pistachio</span><span class="tag">No oven</span></div>
+
+  <section id="commenti" data-page="burfi-cocco-pistacchio"></section>
+
+  <p class="source">Original recipe: <a href="https://hebbarskitchen.com/coconut-burfi-recipe-nariyal-barfi/" target="_blank" rel="noopener">Hebbar's Kitchen</a> · translated from Italian.</p>
+</div>
+
+<script>
+  // Dosi base = ricetta originale (x1), poi moltiplicate per la pirofila scelta
+  const base = [
+    { n: "desiccated coconut", q: 200, u: "g", fresh: true },
+    { n: "warm milk for soaking", q: 60, u: "ml" },
+    { n: "caster sugar", q: 300, u: "g" },
+    { n: "whole milk", q: 120, u: "ml" },
+    { n: "cream (optional)", q: 30, u: "ml" },
+    { n: "ground cardamom", q: 0.25, u: "tsp" },
+    { n: "chopped pistachios", q: 32, u: "g" },
+    { n: "butter or oil for greasing", q: null, u: "as needed" }
+  ];
+  const sel = document.getElementById("pan");
+  const ul = document.getElementById("ing");
+  const done = new Set();
+
+  function fmt(v, u) {
+    if (u === "tsp") return v <= 0.3 ? "¼ tsp" : v <= 0.4 ? "⅓ tsp" : "½ tsp";
+    return Math.round(v / 5) * 5 + " " + u;
+  }
+
+  function render() {
+    const f = parseFloat(sel.value);
+    document.getElementById("pz").textContent = sel.selectedOptions[0].dataset.pz;
+    ul.innerHTML = "";
+    base.forEach((i, n) => {
+      const li = document.createElement("li");
+      const q = i.q === null ? i.u : fmt(i.q * f, i.u);
+      const extra = i.fresh ? `<small>or ${Math.round(250 * f / 10) * 10} g of fresh coconut</small>` : "";
+      li.innerHTML = `<input type="checkbox" id="i${n}"><label for="i${n}">${i.n}${extra}</label><span class="q">${q}</span>`;
+      const box = li.querySelector("input");
+      box.checked = done.has(n);
+      li.classList.toggle("done", box.checked);
+      box.addEventListener("change", () => {
+        box.checked ? done.add(n) : done.delete(n);
+        li.classList.toggle("done", box.checked);
+      });
+      ul.appendChild(li);
+    });
+    // stesse dosi anche dentro i passaggi
+    document.querySelectorAll(".steps .qty[data-i]").forEach(s => {
+      const i = s.dataset.i;
+      s.textContent = i === "fresh" ? Math.round(250 * f / 10) * 10 + " g" : fmt(base[i].q * f, base[i].u);
+    });
+  }
+
+  sel.addEventListener("change", () => { render(); try { localStorage.setItem("burfi-pan", sel.value); } catch (e) {} });
+  try { const s = localStorage.getItem("burfi-pan"); if (s) sel.value = s; } catch (e) {}
+  render();
+</script>
+<script src="../archivia.js?v=2"></script>
+<script src="../commenti.js?v=2"></script>
+</body>
+</html>

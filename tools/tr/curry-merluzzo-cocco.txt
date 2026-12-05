@@ -1,0 +1,106 @@
+@en
+5	<title>Coconut curry cod — Archivio</title>
+11	<a class="back" href="../../index.html#voce=curry-merluzzo-cocco">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Coconut curry cod</h1>
+15	<p class="sub">Cod fillets cooked in a red curry and coconut milk sauce, with pepper and crunchy snow peas.</p>
+17	<a class="primary" href="https://cupcake-recipes.com/coconut-curry-cod/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#surgelato">Frozen fish ↓</a>
+23	<img src="https://cupcake-recipes.com/wp-content/uploads/2025/09/coconut-curry-cod.png" alt="Cod in a red curry and coconut milk sauce" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://cupcake-recipes.com/coconut-curry-cod/" target="_blank" rel="noopener">Cupcake Recipes</a></figcaption>
+28	<div><dt>Servings</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Prep</dt><dd>15 min</dd></div>
+30	<div><dt>Cooking</dt><dd>20 min</dd></div>
+31	<div><dt>Total</dt><dd>35 min</dd></div>
+34	<h2>Ingredients</h2>
+37	<li><span>Skinless cod fillets (about 170 g each)</span>{1}</li>
+38	<li><span>Olive oil</span>{1}</li>
+39	<li><span>Medium onion</span>{1}</li>
+40	<li><span>Garlic</span>{1}</li>
+41	<li><span>Fresh ginger, grated</span>{1}</li>
+42	<li><span>Red curry paste</span>{1}</li>
+43	<li><span>Full-fat coconut milk</span>{1}</li>
+44	<li><span>Vegetable stock</span>{1}</li>
+45	<li><span>Small pepper, in thin strips</span>{1}</li>
+46	<li><span>Snow peas</span>{1}</li>
+47	<li><span>Salt</span>{1}</li>
+48	<li><span>Black pepper</span><span>a pinch</span></li>
+49	<li><span>Fresh coriander, chopped</span>{1}</li>
+50	<li><span>Lime and rice (or quinoa) to serve</span><span>as needed</span></li>
+53	<h2>Method</h2>
+55	<li><span><b>Onion</b>In a wide frying pan or a casserole heat {1} of oil over medium heat and cook {2} chopped onion for 5–7 minutes, until soft.</span></li>
+56	<li><span><b>Garlic and ginger</b>Add {1} of garlic, chopped, and {2} of ginger and cook 1 minute, until fragrant.</span></li>
+57	<li><span><b>The curry</b>Add {1} of curry paste and stir constantly for 1–2 minutes.</span></li>
+58	<li><span><b>Coconut and stock</b>Pour in {1} of coconut milk and {2} of stock, stir and bring to a simmer.</span></li>
+59	<li><span><b>The vegetables</b>Add {1} pepper in strips and {2} of snow peas and cook 3–5 minutes: they should stay crunchy. Season with {3} of salt and a pinch of pepper.</span></li>
+60	<li class="key"><span><b>The cod</b>Lay {1} fillets in the sauce and spoon some sauce over them. Cover and simmer 6–8 minutes, until the fish flakes with a fork. The time depends on the thickness.</span></li>
+61	<li><span><b>Serve</b>Finish with {1} of chopped coriander and lime wedges. Good over rice or quinoa.</span></li>
+64	<h2 id="surgelato">With frozen fish</h2>
+66	<h3>Frozen cod or hake fillets</h3>
+68	<li><b>Thawing</b><span>Best in the fridge the night before, in a sieve set over a plate, so the water drains away. If you're in a hurry: in its tightly sealed bag, submerged in cold water for 30–60 minutes. No hot water or microwave: the edges start to cook.</span></li>
+69	<li><b>Drying</b><span>Pat it well with kitchen paper: frozen fish releases a lot of water and thins the sauce.</span></li>
+70	<li><b>Straight from frozen</b><span>You can, because it cooks submerged in liquid. Rinse it under cold water to remove the ice glaze, put it into the simmering sauce and allow about half as long again. It's ready when it's opaque white right to the centre. Here that means about 10–12 minutes instead of 6–8.</span></li>
+71	<li><b>Weight and thickness</b><span>Go by the net drained weight. Frozen fillets are often thinner: check them a couple of minutes early.</span></li>
+72	<li><b>Runnier sauce</b><span>If the sauce is too thin after the fish is cooked, lift the fish out and let the sauce reduce a few minutes over high heat, then put it back.</span></li>
+74	<p>The recipe site doesn't mention frozen fish: these tips are mine. Hake or plaice work too.</p>
+77	<h2>Notes</h2>
+79	<p>Red curry paste varies a lot in heat: use less for a mild sauce, more if you like it hot.</p>
+80	<p>Reheat leftovers in a pan over low heat. Better to avoid the microwave and high heat, which dry the fish out.</p>
+81	<p>The site's article also has a second version with curry powder, turmeric and cumin instead of curry paste. Here I followed the recipe card.</p>
+82	<p>A can of coconut milk in Italy is 400 ml: it works perfectly in place of the American 13.5 oz.</p>
+85	<h2>Tags</h2>
+86	<div class="tags"><span class="tag">Fish</span><span class="tag">Cod</span><span class="tag">Curry</span><span class="tag">Coconut</span><span class="tag">Quick</span></div>
+90	<p class="source">Original recipe: <a href="https://cupcake-recipes.com/coconut-curry-cod/" target="_blank" rel="noopener">Cupcake Recipes</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Bacalao al curry y coco — Archivio</title>
+11	<a class="back" href="../../index.html#voce=curry-merluzzo-cocco">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Bacalao al curry y coco</h1>
+15	<p class="sub">Lomos de bacalao cocinados en una salsa de curry rojo y leche de coco, con pimiento y tirabeques crujientes.</p>
+17	<a class="primary" href="https://cupcake-recipes.com/coconut-curry-cod/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#surgelato">Pescado congelado ↓</a>
+23	<img src="https://cupcake-recipes.com/wp-content/uploads/2025/09/coconut-curry-cod.png" alt="Bacalao en salsa de curry rojo y leche de coco" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://cupcake-recipes.com/coconut-curry-cod/" target="_blank" rel="noopener">Cupcake Recipes</a></figcaption>
+28	<div><dt>Raciones</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Preparación</dt><dd>15 min</dd></div>
+30	<div><dt>Cocción</dt><dd>20 min</dd></div>
+31	<div><dt>Total</dt><dd>35 min</dd></div>
+34	<h2>Ingredientes</h2>
+37	<li><span>Lomos de bacalao sin piel (unos 170 g cada uno)</span>{1}</li>
+38	<li><span>Aceite de oliva</span>{1}</li>
+39	<li><span>Cebolla mediana</span>{1}</li>
+40	<li><span>Ajo</span>{1}</li>
+41	<li><span>Jengibre fresco rallado</span>{1}</li>
+42	<li><span>Pasta de curry rojo</span>{1}</li>
+43	<li><span>Leche de coco entera</span>{1}</li>
+44	<li><span>Caldo de verduras</span>{1}</li>
+45	<li><span>Pimiento pequeño, en tiras finas</span>{1}</li>
+46	<li><span>Tirabeques</span>{1}</li>
+47	<li><span>Sal</span>{1}</li>
+48	<li><span>Pimienta negra</span><span>una pizca</span></li>
+49	<li><span>Cilantro fresco picado</span>{1}</li>
+50	<li><span>Lima y arroz (o quinoa) para servir</span><span>al gusto</span></li>
+53	<h2>Preparación</h2>
+55	<li><span><b>Cebolla</b>En una sartén amplia o una cazuela calienta {1} de aceite a fuego medio y cocina {2} cebolla picada 5–7 minutos, hasta que esté blanda.</span></li>
+56	<li><span><b>Ajo y jengibre</b>Añade {1} de ajo picados y {2} de jengibre y deja 1 minuto, hasta que suelten aroma.</span></li>
+57	<li><span><b>El curry</b>Incorpora {1} de pasta de curry y remueve sin parar 1–2 minutos.</span></li>
+58	<li><span><b>Coco y caldo</b>Vierte {1} de leche de coco y {2} de caldo, remueve y lleva a ebullición suave.</span></li>
+59	<li><span><b>Las verduras</b>Añade {1} pimiento en tiras y {2} de tirabeques y cocina 3–5 minutos: deben quedar crujientes. Sazona con {3} de sal y una pizca de pimienta.</span></li>
+60	<li class="key"><span><b>El bacalao</b>Coloca {1} lomos en la salsa y cúbrelos con unas cucharadas de salsa. Tapa y deja hervir suavemente 6–8 minutos, hasta que el pescado se deshaga en láminas con el tenedor. El tiempo depende del grosor.</span></li>
+61	<li><span><b>Sirve</b>Termina con {1} de cilantro picado y gajos de lima. Va bien con arroz o quinoa.</span></li>
+64	<h2 id="surgelato">Con pescado congelado</h2>
+66	<h3>Bacalao o merluza congelados en lomos</h3>
+68	<li><b>Descongelar</b><span>Mejor en la nevera la noche anterior, en un colador sobre un plato, para que el agua escurra. Si tienes prisa: en su bolsa bien cerrada, sumergida en agua fría 30–60 minutos. Nada de agua caliente ni microondas: los bordes empiezan a cocerse.</span></li>
+69	<li><b>Secar</b><span>Sécalo bien con papel de cocina: el pescado congelado suelta mucha agua y aclara la salsa.</span></li>
+70	<li><b>Directamente congelado</b><span>Se puede, porque se cuece sumergido en el líquido. Enjuágalo con agua fría para quitar la capa de hielo, ponlo en la salsa que hierve suave y cuenta aproximadamente la mitad más de tiempo. Está listo cuando está blanco opaco también en el centro. Aquí son unos 10–12 minutos en lugar de 6–8.</span></li>
+71	<li><b>Peso y grosor</b><span>Cuenta el peso neto escurrido. Los lomos congelados suelen ser más finos: compruébalos un par de minutos antes.</span></li>
+72	<li><b>Salsa más líquida</b><span>Si después de cocer el pescado la salsa está demasiado clara, saca el pescado y deja reducir la salsa unos minutos a fuego vivo, luego vuelve a ponerlo.</span></li>
+74	<p>La web de la receta no habla de pescado congelado: estas indicaciones son mías. También sirven la merluza o la platija.</p>
+77	<h2>Notas</h2>
+79	<p>La pasta de curry rojo varía mucho en picante: menos para una salsa suave, más si te gusta fuerte.</p>
+80	<p>Para recalentar las sobras usa una sartén a fuego bajo. Mejor evitar el microondas y el fuego alto, que resecan el pescado.</p>
+81	<p>En el artículo de la web hay también una segunda versión con curry en polvo, cúrcuma y comino en lugar de pasta de curry. Aquí he seguido la ficha de la receta.</p>
+82	<p>Una lata de leche de coco en Italia es de 400 ml: va perfecta en lugar de las 13,5 oz americanas.</p>
+85	<h2>Etiquetas</h2>
+86	<div class="tags"><span class="tag">Pescado</span><span class="tag">Bacalao</span><span class="tag">Curry</span><span class="tag">Coco</span><span class="tag">Rápido</span></div>
+90	<p class="source">Receta original: <a href="https://cupcake-recipes.com/coconut-curry-cod/" target="_blank" rel="noopener">Cupcake Recipes</a> · cantidades pasadas a gramos y preparación resumida.</p>

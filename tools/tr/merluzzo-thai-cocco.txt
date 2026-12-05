@@ -1,0 +1,102 @@
+@en
+5	<title>Thai coconut cod — Archivio</title>
+11	<a class="back" href="../../index.html#voce=merluzzo-thai-cocco">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Thai coconut cod</h1>
+15	<p class="sub">Cod in a coconut, red curry and lime sauce, ready in half an hour in a single pan.</p>
+17	<a class="primary" href="https://dishingouthealth.com/thai-coconut-cod/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#surgelato">Frozen fish ↓</a>
+23	<img src="https://dishingouthealth.com/wp-content/uploads/2023/09/ThaiCoconutCod_Square.jpg" alt="Thai-style coconut cod in a pan" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://dishingouthealth.com/thai-coconut-cod/" target="_blank" rel="noopener">Dishing Out Health</a></figcaption>
+28	<div><dt>Servings</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Prep</dt><dd>10 min</dd></div>
+30	<div><dt>Cooking</dt><dd>20 min</dd></div>
+31	<div><dt>Total</dt><dd>30 min</dd></div>
+34	<h2>Ingredients</h2>
+37	<li><span>Cod fillets, in 4 pieces</span>{1}</li>
+38	<li><span>Salt and black pepper</span><span>to taste</span></li>
+39	<li><span>Extra virgin olive oil</span>{1}</li>
+40	<li><span>Small red pepper, in thin strips</span>{1}</li>
+41	<li><span>Shallots, chopped</span>{1}</li>
+42	<li><span>Garlic</span>{1}</li>
+43	<li><span>Fresh ginger, minced</span>{1}</li>
+44	<li><span>Thai red curry paste</span>{1}</li>
+45	<li><span>Coconut milk</span>{1}</li>
+46	<li><span>Fish sauce</span>{1}</li>
+47	<li><span>Lime juice (about 1 lime)</span>{1}</li>
+48	<li><span>Spring onions, chopped</span>{1}</li>
+49	<li><span>Coriander (or Thai basil)</span>{1}</li>
+50	<li><span>White rice or rice noodles to serve</span><span>as needed</span></li>
+53	<h2>Method</h2>
+55	<li><span><b>The fish</b>Pat {1} of cod dry with kitchen paper and season it well with salt and pepper.</span></li>
+56	<li><span><b>The vegetables</b>In a large frying pan heat {1} of oil over medium heat and cook {2} pepper and {3} chopped shallots for 4–5 minutes, until softened.</span></li>
+57	<li><span><b>The aromatics</b>Add {1} of garlic, {2} of ginger and {3} of curry paste. Stir for 2 minutes and add a pinch of salt.</span></li>
+58	<li><span><b>The coconut</b>Pour in {1} of coconut milk and {2} of fish sauce and bring to a simmer.</span></li>
+59	<li class="key"><span><b>The cod</b>Nestle the fish pieces into the sauce, cover and turn down to medium-low. Simmer gently 10–12 minutes, until it flakes with a fork.</span></li>
+60	<li><span><b>Lime and serve</b>Turn off the heat and add {1} of lime juice. Finish with {2} spring onions and {3} of coriander and serve with rice or rice noodles.</span></li>
+63	<h2 id="surgelato">With frozen fish</h2>
+65	<h3>Frozen cod fillets</h3>
+67	<li><b>Thawing</b><span>Best in the fridge the night before, in a sieve set over a plate, so the water drains away. If you're in a hurry: in its tightly sealed bag, submerged in cold water for 30–60 minutes. No hot water or microwave: the edges start to cook.</span></li>
+68	<li><b>Drying</b><span>Pat it well with kitchen paper: frozen fish releases a lot of water and thins the sauce.</span></li>
+69	<li><b>Straight from frozen</b><span>You can, because it cooks submerged in liquid. Rinse it under cold water to remove the ice glaze, put it into the simmering sauce and allow about half as long again. It's ready when it's opaque white right to the centre. Here that means about 15 minutes instead of 10–12. In this case salt it once it's in the sauce.</span></li>
+70	<li><b>Weight and thickness</b><span>Go by the net drained weight. Frozen fillets are often thinner: check them a couple of minutes early.</span></li>
+71	<li><b>Runnier sauce</b><span>If the sauce is too thin after the fish is cooked, lift the fish out and let the sauce reduce a few minutes over high heat, then put it back.</span></li>
+73	<p>The recipe site doesn't mention frozen fish: these tips are mine.</p>
+76	<h2>Notes</h2>
+78	<p>Red curry paste can be very hot. For a milder sauce use 1 tablespoon of paste plus 1–2 teaspoons of curry powder.</p>
+79	<p>It keeps up to 3 days in the fridge in a closed container. Reheat in a covered pan over medium-low heat, so the fish doesn't dry out.</p>
+80	<p>Fish sauce (nam pla) is sold in Asian shops and in many supermarkets, in the world foods aisle.</p>
+83	<h2>Tags</h2>
+84	<div class="tags"><span class="tag">Fish</span><span class="tag">Cod</span><span class="tag">Thai</span><span class="tag">Coconut</span><span class="tag">Quick</span></div>
+88	<p class="source">Original recipe: <a href="https://dishingouthealth.com/thai-coconut-cod/" target="_blank" rel="noopener">Dishing Out Health</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Bacalao tailandés al coco — Archivio</title>
+11	<a class="back" href="../../index.html#voce=merluzzo-thai-cocco">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Bacalao tailandés al coco</h1>
+15	<p class="sub">Bacalao en una salsa de coco, curry rojo y lima, listo en media hora con una sola sartén.</p>
+17	<a class="primary" href="https://dishingouthealth.com/thai-coconut-cod/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#surgelato">Pescado congelado ↓</a>
+23	<img src="https://dishingouthealth.com/wp-content/uploads/2023/09/ThaiCoconutCod_Square.jpg" alt="Bacalao al coco al estilo tailandés en la sartén" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://dishingouthealth.com/thai-coconut-cod/" target="_blank" rel="noopener">Dishing Out Health</a></figcaption>
+28	<div><dt>Raciones</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Preparación</dt><dd>10 min</dd></div>
+30	<div><dt>Cocción</dt><dd>20 min</dd></div>
+31	<div><dt>Total</dt><dd>30 min</dd></div>
+34	<h2>Ingredientes</h2>
+37	<li><span>Lomos de bacalao, en 4 trozos</span>{1}</li>
+38	<li><span>Sal y pimienta negra</span><span>al gusto</span></li>
+39	<li><span>Aceite de oliva virgen extra</span>{1}</li>
+40	<li><span>Pimiento rojo pequeño, en tiras finas</span>{1}</li>
+41	<li><span>Chalotas picadas</span>{1}</li>
+42	<li><span>Ajo</span>{1}</li>
+43	<li><span>Jengibre fresco picado</span>{1}</li>
+44	<li><span>Pasta de curry rojo tailandés</span>{1}</li>
+45	<li><span>Leche de coco</span>{1}</li>
+46	<li><span>Salsa de pescado</span>{1}</li>
+47	<li><span>Zumo de lima (aprox. 1 lima)</span>{1}</li>
+48	<li><span>Cebolletas picadas</span>{1}</li>
+49	<li><span>Cilantro (o albahaca tailandesa)</span>{1}</li>
+50	<li><span>Arroz blanco o fideos de arroz para servir</span><span>al gusto</span></li>
+53	<h2>Preparación</h2>
+55	<li><span><b>El pescado</b>Seca {1} de bacalao con papel de cocina y salpimiéntalo bien.</span></li>
+56	<li><span><b>Las verduras</b>En una sartén grande calienta {1} de aceite a fuego medio y cocina {2} pimiento y {3} chalotas picadas 4–5 minutos, hasta que se ablanden.</span></li>
+57	<li><span><b>Los aromas</b>Añade {1} de ajo, {2} de jengibre y {3} de pasta de curry. Remueve 2 minutos y añade una pizca de sal.</span></li>
+58	<li><span><b>El coco</b>Vierte {1} de leche de coco y {2} de salsa de pescado y lleva a ebullición suave.</span></li>
+59	<li class="key"><span><b>El bacalao</b>Hunde los trozos de pescado en la salsa, tapa y baja a fuego medio-bajo. Deja hervir suavemente 10–12 minutos, hasta que se deshaga en láminas con el tenedor.</span></li>
+60	<li><span><b>Lima y a la mesa</b>Apaga el fuego y añade {1} de zumo de lima. Termina con {2} cebolletas y {3} de cilantro y sirve con arroz o fideos de arroz.</span></li>
+63	<h2 id="surgelato">Con pescado congelado</h2>
+65	<h3>Lomos de bacalao congelados</h3>
+67	<li><b>Descongelar</b><span>Mejor en la nevera la noche anterior, en un colador sobre un plato, para que el agua escurra. Si tienes prisa: en su bolsa bien cerrada, sumergida en agua fría 30–60 minutos. Nada de agua caliente ni microondas: los bordes empiezan a cocerse.</span></li>
+68	<li><b>Secar</b><span>Sécalo bien con papel de cocina: el pescado congelado suelta mucha agua y aclara la salsa.</span></li>
+69	<li><b>Directamente congelado</b><span>Se puede, porque se cuece sumergido en el líquido. Enjuágalo con agua fría para quitar la capa de hielo, ponlo en la salsa que hierve suave y cuenta aproximadamente la mitad más de tiempo. Está listo cuando está blanco opaco también en el centro. Aquí son unos 15 minutos en lugar de 10–12. En este caso sálalo cuando ya esté en la salsa.</span></li>
+70	<li><b>Peso y grosor</b><span>Cuenta el peso neto escurrido. Los lomos congelados suelen ser más finos: compruébalos un par de minutos antes.</span></li>
+71	<li><b>Salsa más líquida</b><span>Si después de cocer el pescado la salsa está demasiado clara, saca el pescado y deja reducir la salsa unos minutos a fuego vivo, luego vuelve a ponerlo.</span></li>
+73	<p>La web de la receta no habla de pescado congelado: estas indicaciones son mías.</p>
+76	<h2>Notas</h2>
+78	<p>La pasta de curry rojo puede ser muy picante. Para una salsa más suave usa 1 cucharada de pasta más 1–2 cucharaditas de curry en polvo.</p>
+79	<p>En la nevera, en un recipiente cerrado, aguanta hasta 3 días. Recalienta en una sartén tapada a fuego medio-bajo, para que el pescado no se reseque.</p>
+80	<p>La salsa de pescado (nam pla) se encuentra en tiendas asiáticas y en muchos supermercados, en la sección de productos internacionales.</p>
+83	<h2>Etiquetas</h2>
+84	<div class="tags"><span class="tag">Pescado</span><span class="tag">Bacalao</span><span class="tag">Tailandés</span><span class="tag">Coco</span><span class="tag">Rápido</span></div>
+88	<p class="source">Receta original: <a href="https://dishingouthealth.com/thai-coconut-cod/" target="_blank" rel="noopener">Dishing Out Health</a> · cantidades pasadas a gramos y preparación resumida.</p>

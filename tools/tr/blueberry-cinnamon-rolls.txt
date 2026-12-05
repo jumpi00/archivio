@@ -1,0 +1,128 @@
+@en
+5	<title>Blueberry cinnamon rolls — Archivio</title>
+11	<a class="back" href="../../index.html#voce=blueberry-cinnamon-rolls">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Blueberry cinnamon rolls</h1>
+15	<p class="sub">Cinnamon rolls with homemade blueberry sauce and a lemon glaze.</p>
+17	<a class="primary" href="https://krollskorner.com/recipes/the-best-blueberry-cinnamon-rolls/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#cannella">No cinnamon ↓</a>
+23	<img src="https://krollskorner.com/wp-content/uploads/2019/09/BLUEBERRYCINFORBLOG8-1-of-1.jpg" alt="Blueberry cinnamon rolls with glaze" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://krollskorner.com/recipes/the-best-blueberry-cinnamon-rolls/" target="_blank" rel="noopener">Kroll's Korner</a></figcaption>
+28	<div><dt>Pieces</dt><dd>12</dd></div>
+29	<div><dt>Prep</dt><dd>2 h, with rising</dd></div>
+30	<div><dt>Baking</dt><dd>18–20 min</dd></div>
+31	<div><dt>Oven</dt><dd>175 °C</dd></div>
+34	<h2>Ingredients</h2>
+35	<p class="group">Blueberry sauce</p>
+37	<li><span>Fresh or frozen blueberries</span><span>300 g</span></li>
+38	<li><span>Orange juice</span><span>30 ml</span></li>
+39	<li><span>Caster sugar</span><span>50 g</span></li>
+40	<li><span>Cornflour</span><span>12 g</span></li>
+41	<li><span>Water</span><span>30 ml</span></li>
+43	<p class="group">Dough</p>
+45	<li><span>Whole milk</span><span>240 ml</span></li>
+46	<li><span>Butter, at room temperature</span><span>57 g</span></li>
+47	<li><span>Plain (00) flour</span><span>440 g</span></li>
+48	<li><span>Active dry yeast</span><span>7 g</span></li>
+49	<li><span>Caster sugar</span><span>50 g</span></li>
+50	<li><span>Large egg</span><span>1</span></li>
+51	<li><span>Salt</span><span>3 g</span></li>
+52	<li><span>Water</span><span>60 ml</span></li>
+54	<p class="group">Filling</p>
+56	<li><span>Brown sugar</span><span>70 g</span></li>
+57	<li><span>Soft butter</span><span>57 g</span></li>
+58	<li><span>Ground cinnamon</span><span>2 tsp</span></li>
+60	<p class="group">Glaze</p>
+62	<li><span>Icing sugar</span><span>120 g</span></li>
+63	<li><span>Lemon juice</span><span>30 ml</span></li>
+64	<li><span>Milk</span><span>15 ml</span></li>
+67	<h2>Method</h2>
+69	<li><span><b>Blueberry sauce</b>In a small pan over medium heat cook <span class="qty">300 g</span> of blueberries, <span class="qty">50 g</span> of sugar and <span class="qty">30 ml</span> of orange juice until the fruit starts to break down. Add <span class="qty">12 g</span> of cornflour mixed with <span class="qty">30 ml</span> of water and cook until thickened. Some whole blueberries will remain: that's fine. Set aside.</span></li>
+70	<li><span><b>Milk and butter</b>Heat <span class="qty">240 ml</span> of milk until it's about to boil, take it off the heat and melt <span class="qty">57 g</span> of butter in it. Let it cool for 5 minutes: above about 45 °C the yeast won't work.</span></li>
+71	<li><span><b>First mix</b>In the stand mixer with the paddle combine <span class="qty">315 g</span> of flour, <span class="qty">50 g</span> of sugar, <span class="qty">7 g</span> of yeast and <span class="qty">3 g</span> of salt. Add the milk and butter, <span class="qty">60 ml</span> of water and <span class="qty">1</span> egg and mix well.</span></li>
+72	<li><span><b>The rest of the flour</b>Add the remaining <span class="qty">125 g</span> of flour in two goes. When the dough comes together switch to the hook and knead 5 minutes.</span></li>
+73	<li><span><b>Finger test</b>It's ready when it's tacky but doesn't stick to your fingers. If it sticks, add a spoonful of flour and knead again.</span></li>
+74	<li><span><b>First rise</b>Cover and leave to rise 40–60 minutes, until doubled.</span></li>
+75	<li class="key"><span><b>Roll out and fill</b>Roll out a rectangle of about 30×23 cm (use the 23×33 pan as a guide). Brush on <span class="qty">57 g</span> of soft butter, leaving half a centimetre clear at the edge, then sprinkle over <span class="qty">70 g</span> of brown sugar and <span class="qty">2 tsp</span> of cinnamon mixed together.</span></li>
+76	<li><span><b>Blueberries and roll</b>Spread about half the blueberry sauce, roll up as tightly as you can and pinch the edge to seal. The dough is soft: handle it gently, it doesn't matter if a little filling escapes.</span></li>
+77	<li><span><b>Cut and rise again</b>Trim the ends and cut 12 rolls with a sharp knife. Put them in the greased pan cut side up, cover loosely and leave to rise another 20–30 minutes.</span></li>
+78	<li><span><b>Bake and glaze</b>Bake at 175 °C for 18–20 minutes, until just golden. Let them cool, then finish with the glaze (<span class="qty">120 g</span> of icing sugar, <span class="qty">30 ml</span> of lemon juice and <span class="qty">15 ml</span> of milk, whisked) and the leftover blueberry sauce.</span></li>
+81	<h2 id="cannella">How to replace the cinnamon</h2>
+83	<h3>Instead of the 2 teaspoons of cinnamon in the filling</h3>
+85	<li><b>Lemon or orange zest</b><span>The zest of 1 citrus fruit, rubbed into the brown sugar with your fingers until fragrant. The freshest option, perfect with the blueberries and lemon glaze. <span class="q">My favourite.</span></span></li>
+86	<li><b>Cardamom</b><span>A scant teaspoon: it's stronger than cinnamon. Warm and fragrant, very good with blueberries.</span></li>
+87	<li><b>Vanilla</b><span>1 teaspoon of extract, or the seeds of half a pod, mixed into the soft butter. A soft, rounded flavour.</span></li>
+88	<li><b>Ginger and nutmeg</b><span>½ teaspoon of ground ginger plus a pinch of nutmeg. The closest to cinnamon for that "spiced" effect.</span></li>
+89	<li><b>Allspice</b><span>1 teaspoon. It recalls cinnamon and cloves together, without being either.</span></li>
+90	<li><b>Nothing</b><span>You can also leave it out: the butter, brown sugar and blueberry filling holds up on its own.</span></li>
+92	<p>Keep the brown sugar either way: it gives the filling its caramel side. Blends like "pumpkin spice" or "mixed spice" contain cinnamon, so they're no good if you're avoiding it.</p>
+95	<h2>Notes</h2>
+97	<p>With fresh yeast you need about 20 g, dissolved in the warm milk.</p>
+98	<p>With frozen blueberries the sauce takes a few minutes longer to thicken.</p>
+101	<h2>Tags</h2>
+102	<div class="tags"><span class="tag">Dessert</span><span class="tag">Leavened</span><span class="tag">Blueberries</span><span class="tag">Cinnamon</span><span class="tag">Oven</span><span class="tag">Breakfast</span></div>
+106	<p class="source">Original recipe: <a href="https://krollskorner.com/recipes/the-best-blueberry-cinnamon-rolls/" target="_blank" rel="noopener">Kroll's Korner</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Rollos de canela y arándanos — Archivio</title>
+11	<a class="back" href="../../index.html#voce=blueberry-cinnamon-rolls">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Rollos de canela y arándanos</h1>
+15	<p class="sub">Rollos de canela con salsa de arándanos casera y glaseado de limón.</p>
+17	<a class="primary" href="https://krollskorner.com/recipes/the-best-blueberry-cinnamon-rolls/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#cannella">Sin canela ↓</a>
+23	<img src="https://krollskorner.com/wp-content/uploads/2019/09/BLUEBERRYCINFORBLOG8-1-of-1.jpg" alt="Rollos de canela y arándanos con glaseado" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://krollskorner.com/recipes/the-best-blueberry-cinnamon-rolls/" target="_blank" rel="noopener">Kroll's Korner</a></figcaption>
+28	<div><dt>Piezas</dt><dd>12</dd></div>
+29	<div><dt>Preparación</dt><dd>2 h, con fermentaciones</dd></div>
+30	<div><dt>Cocción</dt><dd>18–20 min</dd></div>
+31	<div><dt>Horno</dt><dd>175 °C</dd></div>
+34	<h2>Ingredientes</h2>
+35	<p class="group">Salsa de arándanos</p>
+37	<li><span>Arándanos frescos o congelados</span><span>300 g</span></li>
+38	<li><span>Zumo de naranja</span><span>30 ml</span></li>
+39	<li><span>Azúcar blanco</span><span>50 g</span></li>
+40	<li><span>Maicena</span><span>12 g</span></li>
+41	<li><span>Agua</span><span>30 ml</span></li>
+43	<p class="group">Masa</p>
+45	<li><span>Leche entera</span><span>240 ml</span></li>
+46	<li><span>Mantequilla, a temperatura ambiente</span><span>57 g</span></li>
+47	<li><span>Harina de trigo 00</span><span>440 g</span></li>
+48	<li><span>Levadura seca activa</span><span>7 g</span></li>
+49	<li><span>Azúcar blanco</span><span>50 g</span></li>
+50	<li><span>Huevo grande</span><span>1</span></li>
+51	<li><span>Sal</span><span>3 g</span></li>
+52	<li><span>Agua</span><span>60 ml</span></li>
+54	<p class="group">Relleno</p>
+56	<li><span>Azúcar moreno</span><span>70 g</span></li>
+57	<li><span>Mantequilla blanda</span><span>57 g</span></li>
+58	<li><span>Canela molida</span><span>2 cucharaditas</span></li>
+60	<p class="group">Glaseado</p>
+62	<li><span>Azúcar glas</span><span>120 g</span></li>
+63	<li><span>Zumo de limón</span><span>30 ml</span></li>
+64	<li><span>Leche</span><span>15 ml</span></li>
+67	<h2>Preparación</h2>
+69	<li><span><b>Salsa de arándanos</b>En un cazo a fuego medio cuece <span class="qty">300 g</span> de arándanos, <span class="qty">50 g</span> de azúcar y <span class="qty">30 ml</span> de zumo de naranja hasta que la fruta empiece a deshacerse. Añade <span class="qty">12 g</span> de maicena disuelta en <span class="qty">30 ml</span> de agua y cuece hasta que espese. Quedan algunos arándanos enteros: está bien así. Reserva.</span></li>
+70	<li><span><b>Leche y mantequilla</b>Calienta <span class="qty">240 ml</span> de leche hasta que esté a punto de hervir, retira del fuego y derrite en ella <span class="qty">57 g</span> de mantequilla. Deja templar 5 minutos: por encima de unos 45 °C la levadura no trabaja.</span></li>
+71	<li><span><b>Primer amasado</b>En la amasadora con la pala junta <span class="qty">315 g</span> de harina, <span class="qty">50 g</span> de azúcar, <span class="qty">7 g</span> de levadura y <span class="qty">3 g</span> de sal. Añade la leche con la mantequilla, <span class="qty">60 ml</span> de agua y <span class="qty">1</span> huevo y mezcla bien.</span></li>
+72	<li><span><b>El resto de la harina</b>Añade los <span class="qty">125 g</span> de harina que quedan en dos veces. Cuando la masa se compacte cambia al gancho y amasa 5 minutos.</span></li>
+73	<li><span><b>Prueba del dedo</b>Está lista cuando está pegajosa pero no se queda en los dedos. Si se pega, añade una cucharada de harina y vuelve a amasar.</span></li>
+74	<li><span><b>Primera fermentación</b>Tapa y deja fermentar 40–60 minutos, hasta que doble.</span></li>
+75	<li class="key"><span><b>Estira y rellena</b>Estira un rectángulo de unos 30×23 cm (el molde de 23×33 sirve de referencia). Pinta con <span class="qty">57 g</span> de mantequilla blanda dejando libre medio centímetro de borde, y reparte <span class="qty">70 g</span> de azúcar moreno y <span class="qty">2 cucharaditas</span> de canela mezclados.</span></li>
+76	<li><span><b>Arándanos y rollo</b>Extiende aproximadamente la mitad de la salsa de arándanos, enrolla lo más apretado posible y pellizca el borde para cerrar. La masa es blanda: trabájala con cuidado, no pasa nada si se sale un poco de relleno.</span></li>
+77	<li><span><b>Corta y deja fermentar otra vez</b>Recorta los extremos y corta 12 rollos con un cuchillo afilado. Ponlos en el molde engrasado con el corte hacia arriba, tapa sin apretar y deja fermentar otros 20–30 minutos.</span></li>
+78	<li><span><b>Cocción y glaseado</b>Hornea a 175 °C 18–20 minutos, hasta que estén ligeramente dorados. Deja enfriar y termina con el glaseado (<span class="qty">120 g</span> de azúcar glas, <span class="qty">30 ml</span> de zumo de limón y <span class="qty">15 ml</span> de leche batidos) y la salsa de arándanos que sobró.</span></li>
+81	<h2 id="cannella">Cómo sustituir la canela</h2>
+83	<h3>En lugar de las 2 cucharaditas de canela del relleno</h3>
+85	<li><b>Ralladura de limón o naranja</b><span>La ralladura de 1 cítrico, frotada con los dedos en el azúcar moreno hasta que huela. La opción más fresca, perfecta con los arándanos y el glaseado de limón. <span class="q">Mi preferida.</span></span></li>
+86	<li><b>Cardamomo</b><span>1 cucharadita escasa: es más intenso que la canela. Cálido y aromático, muy bueno con arándanos.</span></li>
+87	<li><b>Vainilla</b><span>1 cucharadita de extracto, o las semillas de media vaina, mezcladas en la mantequilla blanda. Sabor suave y redondo.</span></li>
+88	<li><b>Jengibre y nuez moscada</b><span>½ cucharadita de jengibre en polvo más una pizca de nuez moscada. Lo más parecido a la canela como efecto «especiado».</span></li>
+89	<li><b>Pimienta de Jamaica</b><span>1 cucharadita. Recuerda a la canela y el clavo juntos, sin serlo.</span></li>
+90	<li><b>Nada</b><span>También puedes omitirla: el relleno de mantequilla, azúcar moreno y arándanos se sostiene solo.</span></li>
+92	<p>El azúcar moreno mantenlo igualmente: es el que da la parte caramelizada del relleno. Las mezclas tipo «pumpkin spice» o «mixed spice» llevan canela, así que no sirven si la estás evitando.</p>
+95	<h2>Notas</h2>
+97	<p>Con levadura fresca hacen falta unos 20 g, disueltos en la leche tibia.</p>
+98	<p>Con arándanos congelados la salsa tarda unos minutos más en espesar.</p>
+101	<h2>Etiquetas</h2>
+102	<div class="tags"><span class="tag">Dulce</span><span class="tag">Masas</span><span class="tag">Arándanos</span><span class="tag">Canela</span><span class="tag">Horno</span><span class="tag">Desayuno</span></div>
+106	<p class="source">Receta original: <a href="https://krollskorner.com/recipes/the-best-blueberry-cinnamon-rolls/" target="_blank" rel="noopener">Kroll's Korner</a> · cantidades pasadas a gramos y preparación resumida.</p>

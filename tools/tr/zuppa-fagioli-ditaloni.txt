@@ -1,0 +1,96 @@
+@en
+5	<title>Bean soup with ditaloni — Archivio</title>
+11	<a class="back" href="../../index.html#voce=zuppa-fagioli-ditaloni">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Bean soup with ditaloni</h1>
+15	<p class="sub">Homemade pasta e fagioli, blended with a stick blender and with a little tomato for the deep red colour. The base never changes, the rest is done by feel.</p>
+19	<div><dt>Servings</dt><dd data-porzioni>4</dd></div>
+20	<div><dt>Prep</dt><dd>10 min</dd></div>
+21	<div><dt>Cooking</dt><dd>~50 min</dd></div>
+22	<div><dt>Difficulty</dt><dd>Easy</dd></div>
+25	<h2>Ingredients</h2>
+27	<p class="group">Base and herbs</p>
+29	<li><span>Extra virgin olive oil</span>{1}</li>
+30	<li><span>Garlic</span>{1}</li>
+31	<li><span>Rosemary</span>{1}</li>
+32	<li><span>Bay leaves</span>{1}</li>
+33	<li><span>Sage</span>{1}</li>
+34	<li><span>Chilli (optional)</span>{1}</li>
+36	<p class="group">Soup</p>
+38	<li><span>Cooked beans, drained (borlotti, or borlotti and cannellini)</span>{1}</li>
+39	<li><span>Water</span>{1}</li>
+40	<li><span>Medium potato</span>{1}</li>
+41	<li><span>Stock cube</span>{1}</li>
+42	<li><span>Hot water for the stock</span>{1}</li>
+43	<li><span>Tomato paste (or {1} of peeled tomatoes/passata)</span>{2}</li>
+44	<li><span>Ditaloni pasta</span>{1}</li>
+45	<li><span>Salt (the stock cube is already salty)</span><span>to taste</span></li>
+48	<h2>Method</h2>
+50	<li><span><b>Oil and garlic</b>Heat {1} of oil in a pot and brown {2} of garlic well.</span></li>
+51	<li><span><b>The stock</b>Meanwhile make the stock: dissolve {1} in {2} of hot water and set it aside. A stock cube is quicker and you don't have to wait.</span></li>
+52	<li><span><b>The herbs</b>Once the oil and garlic are nicely browned, add whatever herbs you have: {1} of rosemary, {2} of bay, {3} of sage.</span></li>
+53	<li><span><b>The beans</b>Add {1} of beans and let them cook for a few minutes.</span></li>
+54	<li><span><b>Water and chilli</b>Pour in {1} of water, add {2} chilli if you like and let it cook for a while.</span></li>
+55	<li><span><b>The potato</b>Meanwhile peel {1} and cut it into chunks. Put it in the pot and let it cook well.</span></li>
+56	<li class="key"><span><b>Stock into the pot</b>When it has been boiling for a while, start pouring in the stock so the potato cooks through. You can add it all at once or a little at a time, it makes little difference: if you keep some aside, add it later with the pasta.</span></li>
+57	<li><span><b>The tomato</b>Add {1} of tomato paste (or {2} of peeled tomatoes or passata) so the soup gets that deep red colour. You can add it before or after blending, it makes little difference: just do it before the pasta.</span></li>
+58	<li><span><b>Ten more minutes</b>When the texture looks about right, let it cook for about ten more minutes.</span></li>
+59	<li class="key"><span><b>Blend</b>Scoop out some whole beans and set them aside. Remove the bay leaves and the rosemary sprig, blend everything with a stick blender and put the whole beans back in the pot.</span></li>
+60	<li><span><b>The pasta</b>If you hadn't added all the stock, add the rest now. Add {1} of ditaloni and check the salt. When the pasta is cooked, the soup is ready.</span></li>
+63	<h2>Notes</h2>
+65	<p>It's done a bit by feel: the base is always this, then you add more or less depending on how it's going.</p>
+66	<p>The beans can be just borlotti, or borlotti and cannellini together.</p>
+67	<p>With dried beans: soak them the night before and cook them for at least 45–50 minutes from the boil.</p>
+68	<p>The pasta soaks up a lot of liquid: if the soup gets too thick, loosen it with stock or hot water. For a brothier soup use less pasta, about 250 g per 4 servings.</p>
+69	<p>The quantities come from Il Cucchiaio d'Argento. Sage, chilli, potato and salt are estimates.</p>
+72	<h2>Tags</h2>
+73	<div class="tags"><span class="tag">First course</span><span class="tag">Soup</span><span class="tag">Legumes</span><span class="tag">Pasta</span><span class="tag">Winter</span></div>
+77	<p class="source">Family recipe, as told out loud · quantities from Il Cucchiaio d'Argento. Translated from Italian.</p>
+@es
+5	<title>Sopa de alubias con ditaloni — Archivio</title>
+11	<a class="back" href="../../index.html#voce=zuppa-fagioli-ditaloni">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Sopa de alubias con ditaloni</h1>
+15	<p class="sub">La pasta e fagioli de casa, triturada con la batidora y con un poco de tomate para ese rojo oscuro. La base es siempre la misma, el resto va a ojo.</p>
+19	<div><dt>Raciones</dt><dd data-porzioni>4</dd></div>
+20	<div><dt>Preparación</dt><dd>10 min</dd></div>
+21	<div><dt>Cocción</dt><dd>~50 min</dd></div>
+22	<div><dt>Dificultad</dt><dd>Fácil</dd></div>
+25	<h2>Ingredientes</h2>
+27	<p class="group">Sofrito y hierbas</p>
+29	<li><span>Aceite de oliva virgen extra</span>{1}</li>
+30	<li><span>Ajo</span>{1}</li>
+31	<li><span>Romero</span>{1}</li>
+32	<li><span>Laurel</span>{1}</li>
+33	<li><span>Salvia</span>{1}</li>
+34	<li><span>Guindilla (opcional)</span>{1}</li>
+36	<p class="group">Sopa</p>
+38	<li><span>Alubias ya cocidas, escurridas (borlotti, o borlotti y cannellini)</span>{1}</li>
+39	<li><span>Agua</span>{1}</li>
+40	<li><span>Patata mediana</span>{1}</li>
+41	<li><span>Pastilla de caldo</span>{1}</li>
+42	<li><span>Agua caliente para el caldo</span>{1}</li>
+43	<li><span>Concentrado de tomate (o {1} de tomate pelado/triturado)</span>{2}</li>
+44	<li><span>Pasta ditaloni</span>{1}</li>
+45	<li><span>Sal (la pastilla de caldo ya es salada)</span><span>al gusto</span></li>
+48	<h2>Preparación</h2>
+50	<li><span><b>Aceite y ajo</b>En una olla calienta {1} de aceite y dora bien {2} de ajo.</span></li>
+51	<li><span><b>El caldo</b>Mientras tanto prepara el caldo: disuelve {1} en {2} de agua caliente y resérvalo. Con la pastilla es más rápido y no tienes que esperar.</span></li>
+52	<li><span><b>Las hierbas</b>Cuando el aceite y el ajo estén bien dorados añade las hierbas que tengas: {1} de romero, {2} de laurel, {3} de salvia.</span></li>
+53	<li><span><b>Las alubias</b>Añade {1} de alubias y deja que se hagan unos minutos.</span></li>
+54	<li><span><b>Agua y guindilla</b>Vierte {1} de agua, añade {2} guindilla si te apetece y deja cocer un rato.</span></li>
+55	<li><span><b>La patata</b>Mientras tanto pela {1} y córtala en trozos. Ponla en la olla y deja que se haga bien.</span></li>
+56	<li class="key"><span><b>El caldo a la olla</b>Cuando ya lleve un rato hirviendo, empieza a echar el caldo para que la patata se cueza bien. Puedes echarlo todo de golpe o poco a poco, cambia poco: si guardas un poco, lo añades luego con la pasta.</span></li>
+57	<li><span><b>El tomate</b>Añade {1} de concentrado (o {2} de tomate pelado o triturado) para que la sopa coja ese rojo oscuro. Puedes ponerlo antes o después de triturar, cambia poco: lo importante es hacerlo antes de la pasta.</span></li>
+58	<li><span><b>Diez minutos más</b>Cuando la textura te parezca la buena, deja cocer unos diez minutos más.</span></li>
+59	<li class="key"><span><b>Tritura</b>Aparta unas cuantas alubias enteras. Quita el laurel y la ramita de romero, tritúralo todo con la batidora y vuelve a poner las alubias enteras en la olla.</span></li>
+60	<li><span><b>La pasta</b>Si no habías echado todo el caldo, añade ahora el que queda. Echa {1} de ditaloni y prueba de sal. Cuando la pasta esté hecha, la sopa está lista.</span></li>
+63	<h2>Notas</h2>
+65	<p>Se hace un poco a ojo: la base es siempre esta, luego se pone más o menos de cada cosa según vaya.</p>
+66	<p>Las alubias pueden ser solo borlotti, o borlotti y cannellini juntas.</p>
+67	<p>Con alubias secas: déjalas en remojo la noche anterior y cuécelas al menos 45–50 minutos desde que hierva el agua.</p>
+68	<p>La pasta absorbe mucho líquido: si la sopa espesa demasiado, alárgala con caldo o agua caliente. Para una sopa más caldosa pon menos pasta, unos 250 g por cada 4 raciones.</p>
+69	<p>Las cantidades vienen de Il Cucchiaio d'Argento. Salvia, guindilla, patata y sal son estimaciones.</p>
+72	<h2>Etiquetas</h2>
+73	<div class="tags"><span class="tag">Primero</span><span class="tag">Sopa</span><span class="tag">Legumbres</span><span class="tag">Pasta</span><span class="tag">Invierno</span></div>
+77	<p class="source">Receta de casa, contada de viva voz · cantidades de Il Cucchiaio d'Argento. Traducida del italiano.</p>

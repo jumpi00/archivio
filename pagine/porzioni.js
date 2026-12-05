@@ -42,9 +42,10 @@
     return r.map(frac).join("–") + (one ? " " + (last > 1 ? many : one) : "");
   }
 
-  const label = box.dataset.label || "Porzioni";
+  const T = d => (window.t || (x => x.it))(d);
+  const label = box.dataset.label || T({ it: "Porzioni", en: "Servings", es: "Raciones" });
   box.innerHTML = `<span class="field-label">${label}</span>
-    <div class="stepper"><button type="button" aria-label="Meno">−</button><output></output><button type="button" aria-label="Più">+</button></div>`;
+    <div class="stepper"><button type="button" aria-label="${T({ it: "Meno", en: "Fewer", es: "Menos" })}">−</button><output></output><button type="button" aria-label="${T({ it: "Più", en: "More", es: "Más" })}">+</button></div>`;
   const [minus, plus] = box.querySelectorAll("button");
   const out = box.querySelector("output");
 

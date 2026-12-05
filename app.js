@@ -1,6 +1,18 @@
 (() => {
-  const { title, items } = window.HUB;
-  const categories = [...new Set(items.map(i => i.category))].sort((a, b) => a.localeCompare(b, "it"));
+  // lingua: la sceglie pagine/lingua.js (dispositivo o scelta salvata); testi delle voci in traduzioni.js
+  const LANG = window.hubLang || "it";
+  const T = d => d[LANG] ?? d.it;
+  const LOCALE = { it: "it-IT", en: "en-GB", es: "es-ES" }[LANG] || "it-IT";
+  const TR = (window.HUB_TR || {})[LANG];
+  const trItem = i => {
+    const x = TR && TR.items[i.id];
+    if (!x) return i;
+    const url = /^pagine\/ricette\/[^/]+\.html$/.test(i.url || "") ? i.url.replace(/\.html$/, `.${LANG}.html`) : i.url;
+    return { ...i, ...x, url, category: TR.categories[i.category] || i.category, tags: (i.tags || []).map(t => TR.tags[t] || t) };
+  };
+  const { title } = window.HUB;
+  const items = window.HUB.items.map(trItem);
+  const categories = [...new Set(items.map(i => i.category))].sort((a, b) => a.localeCompare(b, LOCALE));
   const byId = Object.fromEntries(items.map(i => [i.id, i]));
   const $ = s => document.querySelector(s);
 
@@ -13,10 +25,10 @@
   const order = Object.fromEntries(items.map((i, n) => [i.id, n]));
   const byDate = (a, b) => (a.date || "").localeCompare(b.date || "") || order[a.id] - order[b.id];
   const SORTS = [
-    { key: "new", label: "Più recenti", fn: (a, b) => byDate(b, a) },
-    { key: "old", label: "Meno recenti", fn: byDate }
+    { key: "new", label: T({ it: "Più recenti", en: "Newest", es: "Más recientes" }), fn: (a, b) => byDate(b, a) },
+    { key: "old", label: T({ it: "Meno recenti", en: "Oldest", es: "Más antiguas" }), fn: byDate }
   ];
-  const ALPHA = (a, b) => a.title.localeCompare(b.title, "it");
+  const ALPHA = (a, b) => a.title.localeCompare(b.title, LOCALE);
   const currentSort = () => SORTS.find(s => s.key === state.sort) || SORTS[0];
 
   const state = {
@@ -42,8 +54,8 @@
     });
     const text = await r.text();
     const data = text ? JSON.parse(text) : null;
-    if (r.status === 404) throw new Error("Manca la tabella su Supabase: lancia sql/002-archiviate.sql");
-    if (!r.ok) throw new Error((data && data.message) || `Errore ${r.status}`);
+    if (r.status === 404) throw new Error(T({ it: "Manca la tabella su Supabase: lancia sql/002-archiviate.sql", en: "Missing Supabase table: run sql/002-archiviate.sql", es: "Falta la tabla en Supabase: ejecuta sql/002-archiviate.sql" }));
+    if (!r.ok) throw new Error((data && data.message) || `${T({ it: "Errore", en: "Error", es: "Error" })} ${r.status}`);
     return data;
   }
   const pinStore = {
@@ -62,7 +74,7 @@
 
   async function withPin(pin, fn) {
     const ok = await fn(pin);
-    if (!ok) { pinStore.set(null); throw new Error("PIN sbagliato"); }
+    if (!ok) { pinStore.set(null); throw new Error(T({ it: "PIN sbagliato", en: "Wrong PIN", es: "PIN incorrecto" })); }
     pinStore.set(pin);
     const old = legacy();
     for (const [id, a] of Object.entries(old)) await api("rpc/archivio_archive", { p_id: id, p_note: a.note, p_pin: pin, p_date: a.date });
@@ -70,7 +82,7 @@
     await loadArchived();
   }
   const isArchived = id => Object.hasOwn(state.archived, id);
-  const fmtDate = d => new Date(d).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" });
+  const fmtDate = d => new Date(d).toLocaleDateString(LOCALE, { day: "numeric", month: "short", year: "numeric" });
 
   const ICON = {
     bookmark: '<svg viewBox="0 0 24 24"><path d="M6.5 3.5h11v17L12 16l-5.5 4.5z"/></svg>',
@@ -89,6 +101,23 @@
   document.title = title;
   $("#brand").textContent = title;
 
+  // testi fissi di index.html
+  const STATIC = {
+    "#archivedBtn": ["aria-label", { it: "Schede archiviate", en: "Archived cards", es: "Fichas archivadas" }],
+    "#infoBtn": ["aria-label", { it: "Come aggiungere una pagina", en: "How to add a page", es: "Cómo añadir una página" }],
+    "#sortBtn": ["aria-label", { it: "Ordina", en: "Sort", es: "Ordenar" }],
+    "#sheetClose": ["aria-label", { it: "Chiudi", en: "Close", es: "Cerrar" }],
+    "#q": ["placeholder", { it: "Cerca…", en: "Search…", es: "Buscar…" }],
+    '#tabs [data-view="cards"]': ["text", { it: "Card", en: "Cards", es: "Fichas" }],
+    '#tabs [data-view="index"]': ["text", { it: "Indice", en: "Index", es: "Índice" }],
+    '#tabs [data-view="saved"]': ["text", { it: "Preferiti", en: "Saved", es: "Favoritos" }]
+  };
+  for (const [sel, [attr, d]] of Object.entries(STATIC)) {
+    const el = $(sel);
+    if (el) attr === "text" ? el.textContent = T(d) : el.setAttribute(attr, T(d));
+  }
+  $("#filtersBtn").firstChild.textContent = T({ it: "Filtri", en: "Filters", es: "Filtros" }) + " ";
+
   // ---------- filtering ----------
   function visible() {
     const q = norm(state.q.trim());
@@ -106,7 +135,7 @@
   // ---------- render ----------
   function saveBtn(i, cls = "save") {
     const on = state.saved.has(i.id);
-    return `<button class="${cls}" data-save="${esc(i.id)}" aria-pressed="${on}" aria-label="${on ? "Rimuovi dai preferiti" : "Aggiungi ai preferiti"}">${ICON.bookmark}${cls === "save" ? "" : `<span>${on ? "Salvato" : "Salva"}</span>`}</button>`;
+    return `<button class="${cls}" data-save="${esc(i.id)}" aria-pressed="${on}" aria-label="${on ? T({ it: "Rimuovi dai preferiti", en: "Remove from saved", es: "Quitar de favoritos" }) : T({ it: "Aggiungi ai preferiti", en: "Add to saved", es: "Añadir a favoritos" })}">${ICON.bookmark}${cls === "save" ? "" : `<span>${on ? T({ it: "Salvato", en: "Saved", es: "Guardado" }) : T({ it: "Salva", en: "Save", es: "Guardar" })}</span>`}</button>`;
   }
 
   function card(i) {
@@ -121,15 +150,15 @@
       </div>
       ${i.subtitle ? `<p class="card-sub">${esc(i.subtitle)}</p>` : ""}
       ${isArchived(i.id) ? archivedNote(i.id) : ""}
-      ${rel ? `<p class="card-meta">${ICON.link}${rel} ${rel === 1 ? "collegamento" : "collegamenti"}</p>` : ""}
-      ${!i.url ? `<span class="soon">— pagina da creare</span>` : ""}
+      ${rel ? `<p class="card-meta">${ICON.link}${rel} ${rel === 1 ? T({ it: "collegamento", en: "link", es: "enlace" }) : T({ it: "collegamenti", en: "links", es: "enlaces" })}</p>` : ""}
+      ${!i.url ? `<span class="soon">— ${T({ it: "pagina da creare", en: "page to be created", es: "página por crear" })}</span>` : ""}
       <div class="tags">${shown.map(t => `<span class="tag">${esc(t)}</span>`).join("")}${tags.length > shown.length ? `<span class="tag more">+${tags.length - shown.length}</span>` : ""}</div>
     </article>`;
   }
 
   function archivedNote(id) {
     const a = state.archived[id];
-    return `<p class="archived-note"><span>Archiviata il ${esc(fmtDate(a.date))}</span>${a.note ? esc(a.note) : "<i>Nessun commento</i>"}</p>`;
+    return `<p class="archived-note"><span>${T({ it: "Archiviata il", en: "Archived on", es: "Archivada el" })} ${esc(fmtDate(a.date))}</span>${a.note ? esc(a.note) : `<i>${T({ it: "Nessun commento", en: "No comment", es: "Sin comentario" })}</i>`}</p>`;
   }
 
   function indexView(list) {
@@ -155,36 +184,36 @@
     $("#filterCount").textContent = n || "";
     const sort = currentSort();
     $("#status").textContent = state.view === "archived"
-      ? `${list.length} ${list.length === 1 ? "archiviata" : "archiviate"} · ${sort.label}`
-      : `${list.length} ${list.length === 1 ? "voce" : "voci"} · ${state.view === "index" ? "A → Z" : sort.label}`;
+      ? `${list.length} ${list.length === 1 ? T({ it: "archiviata", en: "archived", es: "archivada" }) : T({ it: "archiviate", en: "archived", es: "archivadas" })} · ${sort.label}`
+      : `${list.length} ${list.length === 1 ? T({ it: "voce", en: "item", es: "entrada" }) : T({ it: "voci", en: "items", es: "entradas" })} · ${state.view === "index" ? "A → Z" : sort.label}`;
 
     let html;
     if (!list.length) {
       html = state.view === "saved" && !state.saved.size
-        ? `<div class="empty"><strong>Nessun preferito</strong>Tocca il segnalibro su una card per salvarla qui.</div>`
+        ? `<div class="empty"><strong>${T({ it: "Nessun preferito", en: "Nothing saved", es: "Ningún favorito" })}</strong>${T({ it: "Tocca il segnalibro su una card per salvarla qui.", en: "Tap the bookmark on a card to save it here.", es: "Toca el marcador de una ficha para guardarla aquí." })}</div>`
         : state.view === "archived" && !Object.keys(state.archived).length
-        ? `<div class="empty"><strong>Nessuna scheda archiviata</strong>Apri una scheda e tocca «Archivia» per toglierla dalla lista.</div>`
-        : `<div class="empty"><strong>Niente da mostrare</strong>Prova a cambiare la ricerca o i filtri.</div>`;
+        ? `<div class="empty"><strong>${T({ it: "Nessuna scheda archiviata", en: "No archived cards", es: "Ninguna ficha archivada" })}</strong>${T({ it: "Apri una scheda e tocca «Archivia» per toglierla dalla lista.", en: "Open a card and tap “Archive” to take it off the list.", es: "Abre una ficha y toca «Archivar» para quitarla de la lista." })}</div>`
+        : `<div class="empty"><strong>${T({ it: "Niente da mostrare", en: "Nothing to show", es: "Nada que mostrar" })}</strong>${T({ it: "Prova a cambiare la ricerca o i filtri.", en: "Try changing the search or the filters.", es: "Prueba a cambiar la búsqueda o los filtros." })}</div>`;
     } else if (state.view === "index") {
       html = indexView(list);
     } else {
       html = `<div class="grid">${list.map(card).join("")}</div>`;
     }
-    if (state.view === "archived") html = `<button class="archive-link" data-view="cards">← Torna alle schede</button>` + html;
+    if (state.view === "archived") html = `<button class="archive-link" data-view="cards">← ${T({ it: "Torna alle schede", en: "Back to the cards", es: "Volver a las fichas" })}</button>` + html;
     $("#main").innerHTML = html;
     if (!$("#filtersPop").hidden) renderFilters();
   }
 
   function renderFilters() {
-    const allTags = [...new Set(items.flatMap(i => i.tags || []))].sort((a, b) => a.localeCompare(b, "it"));
+    const allTags = [...new Set(items.flatMap(i => i.tags || []))].sort((a, b) => a.localeCompare(b, LOCALE));
     $("#filtersPop").innerHTML = `
-      <h4>Categoria</h4>
+      <h4>${T({ it: "Categoria", en: "Category", es: "Categoría" })}</h4>
       <div class="chips">${categories.map(c =>
         `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cats.has(c)}">${esc(c)}</button>`).join("")}</div>
-      <h4>Tag</h4>
+      <h4>${T({ it: "Tag", en: "Tags", es: "Etiquetas" })}</h4>
       <div class="chips">${allTags.map(t =>
         `<button class="chip" data-tag="${esc(t)}" aria-pressed="${state.tags.has(t)}">${esc(t)}</button>`).join("")}</div>
-      <div class="pop-foot"><button class="link-btn" data-clear>Azzera filtri</button></div>`;
+      <div class="pop-foot"><button class="link-btn" data-clear>${T({ it: "Azzera filtri", en: "Clear filters", es: "Quitar filtros" })}</button></div>`;
   }
 
   // ---------- sheet ----------
@@ -207,7 +236,7 @@
     if (state.restoring && state.restoring !== id) state.restoring = null;
     if (!i) return closeSheet();
     document.title = `${i.title} — ${title}`;
-    const meta = [i.category, i.subtitle, i.date && new Date(i.date).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" })].filter(Boolean).join(" · ");
+    const meta = [i.category, i.subtitle, i.date && new Date(i.date).toLocaleDateString(LOCALE, { day: "numeric", month: "short", year: "numeric" })].filter(Boolean).join(" · ");
     const rel = (i.related || []).map(r => byId[r]).filter(Boolean);
     const ext = isExternal(i.url);
     openSheet(`
@@ -217,11 +246,11 @@
       ${archiveBlock(i)}
       ${i.description ? `<p class="desc">${esc(i.description)}</p>` : ""}
       <a class="pill-btn primary" ${i.url ? `href="${esc(i.url)}"${ext ? ' target="_blank" rel="noopener"' : ""}` : 'aria-disabled="true"'}>
-        ${ext ? ICON.open : ICON.arrow}${i.url ? (ext ? "Apri link" : "Apri pagina") : "Pagina non ancora creata"}
+        ${ext ? ICON.open : ICON.arrow}${i.url ? (ext ? T({ it: "Apri link", en: "Open link", es: "Abrir enlace" }) : T({ it: "Apri pagina", en: "Open page", es: "Abrir página" })) : T({ it: "Pagina non ancora creata", en: "Page not created yet", es: "Página aún no creada" })}
       </a>
-      ${rel.length ? `<h5>Collegati</h5>${rel.map(r => `
+      ${rel.length ? `<h5>${T({ it: "Collegati", en: "Related", es: "Relacionadas" })}</h5>${rel.map(r => `
         <button class="rel" data-open="${esc(r.id)}">${ICON.arrow}<span>${esc(r.title)}<small>${esc([r.category, r.subtitle].filter(Boolean).join(" · "))}</small></span></button>`).join("")}` : ""}
-      ${(i.tags || []).length ? `<h5>Tag</h5><div class="tags" style="--c:${color(i)}">${i.tags.map(t => `<button class="tag" data-filter-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
+      ${(i.tags || []).length ? `<h5>${T({ it: "Tag", en: "Tags", es: "Etiquetas" })}</h5><div class="tags" style="--c:${color(i)}">${i.tags.map(t => `<button class="tag" data-filter-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
     `);
   }
 
@@ -233,29 +262,29 @@
       if (state.restoring === i.id) return `<div class="archived-box">${archivedNote(i.id)}
         <form class="archive-form" data-restore-form="${esc(i.id)}">${pinField()}
           <p class="archive-msg" id="archiveMsg"></p>
-          <div class="archive-actions"><button type="button" class="link-btn" data-archive-cancel>Annulla</button><button type="submit" class="pill-btn primary">${ICON.restore}Ripristina</button></div>
+          <div class="archive-actions"><button type="button" class="link-btn" data-archive-cancel>${T({ it: "Annulla", en: "Cancel", es: "Cancelar" })}</button><button type="submit" class="pill-btn primary">${ICON.restore}${T({ it: "Ripristina", en: "Restore", es: "Restaurar" })}</button></div>
         </form></div>`;
       return `<div class="archived-box">${archivedNote(i.id)}
-        <button class="pill-btn" data-restore="${esc(i.id)}">${ICON.restore}Ripristina</button></div>`;
+        <button class="pill-btn" data-restore="${esc(i.id)}">${ICON.restore}${T({ it: "Ripristina", en: "Restore", es: "Restaurar" })}</button></div>`;
     }
     if (state.archiving === i.id) return `<form class="archive-form" data-archive-form="${esc(i.id)}">
-      <label for="archiveNote">Perché la archivi?</label>
-      <textarea id="archiveNote" rows="3" maxlength="300" placeholder="Es. provata, non ci è piaciuta"></textarea>
+      <label for="archiveNote">${T({ it: "Perché la archivi?", en: "Why are you archiving it?", es: "¿Por qué la archivas?" })}</label>
+      <textarea id="archiveNote" rows="3" maxlength="300" placeholder="${T({ it: "Es. provata, non ci è piaciuta", en: "E.g. tried it, we didn't like it", es: "Ej. probada, no nos gustó" })}"></textarea>
       ${pinField()}
       <p class="archive-msg" id="archiveMsg"></p>
-      <div class="archive-actions"><button type="button" class="link-btn" data-archive-cancel>Annulla</button><button type="submit" class="pill-btn primary">${ICON.archive}Archivia</button></div>
+      <div class="archive-actions"><button type="button" class="link-btn" data-archive-cancel>${T({ it: "Annulla", en: "Cancel", es: "Cancelar" })}</button><button type="submit" class="pill-btn primary">${ICON.archive}${T({ it: "Archivia", en: "Archive", es: "Archivar" })}</button></div>
     </form>`;
-    return `<button class="pill-btn" data-archive="${esc(i.id)}">${ICON.archive}Archivia</button>`;
+    return `<button class="pill-btn" data-archive="${esc(i.id)}">${ICON.archive}${T({ it: "Archivia", en: "Archive", es: "Archivar" })}</button>`;
   }
 
   function showHelp() {
     openSheet(`
-      <h2>Come aggiungere una pagina</h2>
-      <div class="meta">Niente login: tutto vive nei file del sito.</div>
+      <h2>${T({ it: "Come aggiungere una pagina", en: "How to add a page", es: "Cómo añadir una página" })}</h2>
+      <div class="meta">${T({ it: "Niente login: tutto vive nei file del sito.", en: "No login: everything lives in the site's files.", es: "Sin login: todo vive en los archivos del sitio." })}</div>
       <div class="help">
         <ol>
-          <li>Duplica <code>pagine/_modello.html</code> e mettilo in una cartella, es. <code>pagine/ricette/</code>.</li>
-          <li>Apri <code>data.js</code> e aggiungi una voce a <code>items</code>:</li>
+          <li>${T({ it: "Duplica <code>pagine/_modello.html</code> e mettilo in una cartella, es. <code>pagine/ricette/</code>.", en: "Duplicate <code>pagine/_modello.html</code> and put it in a folder, e.g. <code>pagine/ricette/</code>.", es: "Duplica <code>pagine/_modello.html</code> y ponlo en una carpeta, p. ej. <code>pagine/ricette/</code>." })}</li>
+          <li>${T({ it: "Apri <code>data.js</code> e aggiungi una voce a <code>items</code>:", en: "Open <code>data.js</code> and add an entry to <code>items</code>:", es: "Abre <code>data.js</code> y añade una entrada a <code>items</code>:" })}</li>
         </ol>
         <pre>{
   id: "risotto",
@@ -269,8 +298,8 @@
   related: ["burfi-cocco-pistacchio"]
 }</pre>
         <ol start="3">
-          <li>Le card si ordinano per <code>date</code>: le più recenti in alto. Le categorie compaiono da sole nei filtri.</li>
-          <li>I preferiti restano salvati solo in questo browser. Le schede archiviate invece valgono su tutti i dispositivi: per archiviare o ripristinare serve il PIN dei commenti.</li>
+          <li>${T({ it: "Le card si ordinano per <code>date</code>: le più recenti in alto. Le categorie compaiono da sole nei filtri. Le traduzioni inglese e spagnola delle voci stanno in <code>traduzioni.js</code>.", en: "Cards are sorted by <code>date</code>: newest at the top. Categories show up in the filters by themselves. English and Spanish translations of the entries live in <code>traduzioni.js</code>.", es: "Las fichas se ordenan por <code>date</code>: las más recientes arriba. Las categorías aparecen solas en los filtros. Las traducciones al inglés y al español están en <code>traduzioni.js</code>." })}</li>
+          <li>${T({ it: "I preferiti restano salvati solo in questo browser. Le schede archiviate invece valgono su tutti i dispositivi: per archiviare o ripristinare serve il PIN dei commenti.", en: "Saved items stay only in this browser. Archived cards apply on every device instead: archiving or restoring needs the comments PIN.", es: "Los favoritos se guardan solo en este navegador. Las fichas archivadas, en cambio, valen en todos los dispositivos: para archivar o restaurar hace falta el PIN de los comentarios." })}</li>
         </ol>
       </div>`);
   }

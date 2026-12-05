@@ -1,0 +1,114 @@
+@en
+5	<title>Cod in coconut lime broth — Archivio</title>
+11	<a class="back" href="../../index.html#voce=merluzzo-brodo-cocco-lime">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Cod in coconut lime broth</h1>
+15	<p class="sub">Cod gently poached in a coconut, lime and lemongrass broth, with pak choi, fried ginger and lime-soaked chilli.</p>
+17	<a class="primary" href="https://nodashofgluten.com/poached-cod-in-coconut-lime-broth/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#surgelato">Frozen fish ↓</a>
+23	<img src="https://nodashofgluten.com/wp-content/uploads/2025/10/Poached-Cod-in-Coconut-Lime-Broth-1.webp" alt="Cod in coconut lime broth with pak choi" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://nodashofgluten.com/poached-cod-in-coconut-lime-broth/" target="_blank" rel="noopener">No Dash of Gluten</a></figcaption>
+28	<div><dt>Servings</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Prep</dt><dd>12 min</dd></div>
+30	<div><dt>Cooking</dt><dd>18 min</dd></div>
+31	<div><dt>Total</dt><dd>30 min</dd></div>
+34	<h2>Ingredients</h2>
+36	<p class="group">Fish and broth</p>
+38	<li><span>Cod fillets (about 170 g each)</span>{1}</li>
+39	<li><span>Fine salt</span>{1}</li>
+40	<li><span>Limes, zest and juice (3 tablespoons of juice)</span>{1}</li>
+41	<li><span>Fresh red chilli, in rings</span>{1}</li>
+42	<li><span>Neutral oil</span>{1}</li>
+43	<li><span>Fresh ginger, minced (about 5 cm)</span>{1}</li>
+44	<li><span>Garlic</span>{1}</li>
+45	<li><span>Lemongrass, thinly sliced (1 stalk)</span>{1}</li>
+46	<li><span>Full-fat coconut milk</span>{1}</li>
+47	<li><span>Fish sauce</span>{1}</li>
+48	<li><span>Brown sugar</span>{1}</li>
+49	<li><span>Baby pak choi, leaves separated</span>{1}</li>
+51	<p class="group">To serve</p>
+53	<li><span>Fresh coriander, leaves and tender stems</span>{1}</li>
+54	<li><span>Lime wedges</span><span>as needed</span></li>
+57	<h2>Method</h2>
+59	<li><span><b>Salt the cod</b>Pat {1} fillets dry on both sides, sprinkle them with {2} of salt and set aside.</span></li>
+60	<li><span><b>Lime chilli</b>In a small bowl put {1} of lime juice with the chilli rings and leave it there while you prepare the rest.</span></li>
+61	<li><span><b>Fried ginger</b>Line a plate with kitchen paper. In a saucepan or deep frying pan heat {1} of oil over medium-high heat and fry {2} of ginger for 30 seconds to 1 minute, until just golden. Take it off the heat straight away, as it keeps darkening. Strain through a sieve into a heatproof bowl: the ginger goes onto the paper to crisp up, and you keep the oil.</span></li>
+62	<li><span><b>Garlic and lemongrass</b>Wipe out the pan, put the ginger oil back over medium-low heat and cook {1} of garlic, chopped, and {2} of lemongrass for about 2 minutes.</span></li>
+63	<li class="key"><span><b>The broth</b>Add {1} of coconut milk, {2} of fish sauce, {3} of sugar, the lime zest and the remaining juice (about {4}). Bring to a gentle boil, then simmer uncovered for 10 minutes over medium heat. Taste and adjust with fish sauce, lime or sugar.</span></li>
+64	<li><span><b>Pak choi</b>Lower the heat, add {1} of pak choi and cook 1–2 minutes: the leaves wilt, the stems stay a little crunchy. Divide it between the bowls with a slotted spoon.</span></li>
+65	<li class="key"><span><b>The cod</b>Lay the fillets in the broth, cover and keep the liquid just below a simmer. Cook 6–9 minutes, until opaque and flaking (63 °C in the centre). Lift into the bowls with a slotted spatula.</span></li>
+66	<li><span><b>Reduce the broth</b>Return to medium heat and simmer 3–5 minutes, until silky and coating the spoon. Taste one last time for lime or fish sauce.</span></li>
+67	<li><span><b>Serve</b>Pour the hot broth over the fish and pak choi and finish with the fried ginger, lime chilli, lime wedges and {1} of coriander.</span></li>
+70	<h2 id="surgelato">With frozen fish</h2>
+72	<h3>Frozen cod fillets</h3>
+74	<li><b>Thawing</b><span>Best in the fridge the night before, in a sieve set over a plate, so the water drains away. If you're in a hurry: in its tightly sealed bag, submerged in cold water for 30–60 minutes. No hot water or microwave: the edges start to cook.</span></li>
+75	<li><b>Drying</b><span>Pat it well with kitchen paper: frozen fish releases a lot of water and thins the sauce.</span></li>
+76	<li><b>Straight from frozen</b><span>You can, because it cooks submerged in liquid. Rinse it under cold water to remove the ice glaze, put it into the simmering broth and allow about half as long again. It's ready when it's opaque white right to the centre. Here that means about 10–13 minutes instead of 6–9. In this case salt it once it's in the broth.</span></li>
+77	<li><b>Weight and thickness</b><span>Go by the net drained weight. Frozen fillets are often thinner: check them a couple of minutes early.</span></li>
+78	<li><b>Runnier broth</b><span>The water from frozen fish thins the broth: at the "Reduce the broth" step give it a few extra minutes, until it coats the spoon.</span></li>
+80	<p>The site says frozen fish is fine, as long as it's fully thawed and dried well. The rest of the tips are mine.</p>
+83	<h2>Notes</h2>
+85	<p>Lemongrass, pak choi and fish sauce are sold in Asian shops. Without lemongrass you can use a little extra lemon zest; instead of pak choi, baby spinach or young chard work well.</p>
+86	<p>It's gluten-free, if you check that the fish sauce and sugar are.</p>
+87	<p>It keeps 2 days in the fridge: reheat gently over low heat. The broth alone freezes for about a month; then poach fresh fish in it when you heat it up.</p>
+88	<p>A can of coconut milk in Italy is 400 ml: you need 2.</p>
+91	<h2>Tags</h2>
+92	<div class="tags"><span class="tag">Fish</span><span class="tag">Cod</span><span class="tag">Coconut</span><span class="tag">Lime</span><span class="tag">Gluten-free</span></div>
+96	<p class="source">Original recipe: <a href="https://nodashofgluten.com/poached-cod-in-coconut-lime-broth/" target="_blank" rel="noopener">No Dash of Gluten</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Bacalao en caldo de coco y lima — Archivio</title>
+11	<a class="back" href="../../index.html#voce=merluzzo-brodo-cocco-lime">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Bacalao en caldo de coco y lima</h1>
+15	<p class="sub">Bacalao cocido a fuego lento en un caldo de coco, lima y citronela, con pak choi, jengibre frito y guindilla a la lima.</p>
+17	<a class="primary" href="https://nodashofgluten.com/poached-cod-in-coconut-lime-broth/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#surgelato">Pescado congelado ↓</a>
+23	<img src="https://nodashofgluten.com/wp-content/uploads/2025/10/Poached-Cod-in-Coconut-Lime-Broth-1.webp" alt="Bacalao en caldo de coco y lima con pak choi" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://nodashofgluten.com/poached-cod-in-coconut-lime-broth/" target="_blank" rel="noopener">No Dash of Gluten</a></figcaption>
+28	<div><dt>Raciones</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Preparación</dt><dd>12 min</dd></div>
+30	<div><dt>Cocción</dt><dd>18 min</dd></div>
+31	<div><dt>Total</dt><dd>30 min</dd></div>
+34	<h2>Ingredientes</h2>
+36	<p class="group">Pescado y caldo</p>
+38	<li><span>Lomos de bacalao (unos 170 g cada uno)</span>{1}</li>
+39	<li><span>Sal fina</span>{1}</li>
+40	<li><span>Limas, ralladura y zumo (3 cucharadas de zumo)</span>{1}</li>
+41	<li><span>Guindilla roja fresca, en rodajas</span>{1}</li>
+42	<li><span>Aceite de semillas</span>{1}</li>
+43	<li><span>Jengibre fresco picado (unos 5 cm)</span>{1}</li>
+44	<li><span>Ajo</span>{1}</li>
+45	<li><span>Citronela en rodajas finas (1 tallo)</span>{1}</li>
+46	<li><span>Leche de coco entera</span>{1}</li>
+47	<li><span>Salsa de pescado</span>{1}</li>
+48	<li><span>Azúcar moreno</span>{1}</li>
+49	<li><span>Pak choi baby, hojas separadas</span>{1}</li>
+51	<p class="group">Para servir</p>
+53	<li><span>Cilantro fresco, hojas y tallos tiernos</span>{1}</li>
+54	<li><span>Gajos de lima</span><span>al gusto</span></li>
+57	<h2>Preparación</h2>
+59	<li><span><b>Sala el bacalao</b>Seca {1} lomos por ambos lados, espolvoréalos con {2} de sal y resérvalos.</span></li>
+60	<li><span><b>Guindilla a la lima</b>En un cuenco pequeño pon {1} de zumo de lima con la guindilla en rodajas y déjala ahí mientras preparas lo demás.</span></li>
+61	<li><span><b>Jengibre frito</b>Prepara un plato con papel de cocina. En un cazo o una sartén honda calienta {1} de aceite a fuego medio-alto y fríe {2} de jengibre entre 30 segundos y 1 minuto, hasta que esté apenas dorado. Retíralo enseguida del fuego, porque sigue oscureciéndose. Cuélalo en un bol resistente al calor: el jengibre va al papel para que quede crujiente, el aceite lo guardas.</span></li>
+62	<li><span><b>Ajo y citronela</b>Limpia la olla de restos, vuelve a poner el aceite de jengibre a fuego medio-bajo y cocina {1} de ajo picados y {2} de citronela unos 2 minutos.</span></li>
+63	<li class="key"><span><b>El caldo</b>Añade {1} de leche de coco, {2} de salsa de pescado, {3} de azúcar, la ralladura de las limas y el zumo restante (unos {4}). Lleva a un hervor suave y deja cocer destapado 10 minutos a fuego medio. Prueba y ajusta con salsa de pescado, lima o azúcar.</span></li>
+64	<li><span><b>Pak choi</b>Baja el fuego, añade {1} de pak choi y cocina 1–2 minutos: las hojas se ablandan, los tallos quedan algo crujientes. Repártelo en los cuencos con una espumadera.</span></li>
+65	<li class="key"><span><b>El bacalao</b>Coloca los lomos en el caldo, tapa y mantén el líquido justo por debajo del hervor. Cocina 6–9 minutos, hasta que esté opaco y se deshaga en láminas (63 °C en el centro). Pásalo a los cuencos con una espátula perforada.</span></li>
+66	<li><span><b>Reduce el caldo</b>Vuelve a fuego medio y deja hervir suave 3–5 minutos, hasta que quede aterciopelado y napé la cuchara. Última prueba con lima o salsa de pescado.</span></li>
+67	<li><span><b>Sirve</b>Vierte el caldo caliente sobre el pescado y el pak choi y termina con el jengibre frito, la guindilla a la lima, gajos de lima y {1} de cilantro.</span></li>
+70	<h2 id="surgelato">Con pescado congelado</h2>
+72	<h3>Lomos de bacalao congelados</h3>
+74	<li><b>Descongelar</b><span>Mejor en la nevera la noche anterior, en un colador sobre un plato, para que el agua escurra. Si tienes prisa: en su bolsa bien cerrada, sumergida en agua fría 30–60 minutos. Nada de agua caliente ni microondas: los bordes empiezan a cocerse.</span></li>
+75	<li><b>Secar</b><span>Sécalo bien con papel de cocina: el pescado congelado suelta mucha agua y aclara la salsa.</span></li>
+76	<li><b>Directamente congelado</b><span>Se puede, porque se cuece sumergido en el líquido. Enjuágalo con agua fría para quitar la capa de hielo, ponlo en el caldo que hierve suave y cuenta aproximadamente la mitad más de tiempo. Está listo cuando está blanco opaco también en el centro. Aquí son unos 10–13 minutos en lugar de 6–9. En este caso sálalo cuando ya esté en el caldo.</span></li>
+77	<li><b>Peso y grosor</b><span>Cuenta el peso neto escurrido. Los lomos congelados suelen ser más finos: compruébalos un par de minutos antes.</span></li>
+78	<li><b>Caldo más líquido</b><span>El agua del pescado congelado aclara el caldo: en el paso «Reduce el caldo» déjalo unos minutos más, hasta que napé la cuchara.</span></li>
+80	<p>La web dice que el pescado congelado sirve, siempre que esté del todo descongelado y bien seco. El resto de indicaciones son mías.</p>
+83	<h2>Notas</h2>
+85	<p>La citronela, el pak choi y la salsa de pescado se encuentran en tiendas asiáticas. Sin citronela puedes usar un poco más de ralladura de limón; en lugar del pak choi van bien espinacas baby o acelga tierna.</p>
+86	<p>Es sin gluten, si compruebas que la salsa de pescado y el azúcar lo sean.</p>
+87	<p>En la nevera aguanta 2 días: recalienta despacio a fuego bajo. El caldo solo se congela alrededor de un mes; luego cueces en él pescado fresco al calentarlo.</p>
+88	<p>Una lata de leche de coco en Italia es de 400 ml: hacen falta 2.</p>
+91	<h2>Etiquetas</h2>
+92	<div class="tags"><span class="tag">Pescado</span><span class="tag">Bacalao</span><span class="tag">Coco</span><span class="tag">Lima</span><span class="tag">Sin gluten</span></div>
+96	<p class="source">Receta original: <a href="https://nodashofgluten.com/poached-cod-in-coconut-lime-broth/" target="_blank" rel="noopener">No Dash of Gluten</a> · cantidades pasadas a gramos y preparación resumida.</p>

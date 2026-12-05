@@ -1,0 +1,74 @@
+@en
+5	<title>Coconut and pistachio burfi — Archivio</title>
+11	<a class="back" href="../../index.html#voce=burfi-cocco-pistacchio">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Coconut burfi with chopped pistachios</h1>
+15	<p class="sub">Hebbar's Kitchen's nariyal barfi, translated, less sweet and topped with pistachios.</p>
+17	<a class="primary" href="https://hebbarskitchen.com/coconut-burfi-recipe-nariyal-barfi/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="https://www.youtube.com/watch?v=8xGKiz3cwa8" target="_blank" rel="noopener">▶ Video recipe</a>
+19	<a href="https://www.youtube.com/watch?v=lZP2ydT3hQw" target="_blank" rel="noopener">▶ Video 2</a>
+24	<div><dt>Prep</dt><dd>10 min</dd></div>
+25	<div><dt>Cooking</dt><dd>30–35 min</dd></div>
+26	<div><dt>Thickness</dt><dd>~1.5 cm</dd></div>
+27	<div><dt>Pieces</dt><dd id="pz">25</dd></div>
+30	<h2>Ingredients</h2>
+31	<label class="field-label" for="pan">IKEA glass dish</label>
+33	<option value="1.25" data-pz="25">MIXTUR 27×18 cm · about 25 pieces</option>
+34	<option value="1.4" data-pz="28">FÖLJSAM 24.5×24.5 cm · about 28 pieces</option>
+35	<option value="2" data-pz="40">MIXTUR 35×25 cm · about 40 pieces</option>
+39	<h2>Method</h2>
+41	<li><span><b>Soak the coconut</b>Mix {1} of desiccated coconut with {2} of warm milk and leave to stand 10 minutes. If you use fresh coconut ({3}), blitz it coarsely and skip the soaking.</span></li>
+42	<li><span><b>Prepare the dish</b>Grease it and line it with baking paper, letting it hang over the sides: you'll use it to lift out the slab.</span></li>
+43	<li><span><b>Dissolve the sugar</b>In a wide non-stick pan (or wok) put the soaked coconut, {1} of sugar and {2} of milk. Stir over medium heat until the sugar has dissolved.</span></li>
+44	<li><span><b>Let it thicken</b>Keep stirring without stopping for about 10 minutes, until the mixture starts to thicken.</span></li>
+45	<li><span><b>Add the cream</b>Stir in {1} of cream and cook about 15 more minutes, stirring and scraping the bottom, until the mixture pulls away from the sides.</span></li>
+46	<li><span><b>Saucer test</b>Cook until it holds its shape: a pinch on a saucer should set within a couple of minutes. Less cooking = softer, more cooking = firmer.</span></li>
+47	<li><span><b>Flavour</b>Turn off the heat, add {1} of cardamom and stir.</span></li>
+48	<li><span><b>Spread</b>Pour straight into the dish and level to about 1.5 cm, pressing with a spatula.</span></li>
+49	<li class="key"><span><b>Chopped pistachios</b>While still hot, sprinkle {1} of chopped pistachios all over, cover with baking paper and press with your palm or the bottom of a glass so they stick.</span></li>
+50	<li><span><b>Score while warm</b>After 10–15 minutes, when it has set but is still warm, cut into squares or diamonds with an oiled knife. Once cold it cracks.</span></li>
+51	<li><span><b>Turn out and store</b>When cold, lift the slab out with the paper and separate the pieces. In the fridge, in an airtight container, it keeps about a week.</span></li>
+54	<h2>Notes</h2>
+56	<p>Glass holds the heat: the burfi may take a few extra minutes to set.</p>
+57	<p>With the larger quantities the cooking in the pan takes longer; go by the saucer test and use the widest pan you have.</p>
+58	<p>Less sweet version: the sugar is already 25% lower than the original recipe. Don't cut it further, because the sugar is what makes the burfi set.</p>
+61	<h2>Tags</h2>
+62	<div class="tags"><span class="tag">Dessert</span><span class="tag">India</span><span class="tag">Coconut</span><span class="tag">Pistachio</span><span class="tag">No oven</span></div>
+66	<p class="source">Original recipe: <a href="https://hebbarskitchen.com/coconut-burfi-recipe-nariyal-barfi/" target="_blank" rel="noopener">Hebbar's Kitchen</a> · translated from Italian.</p>
+@es
+5	<title>Burfi de coco y pistacho — Archivio</title>
+11	<a class="back" href="../../index.html#voce=burfi-cocco-pistacchio">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Burfi de coco con pistacho picado</h1>
+15	<p class="sub">El nariyal barfi de Hebbar's Kitchen, traducido, menos dulce y con pistachos por encima.</p>
+17	<a class="primary" href="https://hebbarskitchen.com/coconut-burfi-recipe-nariyal-barfi/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="https://www.youtube.com/watch?v=8xGKiz3cwa8" target="_blank" rel="noopener">▶ Vídeo receta</a>
+19	<a href="https://www.youtube.com/watch?v=lZP2ydT3hQw" target="_blank" rel="noopener">▶ Vídeo 2</a>
+24	<div><dt>Preparación</dt><dd>10 min</dd></div>
+25	<div><dt>Cocción</dt><dd>30–35 min</dd></div>
+26	<div><dt>Grosor</dt><dd>~1,5 cm</dd></div>
+27	<div><dt>Piezas</dt><dd id="pz">25</dd></div>
+30	<h2>Ingredientes</h2>
+31	<label class="field-label" for="pan">Fuente de vidrio IKEA</label>
+33	<option value="1.25" data-pz="25">MIXTUR 27×18 cm · unas 25 piezas</option>
+34	<option value="1.4" data-pz="28">FÖLJSAM 24,5×24,5 cm · unas 28 piezas</option>
+35	<option value="2" data-pz="40">MIXTUR 35×25 cm · unas 40 piezas</option>
+39	<h2>Preparación</h2>
+41	<li><span><b>Remoja el coco</b>Mezcla {1} de coco rallado con {2} de leche tibia y deja reposar 10 minutos. Si usas coco fresco ({3}), tritúralo de forma gruesa y sáltate el remojo.</span></li>
+42	<li><span><b>Prepara la fuente</b>Engrásala y fórrala con papel de horno, dejando que sobresalga por los lados: servirá para sacar el bloque.</span></li>
+43	<li><span><b>Disuelve el azúcar</b>En una sartén amplia antiadherente (o wok) pon el coco remojado, {1} de azúcar y {2} de leche. Remueve a fuego medio hasta que el azúcar se disuelva.</span></li>
+44	<li><span><b>Deja que espese</b>Sigue removiendo sin parar unos 10 minutos, hasta que la mezcla empiece a espesar.</span></li>
+45	<li><span><b>Añade la nata</b>Incorpora {1} de nata y cocina unos 15 minutos más, removiendo y rascando el fondo, hasta que la mezcla se despegue de las paredes.</span></li>
+46	<li><span><b>Prueba del platito</b>Cocina hasta que mantenga la forma: una pizca en un platito debe endurecerse en un par de minutos. Menos cocción = más tierno, más cocción = más firme.</span></li>
+47	<li><span><b>Aromatiza</b>Apaga el fuego, añade {1} de cardamomo y remueve.</span></li>
+48	<li><span><b>Extiende</b>Vierte enseguida en la fuente y nivela a aprox. 1,5 cm, presionando con una espátula.</span></li>
+49	<li class="key"><span><b>Pistacho picado</b>Todavía caliente, espolvorea {1} de pistacho picado por toda la superficie, cubre con papel de horno y presiona con la palma o el fondo de un vaso para que se pegue.</span></li>
+50	<li><span><b>Marca en tibio</b>Pasados 10–15 minutos, cuando haya cuajado pero siga tibio, corta en cuadrados o rombos con un cuchillo engrasado. En frío se rompe.</span></li>
+51	<li><span><b>Desmolda y guarda</b>En frío, levanta el bloque con el papel y separa las piezas. En la nevera, en un recipiente hermético, aguanta una semana aproximadamente.</span></li>
+54	<h2>Notas</h2>
+56	<p>El vidrio retiene el calor: el burfi puede tardar unos minutos más en cuajar.</p>
+57	<p>Con las cantidades mayores la cocción en la sartén se alarga; guíate por la prueba del platito y usa la sartén más amplia que tengas.</p>
+58	<p>Versión menos dulce: el azúcar ya está reducido un 25% respecto a la receta original. No lo reduzcas más, porque es el azúcar el que hace cuajar el burfi.</p>
+61	<h2>Etiquetas</h2>
+62	<div class="tags"><span class="tag">Dulce</span><span class="tag">India</span><span class="tag">Coco</span><span class="tag">Pistacho</span><span class="tag">Sin horno</span></div>
+66	<p class="source">Receta original: <a href="https://hebbarskitchen.com/coconut-burfi-recipe-nariyal-barfi/" target="_blank" rel="noopener">Hebbar's Kitchen</a> · traducida del italiano.</p>

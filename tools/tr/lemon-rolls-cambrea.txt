@@ -1,0 +1,122 @@
+@en
+5	<title>Lemon rolls · Cambrea Bakes — Archivio</title>
+11	<a class="back" href="../../index.html#voce=lemon-rolls-cambrea">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Lemon rolls · Cambrea Bakes</h1>
+15	<p class="sub">Super-soft rolls made with tangzhong, a lemon curd filling and cream cheese frosting.</p>
+17	<a class="primary" href="https://cambreabakes.com/lemon-rolls/" target="_blank" rel="noopener">Original recipe ↗</a>
+22	<img src="https://cambreabakes.com/wp-content/uploads/2024/03/lemon-rolls-featured.jpg" alt="Lemon rolls with frosting and lemon curd" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+23	<figcaption>Photo: <a href="https://cambreabakes.com/lemon-rolls/" target="_blank" rel="noopener">Cambrea Bakes</a></figcaption>
+27	<div><dt>Pieces</dt><dd>12</dd></div>
+28	<div><dt>Prep</dt><dd>2 h, with rising</dd></div>
+29	<div><dt>Baking</dt><dd>30–35 min</dd></div>
+30	<div><dt>Oven</dt><dd>160 °C</dd></div>
+33	<h2>Ingredients</h2>
+34	<p class="group">Tangzhong</p>
+36	<li><span>Water</span><span>160 ml</span></li>
+37	<li><span>Bread flour (Manitoba type)</span><span>32 g</span></li>
+39	<p class="group">Dough</p>
+41	<li><span>Caster sugar</span><span>67 g</span></li>
+42	<li><span>Grated lemon zest</span><span>1 tbsp</span></li>
+43	<li><span>Bread flour (Manitoba type)</span><span>465 g</span></li>
+44	<li><span>Instant dry yeast</span><span>6 g</span></li>
+45	<li><span>Fine salt</span><span>6 g</span></li>
+46	<li><span>Cream, at room temperature</span><span>80 ml</span></li>
+47	<li><span>Whole milk, at room temperature</span><span>80 ml</span></li>
+48	<li><span>Large egg, at room temperature</span><span>1</span></li>
+49	<li><span>Prepared tangzhong</span><span>all of it</span></li>
+50	<li><span>Butter, cool but soft</span><span>113 g</span></li>
+52	<p class="group">Filling</p>
+54	<li><span>Butter, cool but soft</span><span>170 g</span></li>
+55	<li><span>Light brown sugar</span><span>160 g</span></li>
+56	<li><span>Grated lemon zest</span><span>1 tbsp</span></li>
+57	<li><span>Vanilla paste (or extract)</span><span>1 tsp</span></li>
+58	<li><span>Lemon curd, shop-bought or homemade</span><span>~110 g</span></li>
+60	<p class="group">Frosting</p>
+62	<li><span>Butter, at room temperature</span><span>85 g</span></li>
+63	<li><span>Cold cream cheese (Philadelphia type)</span><span>113 g</span></li>
+64	<li><span>Icing sugar</span><span>120 g</span></li>
+65	<li><span>Cream</span><span>15 ml</span></li>
+66	<li><span>Grated lemon zest</span><span>2 tsp</span></li>
+67	<li><span>Lemon curd to decorate</span><span>as needed</span></li>
+70	<h2>Method</h2>
+72	<li><span><b>Tangzhong</b>In a small pan whisk <span class="qty">160 ml</span> of water and <span class="qty">32 g</span> of flour, then cook over medium heat, whisking constantly, for 4–5 minutes, until it becomes a thick paste. Transfer to a bowl.</span></li>
+73	<li><span><b>Lemon sugar</b>Rub <span class="qty">1 tbsp</span> of lemon zest into the <span class="qty">67 g</span> of sugar with your fingers until it looks like wet sand.</span></li>
+74	<li><span><b>First mix</b>In the stand mixer bowl mix <span class="qty">465 g</span> of flour, the lemon sugar, <span class="qty">6 g</span> of yeast and <span class="qty">6 g</span> of salt. Add <span class="qty">80 ml</span> of cream, <span class="qty">80 ml</span> of milk, <span class="qty">1</span> egg and all the tangzhong and knead with the hook on low speed for 2 minutes, to a rough ball.</span></li>
+75	<li><span><b>The butter</b>With the mixer running add the <span class="qty">113 g</span> of butter a spoonful at a time, waiting for each piece to be absorbed. Then knead about 12 more minutes, until the dough is smooth and elastic.</span></li>
+76	<li><span><b>Rest</b>Shape a smooth ball and put it seam side down in a lightly oiled bowl. Cover and leave to rest 30 minutes.</span></li>
+77	<li><span><b>Filling</b>Beat <span class="qty">170 g</span> of butter, <span class="qty">160 g</span> of brown sugar, <span class="qty">1 tbsp</span> of zest and <span class="qty">1 tsp</span> of vanilla to a smooth cream.</span></li>
+78	<li><span><b>Roll out and fill</b>On a floured surface roll out a rectangle of about 53×38 cm. Spread the filling, leaving a 2.5 cm border clear along one long side, then spread <span class="qty">~110 g</span> of lemon curd on top.</span></li>
+79	<li class="key"><span><b>Strips, not a log</b>With a pizza wheel cut 12 strips about 4.5 cm wide and roll each one up on itself. Arrange them in a lined or buttered 23×33 cm pan.</span></li>
+80	<li><span><b>Second rise</b>Cover and leave to rise 1–2 hours, until doubled. Meanwhile heat the oven to 160 °C.</span></li>
+81	<li><span><b>Baking</b>Bake 30–35 minutes, until the tops are light golden.</span></li>
+82	<li><span><b>Frosting</b>While they bake, beat <span class="qty">113 g</span> of cream cheese and <span class="qty">85 g</span> of butter, then add <span class="qty">120 g</span> of icing sugar and beat on low speed until pale and fluffy. Finish with <span class="qty">2 tsp</span> of zest and <span class="qty">15 ml</span> of cream.</span></li>
+83	<li><span><b>Finish</b>Leave the pan on a rack for 15 minutes, spread on the frosting and top with more lemon curd. Best while warm.</span></li>
+86	<h2>Notes</h2>
+88	<p>The original recipe uses American cups: the quantities here are converted to grams and so approximate. For gram-exact amounts, check the source's notes.</p>
+89	<p>American "bread flour" is a strong flour: Manitoba or a type 0 bread flour with at least 12–13% protein.</p>
+90	<p>Tangzhong (flour cooked in water) keeps the rolls soft for days. With this much butter in the dough you need a stand mixer: by hand it's hard work.</p>
+93	<h2>Tags</h2>
+94	<div class="tags"><span class="tag">Dessert</span><span class="tag">Leavened</span><span class="tag">Lemon</span><span class="tag">Oven</span><span class="tag">Weekend</span></div>
+98	<p class="source">Original recipe: <a href="https://cambreabakes.com/lemon-rolls/" target="_blank" rel="noopener">Cambrea Bakes</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Lemon rolls · Cambrea Bakes — Archivio</title>
+11	<a class="back" href="../../index.html#voce=lemon-rolls-cambrea">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Lemon rolls · Cambrea Bakes</h1>
+15	<p class="sub">Rollos tiernísimos con tangzhong, relleno de lemon curd y frosting de queso crema.</p>
+17	<a class="primary" href="https://cambreabakes.com/lemon-rolls/" target="_blank" rel="noopener">Receta original ↗</a>
+22	<img src="https://cambreabakes.com/wp-content/uploads/2024/03/lemon-rolls-featured.jpg" alt="Lemon rolls con frosting y lemon curd" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+23	<figcaption>Foto: <a href="https://cambreabakes.com/lemon-rolls/" target="_blank" rel="noopener">Cambrea Bakes</a></figcaption>
+27	<div><dt>Piezas</dt><dd>12</dd></div>
+28	<div><dt>Preparación</dt><dd>2 h, con fermentaciones</dd></div>
+29	<div><dt>Cocción</dt><dd>30–35 min</dd></div>
+30	<div><dt>Horno</dt><dd>160 °C</dd></div>
+33	<h2>Ingredientes</h2>
+34	<p class="group">Tangzhong</p>
+36	<li><span>Agua</span><span>160 ml</span></li>
+37	<li><span>Harina de fuerza (tipo Manitoba)</span><span>32 g</span></li>
+39	<p class="group">Masa</p>
+41	<li><span>Azúcar blanco</span><span>67 g</span></li>
+42	<li><span>Ralladura de limón</span><span>1 cucharada</span></li>
+43	<li><span>Harina de fuerza (tipo Manitoba)</span><span>465 g</span></li>
+44	<li><span>Levadura seca instantánea</span><span>6 g</span></li>
+45	<li><span>Sal fina</span><span>6 g</span></li>
+46	<li><span>Nata, a temperatura ambiente</span><span>80 ml</span></li>
+47	<li><span>Leche entera, a temperatura ambiente</span><span>80 ml</span></li>
+48	<li><span>Huevo grande, a temperatura ambiente</span><span>1</span></li>
+49	<li><span>Tangzhong preparado</span><span>todo</span></li>
+50	<li><span>Mantequilla, fría pero blanda</span><span>113 g</span></li>
+52	<p class="group">Relleno</p>
+54	<li><span>Mantequilla, fría pero blanda</span><span>170 g</span></li>
+55	<li><span>Azúcar moreno claro</span><span>160 g</span></li>
+56	<li><span>Ralladura de limón</span><span>1 cucharada</span></li>
+57	<li><span>Pasta de vainilla (o extracto)</span><span>1 cucharadita</span></li>
+58	<li><span>Lemon curd, comprado o casero</span><span>~110 g</span></li>
+60	<p class="group">Frosting</p>
+62	<li><span>Mantequilla, a temperatura ambiente</span><span>85 g</span></li>
+63	<li><span>Queso crema frío (tipo Philadelphia)</span><span>113 g</span></li>
+64	<li><span>Azúcar glas</span><span>120 g</span></li>
+65	<li><span>Nata</span><span>15 ml</span></li>
+66	<li><span>Ralladura de limón</span><span>2 cucharaditas</span></li>
+67	<li><span>Lemon curd para decorar</span><span>al gusto</span></li>
+70	<h2>Preparación</h2>
+72	<li><span><b>Tangzhong</b>En un cazo bate <span class="qty">160 ml</span> de agua y <span class="qty">32 g</span> de harina, luego cocina a fuego medio removiendo siempre con las varillas 4–5 minutos, hasta que se forme una crema espesa. Pásala a un bol.</span></li>
+73	<li><span><b>Azúcar al limón</b>Frota <span class="qty">1 cucharada</span> de ralladura de limón con los <span class="qty">67 g</span> de azúcar entre los dedos hasta que parezca arena mojada.</span></li>
+74	<li><span><b>Primer amasado</b>En el bol de la amasadora mezcla <span class="qty">465 g</span> de harina, el azúcar al limón, <span class="qty">6 g</span> de levadura y <span class="qty">6 g</span> de sal. Añade <span class="qty">80 ml</span> de nata, <span class="qty">80 ml</span> de leche, <span class="qty">1</span> huevo y todo el tangzhong y amasa con el gancho a velocidad baja 2 minutos, hasta una bola tosca.</span></li>
+75	<li><span><b>La mantequilla</b>Con la máquina en marcha añade los <span class="qty">113 g</span> de mantequilla cucharada a cucharada, esperando a que cada trozo se absorba. Luego amasa unos 12 minutos más, hasta que la masa esté lisa y elástica.</span></li>
+76	<li><span><b>Reposo</b>Forma una bola lisa y ponla con el cierre hacia abajo en un bol ligeramente engrasado. Tapa y deja reposar 30 minutos.</span></li>
+77	<li><span><b>Relleno</b>Trabaja <span class="qty">170 g</span> de mantequilla, <span class="qty">160 g</span> de azúcar moreno, <span class="qty">1 cucharada</span> de ralladura y <span class="qty">1 cucharadita</span> de vainilla hasta obtener una crema lisa.</span></li>
+78	<li><span><b>Estira y rellena</b>Sobre la encimera enharinada estira un rectángulo de unos 53×38 cm. Extiende el relleno dejando libre un borde de 2,5 cm en un lado largo, y reparte encima <span class="qty">~110 g</span> de lemon curd.</span></li>
+79	<li class="key"><span><b>Tiras, no un rollo</b>Con un cortapizzas corta 12 tiras de unos 4,5 cm de ancho y enrolla cada una sobre sí misma. Colócalas en un molde de 23×33 cm forrado o engrasado.</span></li>
+80	<li><span><b>Segunda fermentación</b>Tapa y deja fermentar 1–2 horas, hasta que doblen. Mientras tanto calienta el horno a 160 °C.</span></li>
+81	<li><span><b>Cocción</b>Hornea 30–35 minutos, hasta que la superficie esté ligeramente dorada.</span></li>
+82	<li><span><b>Frosting</b>Mientras se hornean, trabaja <span class="qty">113 g</span> de queso crema y <span class="qty">85 g</span> de mantequilla, luego añade <span class="qty">120 g</span> de azúcar glas y bate a velocidad baja hasta que esté claro y esponjoso. Termina con <span class="qty">2 cucharaditas</span> de ralladura y <span class="qty">15 ml</span> de nata.</span></li>
+83	<li><span><b>Acabado</b>Deja el molde 15 minutos sobre una rejilla, extiende el frosting y termina con más lemon curd. Buenísimos templados.</span></li>
+86	<h2>Notas</h2>
+88	<p>La receta original usa tazas americanas: aquí las cantidades están pasadas a gramos y por eso son orientativas. Para la precisión al gramo, mira las notas de la fuente.</p>
+89	<p>La "bread flour" americana corresponde a una harina de fuerza: Manitoba o una 0 panadera con al menos 12–13% de proteína.</p>
+90	<p>El tangzhong (harina cocida en agua) mantiene los rollos tiernos durante días. Con tanta mantequilla en la masa hace falta la amasadora: a mano cuesta mucho.</p>
+93	<h2>Etiquetas</h2>
+94	<div class="tags"><span class="tag">Dulce</span><span class="tag">Masas</span><span class="tag">Limón</span><span class="tag">Horno</span><span class="tag">Fin de semana</span></div>
+98	<p class="source">Receta original: <a href="https://cambreabakes.com/lemon-rolls/" target="_blank" rel="noopener">Cambrea Bakes</a> · cantidades pasadas a gramos y preparación resumida.</p>

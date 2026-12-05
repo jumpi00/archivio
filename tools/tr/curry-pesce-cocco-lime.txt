@@ -1,0 +1,108 @@
+@en
+5	<title>Coconut lime fish curry with jasmine rice — Archivio</title>
+11	<a class="back" href="../../index.html#voce=curry-pesce-cocco-lime">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Coconut lime fish curry with jasmine rice</h1>
+15	<p class="sub">White fish in a light coconut milk curry, scented with lime, over jasmine rice.</p>
+17	<a class="primary" href="https://goodforrecipes.com/coconut-lime-fish-curry-with-jasmine-rice/" target="_blank" rel="noopener">Original recipe ↗</a>
+18	<a href="#surgelato">Frozen fish ↓</a>
+23	<img src="https://goodforrecipes.com/wp-content/uploads/2025/04/coconut-lime-fish-curry-with-jasmine-rice.webp" alt="Coconut lime fish curry served with jasmine rice" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://goodforrecipes.com/coconut-lime-fish-curry-with-jasmine-rice/" target="_blank" rel="noopener">Good For Recipes</a></figcaption>
+28	<div><dt>Servings</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Prep</dt><dd>10 min</dd></div>
+30	<div><dt>Cooking</dt><dd>20 min</dd></div>
+31	<div><dt>Total</dt><dd>~30 min</dd></div>
+34	<h2>Ingredients</h2>
+36	<p class="group">Rice</p>
+38	<li><span>Jasmine rice</span>{1}</li>
+39	<li><span>Water</span>{1}</li>
+41	<p class="group">Curry</p>
+43	<li><span>White fish fillets (cod or tilapia)</span>{1}</li>
+44	<li><span>Coconut milk</span>{1}</li>
+45	<li><span>Lime juice</span>{1}</li>
+46	<li><span>Grated lime zest</span>{1}</li>
+47	<li><span>Oil</span>{1}</li>
+48	<li><span>Onion</span>{1}</li>
+49	<li><span>Garlic</span>{1}</li>
+50	<li><span>Fresh ginger, minced</span>{1}</li>
+51	<li><span>Curry powder</span>{1}</li>
+52	<li><span>Salt and pepper</span><span>to taste</span></li>
+53	<li><span>Fresh coriander</span><span>to taste</span></li>
+56	<h2>Method</h2>
+58	<li><span><b>The rice</b>Rinse {1} of rice in cold water until the water runs clear. Put it in a pot with {2} of water, bring to the boil, turn down to the lowest heat, cover and cook about 15 minutes. Fluff it with a fork and set aside.</span></li>
+59	<li><span><b>The base</b>In a large frying pan heat {1} of oil over medium heat and cook {2} chopped onion for 3–4 minutes, until translucent. Add {3} of garlic and {4} of ginger, minced, and cook 1 minute.</span></li>
+60	<li><span><b>The sauce</b>Sprinkle in {1} of curry powder and stir so it coats the onion. Pour in {2} of coconut milk and bring to a gentle simmer.</span></li>
+61	<li class="key"><span><b>The fish</b>Lay {1} of fillets in the pan and cook 5–7 minutes, until opaque and flaking with a fork.</span></li>
+62	<li><span><b>The lime</b>Add {1} of lime juice and {2} of zest, then salt and pepper to taste.</span></li>
+63	<li><span><b>Serve</b>Spoon the curry over the rice and finish with coriander.</span></li>
+66	<h2 id="surgelato">With frozen fish</h2>
+68	<h3>Frozen cod or tilapia fillets</h3>
+70	<li><b>Thawing</b><span>Best in the fridge the night before, in a sieve set over a plate, so the water drains away. If you're in a hurry: in its tightly sealed bag, submerged in cold water for 30–60 minutes. No hot water or microwave: the edges start to cook.</span></li>
+71	<li><b>Drying</b><span>Pat it well with kitchen paper: frozen fish releases a lot of water and thins the sauce.</span></li>
+72	<li><b>Straight from frozen</b><span>The site recommends thawing it fully first. If you're really in a rush you can put it into the simmering coconut milk still frozen, after rinsing it under cold water: allow about 10 minutes instead of 5–7 and check it's opaque in the centre.</span></li>
+73	<li><b>Weight and thickness</b><span>Go by the net drained weight. Frozen fillets are often thinner: check them a couple of minutes early.</span></li>
+74	<li><b>Runnier sauce</b><span>If the sauce is too thin after the fish is cooked, lift the fish out and let the sauce reduce a few minutes over high heat, then put it back.</span></li>
+76	<p>The site says frozen fillets are fine, as long as they're fully thawed. The rest of the tips are mine.</p>
+79	<h2>Notes</h2>
+81	<p>The site is missing some steps of the recipe: here the method is completed in the simplest way.</p>
+82	<p>Taste towards the end and adjust the lime and salt.</p>
+83	<p>You can add pepper or snow peas together with the coconut milk, for more vegetables.</p>
+84	<p>It keeps up to 3 days in the fridge and up to 2 months in the freezer (thaw in the fridge overnight). Reheat gently in a small pan over low heat.</p>
+85	<p>The site doesn't give servings: with 450 g of fish and 200 g of rice it's just right for 4.</p>
+88	<h2>Tags</h2>
+89	<div class="tags"><span class="tag">Fish</span><span class="tag">Curry</span><span class="tag">Coconut</span><span class="tag">Lime</span><span class="tag">Rice</span></div>
+93	<p class="source">Original recipe: <a href="https://goodforrecipes.com/coconut-lime-fish-curry-with-jasmine-rice/" target="_blank" rel="noopener">Good For Recipes</a> · quantities converted to grams and method summarised.</p>
+@es
+5	<title>Curry de pescado con coco y lima y arroz jazmín — Archivio</title>
+11	<a class="back" href="../../index.html#voce=curry-pesce-cocco-lime">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Curry de pescado con coco y lima y arroz jazmín</h1>
+15	<p class="sub">Pescado blanco en un curry ligero de leche de coco, perfumado con lima, sobre arroz jazmín.</p>
+17	<a class="primary" href="https://goodforrecipes.com/coconut-lime-fish-curry-with-jasmine-rice/" target="_blank" rel="noopener">Receta original ↗</a>
+18	<a href="#surgelato">Pescado congelado ↓</a>
+23	<img src="https://goodforrecipes.com/wp-content/uploads/2025/04/coconut-lime-fish-curry-with-jasmine-rice.webp" alt="Curry de pescado con coco y lima servido con arroz jazmín" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://goodforrecipes.com/coconut-lime-fish-curry-with-jasmine-rice/" target="_blank" rel="noopener">Good For Recipes</a></figcaption>
+28	<div><dt>Raciones</dt><dd data-porzioni>4</dd></div>
+29	<div><dt>Preparación</dt><dd>10 min</dd></div>
+30	<div><dt>Cocción</dt><dd>20 min</dd></div>
+31	<div><dt>Total</dt><dd>~30 min</dd></div>
+34	<h2>Ingredientes</h2>
+36	<p class="group">Arroz</p>
+38	<li><span>Arroz jazmín</span>{1}</li>
+39	<li><span>Agua</span>{1}</li>
+41	<p class="group">Curry</p>
+43	<li><span>Lomos de pescado blanco (bacalao o tilapia)</span>{1}</li>
+44	<li><span>Leche de coco</span>{1}</li>
+45	<li><span>Zumo de lima</span>{1}</li>
+46	<li><span>Ralladura de lima</span>{1}</li>
+47	<li><span>Aceite</span>{1}</li>
+48	<li><span>Cebolla</span>{1}</li>
+49	<li><span>Ajo</span>{1}</li>
+50	<li><span>Jengibre fresco picado</span>{1}</li>
+51	<li><span>Curry en polvo</span>{1}</li>
+52	<li><span>Sal y pimienta</span><span>al gusto</span></li>
+53	<li><span>Cilantro fresco</span><span>al gusto</span></li>
+56	<h2>Preparación</h2>
+58	<li><span><b>El arroz</b>Enjuaga {1} de arroz en agua fría hasta que el agua salga limpia. Ponlo en una olla con {2} de agua, lleva a ebullición, baja al mínimo, tapa y cuece unos 15 minutos. Suéltalo con un tenedor y resérvalo.</span></li>
+59	<li><span><b>El sofrito</b>En una sartén grande calienta {1} de aceite a fuego medio y cocina {2} cebolla picada 3–4 minutos, hasta que esté transparente. Añade {3} de ajo y {4} de jengibre picados y deja 1 minuto.</span></li>
+60	<li><span><b>La base</b>Espolvorea {1} de curry y remueve para que envuelva la cebolla. Vierte {2} de leche de coco y lleva a ebullición suave.</span></li>
+61	<li class="key"><span><b>El pescado</b>Coloca {1} de lomos en la sartén y cocina 5–7 minutos, hasta que estén opacos y se deshagan en láminas con el tenedor.</span></li>
+62	<li><span><b>La lima</b>Añade {1} de zumo y {2} de ralladura de lima, y sal y pimienta al gusto.</span></li>
+63	<li><span><b>Sirve</b>Pon el curry sobre el arroz y termina con el cilantro.</span></li>
+66	<h2 id="surgelato">Con pescado congelado</h2>
+68	<h3>Lomos de bacalao o tilapia congelados</h3>
+70	<li><b>Descongelar</b><span>Mejor en la nevera la noche anterior, en un colador sobre un plato, para que el agua escurra. Si tienes prisa: en su bolsa bien cerrada, sumergida en agua fría 30–60 minutos. Nada de agua caliente ni microondas: los bordes empiezan a cocerse.</span></li>
+71	<li><b>Secar</b><span>Sécalo bien con papel de cocina: el pescado congelado suelta mucha agua y aclara la salsa.</span></li>
+72	<li><b>Directamente congelado</b><span>La web recomienda descongelarlo del todo antes. Si vas con mucha prisa puedes ponerlo congelado en la leche de coco que hierve suave, después de enjuagarlo con agua fría: cuenta unos 10 minutos en lugar de 5–7 y comprueba que esté opaco en el centro.</span></li>
+73	<li><b>Peso y grosor</b><span>Cuenta el peso neto escurrido. Los lomos congelados suelen ser más finos: compruébalos un par de minutos antes.</span></li>
+74	<li><b>Salsa más líquida</b><span>Si después de cocer el pescado la salsa está demasiado clara, saca el pescado y deja reducir la salsa unos minutos a fuego vivo, luego vuelve a ponerlo.</span></li>
+76	<p>La web dice que los lomos congelados sirven, siempre que estén del todo descongelados. El resto de indicaciones son mías.</p>
+79	<h2>Notas</h2>
+81	<p>En la web faltan algunos pasos de la receta: aquí la preparación se ha completado de la forma más sencilla.</p>
+82	<p>Prueba hacia el final y ajusta la lima y la sal.</p>
+83	<p>Puedes añadir pimiento o tirabeques junto con la leche de coco, para más verdura.</p>
+84	<p>En la nevera aguanta hasta 3 días, en el congelador hasta 2 meses (descongela en la nevera la noche anterior). Recalienta despacio en un cazo a fuego bajo.</p>
+85	<p>La web no indica las raciones: con 450 g de pescado y 200 g de arroz sale justo para 4.</p>
+88	<h2>Etiquetas</h2>
+89	<div class="tags"><span class="tag">Pescado</span><span class="tag">Curry</span><span class="tag">Coco</span><span class="tag">Lima</span><span class="tag">Arroz</span></div>
+93	<p class="source">Receta original: <a href="https://goodforrecipes.com/coconut-lime-fish-curry-with-jasmine-rice/" target="_blank" rel="noopener">Good For Recipes</a> · cantidades pasadas a gramos y preparación resumida.</p>

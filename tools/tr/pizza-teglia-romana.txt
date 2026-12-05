@@ -1,0 +1,96 @@
+@en
+5	<title>Roman pan pizza — Archivio</title>
+11	<a class="back" href="../../index.html#voce=pizza-teglia-romana">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Roman pan pizza</h1>
+15	<p class="sub">@the_romano_baker's dough for one home baking pan: 67% hydration, honey in the dough, shaped into a ball on semolina.</p>
+17	<a class="primary" href="https://www.instagram.com/reel/DYMb5G4zO6-/" target="_blank" rel="noopener">Original reel ↗</a>
+21	<span class="field-label">Rise</span>
+23	<button type="button" data-v="corta">Short<small>2–4 hours</small></button>
+24	<button type="button" data-v="lunga">Long, in the fridge<small>24–48 hours</small></button>
+28	<div><dt>Pans</dt><dd data-porzioni>1</dd></div>
+29	<div><dt>Pan</dt><dd>~30×40 cm</dd></div>
+30	<div><dt>Hydration</dt><dd>67%</dd></div>
+31	<div><dt>Time</dt><dd><span data-ver="corta">~3–4 hours</span><span data-ver="lunga">24–48 hours</span></dd></div>
+34	<h2>Ingredients</h2>
+37	<li><span>Flour (a mix works too: spelt, type 1, a pinch of wholemeal)</span>{1}</li>
+38	<li><span>Water, <span data-ver="corta">room temperature</span><span data-ver="lunga">fridge-cold</span></span>{1}</li>
+39	<li data-ver="corta"><span>Fresh yeast</span><span>{1} for ~2 h · {2} for ~3 h · {3} for ~4 h</span></li>
+40	<li data-ver="lunga"><span>Fresh yeast</span><span>{1} for 24 h · {2} for 48 h</span></li>
+41	<li><span>Salt</span>{1}</li>
+42	<li><span>Honey</span>{1}</li>
+43	<li><span>Extra virgin olive oil</span>{1}</li>
+44	<li><span>Semolina for dusting</span><span>as needed</span></li>
+45	<li><span>Olive oil spray for the container</span><span>as needed</span></li>
+47	<p class="group">Finished dough: about {1}.</p>
+49	<h2>Method</h2>
+51	<li><span><b>First mix</b>In the stand mixer put {1} of flour, {2} of <span data-ver="corta">room-temperature</span><span data-ver="lunga">fridge-cold</span> water and the yeast. Knead for 2 minutes, then stop.</span></li>
+52	<li><span><b>Rest</b>Leave to rest for about 10 minutes.</span></li>
+53	<li><span><b>Salt and honey</b>Start again on medium speed, add {1} of salt and {2} of honey and knead another 5 minutes.</span></li>
+54	<li><span><b>Oil</b>Add {1} of oil and finish with 3 minutes at a slightly higher speed. If you're already a bit experienced, you can add the oil at the start too.</span></li>
+55	<li><span><b>Ready?</b>Leave to rest 5–10 minutes, give the dough a turn and put it back on the hook. It's ready when it comes cleanly away from the bowl.</span></li>
+57	<li data-ver="corta"><span><b>Rise in the bowl</b>Let it rise in the bowl for 1 hour 30 to 2 hours 30, depending on how much yeast you used. In the video, with 2 g, it's 2 hours 30.</span></li>
+58	<li data-ver="corta" class="key"><span><b>Shaping a ball</b>Turn the dough out onto a surface dusted with semolina. Bring the edges into the centre with a bit of force, as if closing a handkerchief, make a fold and form the ball. Put it in a rectangular container greased with spray oil and leave it for 30 minutes.</span></li>
+59	<li data-ver="corta"><span><b>Stretching</b>Stretch it in the pan and leave to rise 45–60 minutes.</span></li>
+61	<li data-ver="lunga"><span><b>An hour out</b>Leave the dough at room temperature for 1 hour.</span></li>
+62	<li data-ver="lunga" class="key"><span><b>Ball and fridge</b>Turn the dough out onto a surface dusted with semolina. Bring the edges into the centre with a bit of force, as if closing a handkerchief, make a fold and form the ball. Put it in the rectangular container greased with spray oil and into the fridge for 24–48 hours.</span></li>
+63	<li data-ver="lunga"><span><b>Out of the fridge</b>Take it out 2–3 hours before stretching.</span></li>
+64	<li data-ver="lunga"><span><b>Stretching</b>Stretch it in the pan and leave to rise 45–60 minutes.</span></li>
+66	<li><span><b>Oven</b>Stretching in the pan and baking are in part 2 of the video, which is still missing.</span></li>
+69	<h2>Notes</h2>
+71	<p>The video doesn't say whether the yeast is fresh or dry (people ask in the comments too). With amounts this small, fresh is the safer choice; with dry yeast use a third of the amount.</p>
+72	<p data-ver="corta">The original recipe is already the short version: 2 g of yeast, 2 hours 30 in the bowl plus the rise in the pan, about 4 hours in all.</p>
+73	<p>The times assume a kitchen at 22–24 °C: if it's colder, allow a bit longer. The dough is ready to stretch when it has roughly doubled and a fingertip dent springs back slowly. Watch the dough more than the clock.</p>
+74	<p>Only the yeast and the water temperature change between the two versions. Flour, salt, honey and oil stay the same.</p>
+75	<p>The pizza is stretched on flour and then laid in the pan.</p>
+78	<h2>Tags</h2>
+79	<div class="tags"><span class="tag">Pizza</span><span class="tag">Leavened</span><span class="tag">Oven</span><span class="tag">Roman</span></div>
+83	<p class="source">Original recipe: <a href="https://www.instagram.com/reel/DYMb5G4zO6-/" target="_blank" rel="noopener">@the_romano_baker on Instagram</a> · part 1, recipe and dough. Translated from Italian.</p>
+@es
+5	<title>Pizza romana en bandeja — Archivio</title>
+11	<a class="back" href="../../index.html#voce=pizza-teglia-romana">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Pizza romana en bandeja</h1>
+15	<p class="sub">La masa de @the_romano_baker para una bandeja de casa: hidratación al 67%, miel en la masa, boleado sobre sémola.</p>
+17	<a class="primary" href="https://www.instagram.com/reel/DYMb5G4zO6-/" target="_blank" rel="noopener">Reel original ↗</a>
+21	<span class="field-label">Fermentación</span>
+23	<button type="button" data-v="corta">Corta<small>2–4 horas</small></button>
+24	<button type="button" data-v="lunga">Larga en nevera<small>24–48 horas</small></button>
+28	<div><dt>Bandejas</dt><dd data-porzioni>1</dd></div>
+29	<div><dt>Bandeja</dt><dd>~30×40 cm</dd></div>
+30	<div><dt>Hidratación</dt><dd>67%</dd></div>
+31	<div><dt>Tiempo</dt><dd><span data-ver="corta">~3–4 horas</span><span data-ver="lunga">24–48 horas</span></dd></div>
+34	<h2>Ingredientes</h2>
+37	<li><span>Harina (también una mezcla: espelta, tipo 1, una pizca de integral)</span>{1}</li>
+38	<li><span>Agua <span data-ver="corta">a temperatura ambiente</span><span data-ver="lunga">fría de nevera</span></span>{1}</li>
+39	<li data-ver="corta"><span>Levadura fresca</span><span>{1} para ~2 h · {2} para ~3 h · {3} para ~4 h</span></li>
+40	<li data-ver="lunga"><span>Levadura fresca</span><span>{1} para 24 h · {2} para 48 h</span></li>
+41	<li><span>Sal</span>{1}</li>
+42	<li><span>Miel</span>{1}</li>
+43	<li><span>Aceite de oliva virgen extra</span>{1}</li>
+44	<li><span>Sémola para espolvorear</span><span>al gusto</span></li>
+45	<li><span>Aceite de oliva en spray para el recipiente</span><span>al gusto</span></li>
+47	<p class="group">Masa terminada: unos {1}.</p>
+49	<h2>Preparación</h2>
+51	<li><span><b>Primer amasado</b>En la amasadora pon {1} de harina, {2} de agua <span data-ver="corta">a temperatura ambiente</span><span data-ver="lunga">fría de nevera</span> y la levadura. Amasa 2 minutos y para.</span></li>
+52	<li><span><b>Reposo</b>Deja reposar unos 10 minutos.</span></li>
+53	<li><span><b>Sal y miel</b>Vuelve a arrancar a velocidad media, añade {1} de sal y {2} de miel y amasa otros 5 minutos.</span></li>
+54	<li><span><b>Aceite</b>Añade {1} de aceite y termina con 3 minutos a una velocidad algo más alta. Si ya tienes algo de experiencia, también puedes poner el aceite al principio.</span></li>
+55	<li><span><b>¿Lista?</b>Deja reposar 5–10 minutos, dale una vuelta a la masa y vuelve a ponerla en el gancho. Está lista cuando se despega bien del bol.</span></li>
+57	<li data-ver="corta"><span><b>Fermentación en el bol</b>Déjala fermentar en el bol entre 1 hora y media y 2 horas y media, según la levadura que hayas puesto. En el vídeo, con 2 g, son 2 horas y media.</span></li>
+58	<li data-ver="corta" class="key"><span><b>Boleado</b>Vuelca la masa sobre la encimera espolvoreada con sémola. Lleva los bordes hacia el centro con algo de fuerza, como para cerrar un pañuelo, haz un pliegue y forma la bola. Ponla en un recipiente rectangular engrasado con aceite en spray y déjala 30 minutos.</span></li>
+59	<li data-ver="corta"><span><b>Estirado</b>Extiende en la bandeja y deja fermentar 45–60 minutos.</span></li>
+61	<li data-ver="lunga"><span><b>Una hora fuera</b>Deja la masa 1 hora a temperatura ambiente.</span></li>
+62	<li data-ver="lunga" class="key"><span><b>Boleado y nevera</b>Vuelca la masa sobre la encimera espolvoreada con sémola. Lleva los bordes hacia el centro con algo de fuerza, como para cerrar un pañuelo, haz un pliegue y forma la bola. Ponla en el recipiente rectangular engrasado con aceite en spray y a la nevera 24–48 horas.</span></li>
+63	<li data-ver="lunga"><span><b>Fuera de la nevera</b>Sácala 2–3 horas antes de estirarla.</span></li>
+64	<li data-ver="lunga"><span><b>Estirado</b>Extiende en la bandeja y deja fermentar 45–60 minutos.</span></li>
+66	<li><span><b>Horno</b>El estirado en la bandeja y la cocción están en la parte 2 del vídeo, que todavía falta.</span></li>
+69	<h2>Notas</h2>
+71	<p>En el vídeo no se dice si la levadura es fresca o seca (también lo preguntan en los comentarios). Con cantidades tan pequeñas, la fresca es la opción más prudente; con levadura seca usa un tercio de la cantidad.</p>
+72	<p data-ver="corta">La receta original ya es la versión corta: 2 g de levadura, 2 horas y media en el bol más la fermentación en la bandeja, unas 4 horas en total.</p>
+73	<p>Los tiempos son para una cocina a 22–24 °C: si hace más frío, alarga un poco. La masa está lista para estirar cuando casi ha doblado su volumen y, al presionarla con un dedo, el hueco vuelve despacio. Mira más la masa que el reloj.</p>
+74	<p>Entre las dos versiones solo cambian la levadura y la temperatura del agua. Harina, sal, miel y aceite son los mismos.</p>
+75	<p>La pizza se estira sobre harina y luego se coloca en la bandeja.</p>
+78	<h2>Etiquetas</h2>
+79	<div class="tags"><span class="tag">Pizza</span><span class="tag">Masas</span><span class="tag">Horno</span><span class="tag">Romana</span></div>
+83	<p class="source">Receta original: <a href="https://www.instagram.com/reel/DYMb5G4zO6-/" target="_blank" rel="noopener">@the_romano_baker en Instagram</a> · parte 1, receta y masa. Traducida del italiano.</p>

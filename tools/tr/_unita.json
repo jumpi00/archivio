@@ -1,0 +1,18 @@
+{
+  "en": {
+    "cucchiaio|cucchiai": "tbsp|tbsp", "cucchiaino|cucchiaini": "tsp|tsp",
+    "spicchio|spicchi": "clove|cloves", "mazzetto|mazzetti": "bunch|bunches", "rametto|rametti": "sprig|sprigs",
+    "limone|limoni": "lemon|lemons", "foglia|foglie": "leaf|leaves", "patata|patate": "potato|potatoes",
+    "petto|petti": "breast|breasts", "panetto|panetti": "dough ball|dough balls", "cipolla|cipolle": "onion|onions",
+    "carota|carote": "carrot|carrots", "dado|dadi": "stock cube|stock cubes", "lime": "lime",
+    "Teglie": "Pans", "Porzioni": "Servings", "Plumcake": "Loaf cakes", "Filoni di pane": "Loaves"
+  },
+  "es": {
+    "cucchiaio|cucchiai": "cucharada|cucharadas", "cucchiaino|cucchiaini": "cucharadita|cucharaditas",
+    "spicchio|spicchi": "diente|dientes", "mazzetto|mazzetti": "manojo|manojos", "rametto|rametti": "ramita|ramitas",
+    "limone|limoni": "limón|limones", "foglia|foglie": "hoja|hojas", "patata|patate": "patata|patatas",
+    "petto|petti": "pechuga|pechugas", "panetto|panetti": "bola de masa|bolas de masa", "cipolla|cipolle": "cebolla|cebollas",
+    "carota|carote": "zanahoria|zanahorias", "dado|dadi": "pastilla de caldo|pastillas de caldo", "lime": "lima|limas",
+    "Teglie": "Bandejas", "Porzioni": "Raciones", "Plumcake": "Bizcochos", "Filoni di pane": "Barras de pan"
+  }
+}

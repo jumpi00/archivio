@@ -1,0 +1,94 @@
+@en
+5	<title>Claude's pan pizza — Archivio</title>
+11	<a class="back" href="../../index.html#voce=pizza-teglia-claude">← Archive</a>
+13	<span class="badge">Recipe</span>
+14	<h1>Claude's pan pizza</h1>
+15	<p class="sub">High-hydration dough (75%) with a 24-hour rise, almost all of it in the fridge. A tall pizza, soft inside and crisp underneath.</p>
+19	<img src="../foto/pizza-teglia-claude.jpg" alt="Pan pizza with mushrooms, sausage and cherry tomatoes, just cut" loading="lazy">
+20	<figcaption>Photo: our pizza</figcaption>
+24	<div><dt>Pans</dt><dd data-porzioni>1</dd></div>
+25	<div><dt>Pan</dt><dd>30×40 or 35×40 cm</dd></div>
+26	<div><dt>Hydration</dt><dd>75%</dd></div>
+27	<div><dt>Time</dt><dd>~24 hours</dd></div>
+30	<h2>Ingredients</h2>
+32	<p class="group">Dough</p>
+34	<li><span>Strong 0 or 00 flour (W 260–300)</span>{1}</li>
+35	<li><span>Cold water</span>{1}</li>
+36	<li><span>Dry yeast (or fresh)</span><span>{1} · fresh {2}</span></li>
+37	<li><span>Fine salt</span>{1}</li>
+38	<li><span>Extra virgin olive oil</span>{1}</li>
+40	<p class="group">Finished dough: about {1}.</p>
+41	<p class="group">Pan and topping</p>
+43	<li><span>Extra virgin olive oil for the pan</span>{1}</li>
+44	<li><span>Tomato passata (salted, with a drizzle of oil)</span>{1}</li>
+45	<li><span>Fior di latte mozzarella, in pieces and drained a few hours ahead</span>{1}</li>
+46	<li><span>Oregano and basil</span>{1}</li>
+49	<h2>Method</h2>
+51	<li><span><b>Mix</b>Set aside about {1} of the {2} of water. In the rest dissolve {3} of dry yeast (or {4} of fresh), add {5} of flour and mix until no dry flour is left.</span></li>
+52	<li><span><b>Rest</b>Cover and leave to rest for 30 minutes.</span></li>
+53	<li><span><b>Salt and oil</b>Add {1} of salt with the water you set aside, then {2} of oil in a thin stream. Work it until the dough is smooth and elastic: it will stay soft and sticky, that's normal.</span></li>
+54	<li class="key"><span><b>Folds</b>Do 3 rounds of folds, one every 20 minutes: with wet hands pull up a flap of dough, fold it over and turn the bowl, all the way round.</span></li>
+55	<li><span><b>Fridge</b>Put the dough in an oiled, closed container in the fridge for about 20 hours.</span></li>
+56	<li><span><b>Shape</b>Take it out of the fridge and shape {1} (one per pan, about 900 g each). Round each ball and leave it covered in an oiled container at room temperature for about 3 hours.</span></li>
+57	<li><span><b>Stretch</b>Oil the pan with {1} of oil, lay the dough in it and push it out to the edges with your fingertips. If it shrinks back, wait 10 minutes and try again. Leave to rest for another 30 minutes.</span></li>
+58	<li class="key"><span><b>First bake</b>Heat the oven, no fan, as high as it goes (250–270 °C). Top with {1} of passata and bake on the lowest shelf for about 15 minutes.</span></li>
+59	<li><span><b>Finish</b>Add {1} of mozzarella, {2} of oregano and the basil, move to the middle of the oven and bake another 5–7 minutes, until the mozzarella melts.</span></li>
+62	<h2>Schedule</h2>
+65	<li><b>Day 1, ~21:00</b><span>Dough, rest and folds</span></li>
+66	<li><b>Day 1, ~22:30</b><span>Into the fridge</span></li>
+67	<li><b>Day 2, ~18:00</b><span>Out of the fridge, round the dough ball</span></li>
+68	<li><b>Day 2, ~21:00</b><span>Stretch in the pan, 30 minutes' rest, then into the oven</span></li>
+72	<h2>Notes</h2>
+74	<p>With so little yeast the 24 hours have to be spent almost entirely in the fridge: at room temperature the dough would over-rise.</p>
+75	<p>Same-day version: use a generous double amount of dry yeast ({1}), skip the fridge and let it rise 2–3 hours until doubled, then carry on from the "Shape" step.</p>
+76	<p>If you make several pans, bake them one at a time on the low shelf: that's where the pizza gets crisp underneath.</p>
+79	<h2>Tags</h2>
+80	<div class="tags"><span class="tag">Pizza</span><span class="tag">Leavened</span><span class="tag">Oven</span></div>
+84	<p class="source">Recipe made with Claude. Translated from Italian.</p>
+@es
+5	<title>Pizza en bandeja Claude — Archivio</title>
+11	<a class="back" href="../../index.html#voce=pizza-teglia-claude">← Archivo</a>
+13	<span class="badge">Receta</span>
+14	<h1>Pizza en bandeja Claude</h1>
+15	<p class="sub">Masa de alta hidratación (75%) con 24 horas de fermentación, casi todas en la nevera. Una pizza alta, esponjosa por dentro y crujiente por debajo.</p>
+19	<img src="../foto/pizza-teglia-claude.jpg" alt="Pizza en bandeja con champiñones, salchicha y tomates cherry, recién cortada" loading="lazy">
+20	<figcaption>Foto: nuestra pizza</figcaption>
+24	<div><dt>Bandejas</dt><dd data-porzioni>1</dd></div>
+25	<div><dt>Bandeja</dt><dd>30×40 o 35×40 cm</dd></div>
+26	<div><dt>Hidratación</dt><dd>75%</dd></div>
+27	<div><dt>Tiempo</dt><dd>~24 horas</dd></div>
+30	<h2>Ingredientes</h2>
+32	<p class="group">Masa</p>
+34	<li><span>Harina 0 o 00 de fuerza (W 260–300)</span>{1}</li>
+35	<li><span>Agua fría</span>{1}</li>
+36	<li><span>Levadura seca (o fresca)</span><span>{1} · fresca {2}</span></li>
+37	<li><span>Sal fina</span>{1}</li>
+38	<li><span>Aceite de oliva virgen extra</span>{1}</li>
+40	<p class="group">Masa terminada: unos {1}.</p>
+41	<p class="group">Bandeja y cobertura</p>
+43	<li><span>Aceite de oliva virgen extra para la bandeja</span>{1}</li>
+44	<li><span>Tomate triturado (con sal y un chorrito de aceite)</span>{1}</li>
+45	<li><span>Mozzarella fior di latte, en trozos y escurrida unas horas antes</span>{1}</li>
+46	<li><span>Orégano y albahaca</span>{1}</li>
+49	<h2>Preparación</h2>
+51	<li><span><b>Amasa</b>Aparta unos {1} de los {2} de agua. En el resto disuelve {3} de levadura seca (o {4} de fresca), añade {5} de harina y mezcla hasta que no quede harina seca.</span></li>
+52	<li><span><b>Reposo</b>Tapa y deja reposar 30 minutos.</span></li>
+53	<li><span><b>Sal y aceite</b>Añade {1} de sal con el agua que habías apartado, luego {2} de aceite en un hilo. Trabaja la masa hasta que esté lisa y elástica: seguirá blanda y pegajosa, es normal.</span></li>
+54	<li class="key"><span><b>Pliegues</b>Haz 3 series de pliegues, una cada 20 minutos: con las manos mojadas estira un borde de masa, dóblalo encima y gira el bol, hasta dar la vuelta completa.</span></li>
+55	<li><span><b>Nevera</b>Pon la masa en un recipiente engrasado y cerrado, en la nevera unas 20 horas.</span></li>
+56	<li><span><b>Forma</b>Saca de la nevera y forma {1} (una por bandeja, unos 900 g cada una). Bolea cada bola y déjala tapada en un recipiente engrasado a temperatura ambiente unas 3 horas.</span></li>
+57	<li><span><b>Extiende</b>Engrasa la bandeja con {1} de aceite, pon la masa y extiéndela con las yemas de los dedos hasta los bordes. Si se encoge, espera 10 minutos y vuelve a intentarlo. Deja reposar otros 30 minutos.</span></li>
+58	<li class="key"><span><b>Primera cocción</b>Calienta el horno estático al máximo (250–270 °C). Cubre con {1} de tomate y hornea en la bandeja más baja unos 15 minutos.</span></li>
+59	<li><span><b>Acabado</b>Añade {1} de mozzarella, {2} de orégano y la albahaca, pasa a media altura y hornea otros 5–7 minutos, hasta que la mozzarella se funda.</span></li>
+62	<h2>Planificación</h2>
+65	<li><b>Día 1, ~21:00</b><span>Masa, reposo y pliegues</span></li>
+66	<li><b>Día 1, ~22:30</b><span>A la nevera</span></li>
+67	<li><b>Día 2, ~18:00</b><span>Fuera de la nevera, bolea la masa</span></li>
+68	<li><b>Día 2, ~21:00</b><span>Extiende en la bandeja, 30 minutos de reposo y al horno</span></li>
+72	<h2>Notas</h2>
+74	<p>Con tan poca levadura las 24 horas se pasan casi todas en la nevera: a temperatura ambiente la masa fermentaría demasiado.</p>
+75	<p>Versión en el día: usa el doble largo de levadura seca ({1}), sáltate la nevera y deja fermentar 2–3 horas hasta que doble, luego sigue desde el paso «Forma».</p>
+76	<p>Si haces varias bandejas, hornéalas de una en una en la parte baja: ahí es donde la pizza se vuelve crujiente por debajo.</p>
+79	<h2>Etiquetas</h2>
+80	<div class="tags"><span class="tag">Pizza</span><span class="tag">Masas</span><span class="tag">Horno</span></div>
+84	<p class="source">Receta preparada con Claude. Traducida del italiano.</p>
