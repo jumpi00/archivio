@@ -1,0 +1,116 @@
+@en
+5	<title>Banana bread — Archivio</title>
+12	<a class="back" href="../../index.html#voce=banana-bread">← Archive</a>
+14	<span class="badge">Recipe</span>
+15	<h1>Banana bread</h1>
+16	<p class="sub">The American loaf made with ripe bananas, with or without chocolate chips and nuts: you pick the version.</p>
+18	<a class="primary" href="https://www.tavolartegusto.it/ricetta/banana-bread-ricetta-originale/" target="_blank" rel="noopener">Original recipe ↗</a>
+23	<img src="https://www.tavolartegusto.it/wp/wp-content/uploads/2020/05/Banana-Bread-Ricetta-Banana-bread-1-1.jpg" alt="Banana bread with chocolate chips and nuts on top" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Photo: <a href="https://www.tavolartegusto.it/ricetta/banana-bread-ricetta-originale/" target="_blank" rel="noopener">Tavolartegusto</a></figcaption>
+28	<button type="button" data-v="classico">Classic<small>no add-ins</small></button>
+29	<button type="button" data-v="cioccolato">Chocolate<small>chips</small></button>
+30	<button type="button" data-v="frutta">Nuts<small>walnuts, almonds…</small></button>
+31	<button type="button" data-v="entrambe">Both<small>original</small></button>
+35	<div><dt>Loaf tins</dt><dd data-porzioni>1</dd></div>
+36	<div><dt>Tin</dt><dd>25×10 cm</dd></div>
+37	<div><dt>Baking</dt><dd>35–40 min</dd></div>
+38	<div><dt>Oven</dt><dd>190 → 180 °C</dd></div>
+41	<h2>Ingredients</h2>
+44	<li><span>Ripe bananas (even with slightly blackened skins)</span>{1}</li>
+45	<li><span>Plain (00) flour</span>{1}</li>
+46	<li><span>Brown sugar (or caster sugar, same amount)</span>{1}</li>
+47	<li><span>Soft butter (or 90 g of sunflower oil per tin)</span>{1}</li>
+48	<li><span>Eggs</span>{1}</li>
+49	<li><span>Vanilla, the seeds (or 1 tbsp of extract per tin)</span>{1}</li>
+50	<li><span>Ground cinnamon</span>{1}</li>
+51	<li><span>Finely grated zest</span>{1}</li>
+52	<li><span>Baking powder (1 Italian 16 g sachet per tin)</span>{1}</li>
+53	<li><span>Baking soda</span>{1}</li>
+54	<li><span>Salt</span><span>a pinch</span></li>
+56	<p class="group" data-ver="cioccolato frutta entrambe">Add-ins</p>
+58	<li data-ver="cioccolato"><span>Dark chocolate chips</span>{1}</li>
+59	<li data-ver="entrambe"><span>Dark chocolate chips</span>{1}</li>
+60	<li data-ver="frutta"><span>Coarsely chopped nuts (walnuts, almonds, hazelnuts, cashews or peanuts)</span>{1}</li>
+61	<li data-ver="entrambe"><span>Coarsely chopped nuts (walnuts, almonds, hazelnuts, cashews or peanuts)</span>{1}</li>
+63	<p class="group" data-ver="classico">Classic version: no add-ins, just banana, vanilla, lemon and cinnamon.</p>
+65	<h2>Method</h2>
+67	<li><span><b>Oven and tin</b>Heat the oven to 190 °C conventional (170 °C fan). Butter and flour the loaf tin, or line it with baking paper.</span></li>
+68	<li data-ver="frutta entrambe"><span><b>Nuts (optional)</b>For a deeper flavour toast them for 6–8 minutes in the oven while it heats, let them cool and chop them coarsely.</span></li>
+69	<li><span><b>Bananas</b>Mash {1} with a fork into a purée.</span></li>
+70	<li><span><b>The cream</b>In a bowl beat {1} of soft butter (or the oil) with {2} of sugar, the salt, the vanilla seeds, the zest of {3} and {4} of cinnamon, until soft and creamy.</span></li>
+71	<li><span><b>Eggs and bananas</b>Add {1} one at a time, beating on medium-high speed. Then mix in the banana purée on low speed.</span></li>
+72	<li><span><b>Flour</b>Sift {1} of flour with {2} of baking powder and {3} of baking soda and add it on low speed: a few seconds are enough, just until no flour is visible. The batter will be thick.</span></li>
+73	<li data-ver="classico"><span><b>Into the tin</b>Pour the batter into the tin and level it with a spatula.</span></li>
+74	<li data-ver="cioccolato" class="key"><span><b>The chocolate</b>With a spatula, folding from the bottom up, stir in {1} of chocolate chips. Pour into the tin and scatter the other {2} over the top.</span></li>
+75	<li data-ver="frutta" class="key"><span><b>The nuts</b>With a spatula, folding from the bottom up, stir in {1} of nuts. Pour into the tin and scatter the other {2} over the top.</span></li>
+76	<li data-ver="entrambe" class="key"><span><b>The add-ins</b>With a spatula, folding from the bottom up, stir in half of the add-ins: {1} of chocolate chips and {2} of nuts. Pour into the tin and scatter the rest over the top: another {3} of chocolate and {4} of nuts.</span></li>
+77	<li class="key"><span><b>Baking</b>Bake on the middle shelf for 10–15 minutes at 190 °C conventional (170 °C fan). Then, without opening the oven, lower to 180 °C (160 °C fan) and bake another 20–25 minutes. Do the skewer test: it should come out dry.</span></li>
+78	<li><span><b>Cooling</b>Let it cool completely, at least 2 hours, before slicing.</span></li>
+81	<h2>Notes</h2>
+83	<p>The original recipe uses both add-ins, 100 g of chocolate and 100 g of nuts. American guides suggest ¾–1 cup of add-ins in total per loaf (about 120–170 g): that's why with a single add-in I use 150 g.</p>
+84	<p data-ver="cioccolato frutta entrambe">To stop the add-ins sinking, toss them first in a teaspoon of the recipe's flour. Milk or white chocolate chips and pecans work too. With salted peanuts, skip the pinch of salt.</p>
+85	<p data-ver="cioccolato entrambe">With chocolate the skewer can come out smeared even when it's done: test a spot without chips.</p>
+86	<p data-ver="classico">Without add-ins the batter is a little lighter: check with the skewer from 30–35 minutes in total.</p>
+87	<p>The riper the bananas, the sweeter and more fragrant the banana bread.</p>
+88	<p>It stays soft for 4 days at room temperature, wrapped in cling film. Wrap it only once it's cold and any chocolate on top has set, after 4–5 hours. It can also be frozen.</p>
+91	<h2>Tags</h2>
+92	<div class="tags"><span class="tag">Dessert</span><span class="tag">Banana</span><span class="tag">Oven</span><span class="tag">Breakfast</span><span class="tag">Chocolate</span><span class="tag">Nuts</span></div>
+96	<p class="source">Original recipe: <a href="https://www.tavolartegusto.it/ricetta/banana-bread-ricetta-originale/" target="_blank" rel="noopener">Tavolartegusto</a> (Simona Mirto), translated from Italian in our own words. Add-in amounts checked against <a href="https://inquiringchef.com/wprm_print/26238" target="_blank" rel="noopener">Inquiring Chef</a> and <a href="https://sallysbakingaddiction.com/best-banana-bread-recipe/" target="_blank" rel="noopener">Sally's Baking Addiction</a>.</p>
+@es
+5	<title>Banana bread — Archivio</title>
+12	<a class="back" href="../../index.html#voce=banana-bread">← Archivo</a>
+14	<span class="badge">Receta</span>
+15	<h1>Banana bread</h1>
+16	<p class="sub">El bizcocho americano de plátanos maduros, con o sin pepitas de chocolate y frutos secos: tú eliges la versión.</p>
+18	<a class="primary" href="https://www.tavolartegusto.it/ricetta/banana-bread-ricetta-originale/" target="_blank" rel="noopener">Receta original ↗</a>
+23	<img src="https://www.tavolartegusto.it/wp/wp-content/uploads/2020/05/Banana-Bread-Ricetta-Banana-bread-1-1.jpg" alt="Banana bread con pepitas de chocolate y frutos secos por encima" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+24	<figcaption>Foto: <a href="https://www.tavolartegusto.it/ricetta/banana-bread-ricetta-originale/" target="_blank" rel="noopener">Tavolartegusto</a></figcaption>
+28	<button type="button" data-v="classico">Clásico<small>sin añadidos</small></button>
+29	<button type="button" data-v="cioccolato">Chocolate<small>pepitas</small></button>
+30	<button type="button" data-v="frutta">Frutos secos<small>nueces, almendras…</small></button>
+31	<button type="button" data-v="entrambe">Ambos<small>original</small></button>
+35	<div><dt>Moldes</dt><dd data-porzioni>1</dd></div>
+36	<div><dt>Molde</dt><dd>25×10 cm</dd></div>
+37	<div><dt>Cocción</dt><dd>35–40 min</dd></div>
+38	<div><dt>Horno</dt><dd>190 → 180 °C</dd></div>
+41	<h2>Ingredientes</h2>
+44	<li><span>Plátanos maduros (aunque tengan la piel algo ennegrecida)</span>{1}</li>
+45	<li><span>Harina de trigo 00</span>{1}</li>
+46	<li><span>Azúcar moreno (o azúcar blanco, misma cantidad)</span>{1}</li>
+47	<li><span>Mantequilla blanda (o 90 g de aceite de girasol por molde)</span>{1}</li>
+48	<li><span>Huevos</span>{1}</li>
+49	<li><span>Vainilla, las semillas (o 1 cucharada de extracto por molde)</span>{1}</li>
+50	<li><span>Canela en polvo</span>{1}</li>
+51	<li><span>Ralladura fina</span>{1}</li>
+52	<li><span>Levadura química (1 sobre de 16 g por molde)</span>{1}</li>
+53	<li><span>Bicarbonato</span>{1}</li>
+54	<li><span>Sal</span><span>una pizca</span></li>
+56	<p class="group" data-ver="cioccolato frutta entrambe">Añadidos</p>
+58	<li data-ver="cioccolato"><span>Pepitas de chocolate negro</span>{1}</li>
+59	<li data-ver="entrambe"><span>Pepitas de chocolate negro</span>{1}</li>
+60	<li data-ver="frutta"><span>Frutos secos picados gruesos (nueces, almendras, avellanas, anacardos o cacahuetes)</span>{1}</li>
+61	<li data-ver="entrambe"><span>Frutos secos picados gruesos (nueces, almendras, avellanas, anacardos o cacahuetes)</span>{1}</li>
+63	<p class="group" data-ver="classico">Versión clásica: sin añadidos, solo plátano, vainilla, limón y canela.</p>
+65	<h2>Preparación</h2>
+67	<li><span><b>Horno y molde</b>Calienta el horno a 190 °C arriba y abajo (170 °C con ventilador). Engrasa y enharina el molde de bizcocho, o fórralo con papel de horno.</span></li>
+68	<li data-ver="frutta entrambe"><span><b>Frutos secos (opcional)</b>Para un sabor más intenso tuéstalos 6–8 minutos en el horno mientras se calienta, déjalos enfriar y pícalos gruesos.</span></li>
+69	<li><span><b>Plátanos</b>Aplasta {1} con un tenedor hasta obtener un puré.</span></li>
+70	<li><span><b>La crema</b>En un bol bate con las varillas {1} de mantequilla blanda (o el aceite) con {2} de azúcar, la sal, las semillas de vainilla, la ralladura de {3} y {4} de canela, hasta obtener una crema suave.</span></li>
+71	<li><span><b>Huevos y plátanos</b>Añade {1} de uno en uno, batiendo a velocidad media-alta. Luego incorpora el puré de plátano a velocidad baja.</span></li>
+72	<li><span><b>Harina</b>Tamiza {1} de harina con {2} de levadura y {3} de bicarbonato y añádela a velocidad baja: bastan unos segundos, hasta que no se vea harina. Sale una masa espesa.</span></li>
+73	<li data-ver="classico"><span><b>Al molde</b>Vierte la masa en el molde y nivélala con una espátula.</span></li>
+74	<li data-ver="cioccolato" class="key"><span><b>El chocolate</b>Con una espátula, con movimientos envolventes, incorpora {1} de pepitas de chocolate. Vierte en el molde y reparte por encima los otros {2}.</span></li>
+75	<li data-ver="frutta" class="key"><span><b>Los frutos secos</b>Con una espátula, con movimientos envolventes, incorpora {1} de frutos secos. Vierte en el molde y reparte por encima los otros {2}.</span></li>
+76	<li data-ver="entrambe" class="key"><span><b>Los añadidos</b>Con una espátula, con movimientos envolventes, incorpora la mitad de los añadidos: {1} de pepitas de chocolate y {2} de frutos secos. Vierte en el molde y reparte el resto por encima: otros {3} de chocolate y {4} de frutos secos.</span></li>
+77	<li class="key"><span><b>Cocción</b>Hornea en la altura media 10–15 minutos a 190 °C arriba y abajo (170 °C con ventilador). Después, sin abrir el horno, baja a 180 °C (160 °C con ventilador) y hornea otros 20–25 minutos. Haz la prueba del palillo: debe salir seco.</span></li>
+78	<li><span><b>Enfriado</b>Déjalo enfriar del todo, al menos 2 horas, antes de cortarlo.</span></li>
+81	<h2>Notas</h2>
+83	<p>La receta original usa los dos añadidos, 100 g de chocolate y 100 g de frutos secos. Las guías americanas aconsejan en total ¾–1 taza de añadidos por molde (unos 120–170 g): por eso, con un solo añadido, pongo 150 g.</p>
+84	<p data-ver="cioccolato frutta entrambe">Para que los añadidos no se hundan, pásalos antes por una cucharadita de la harina de la receta. También van bien pepitas de chocolate con leche o blanco y nueces pecanas. Con cacahuetes salados, omite la pizca de sal.</p>
+85	<p data-ver="cioccolato entrambe">Con el chocolate el palillo puede mancharse aunque ya esté hecho: pínchalo en un punto sin pepitas.</p>
+86	<p data-ver="classico">Sin añadidos la masa es algo más ligera: comprueba con el palillo ya a los 30–35 minutos en total.</p>
+87	<p>Cuanto más maduros los plátanos, más dulce y aromático sale el banana bread.</p>
+88	<p>Se mantiene tierno 4 días a temperatura ambiente, envuelto en film. Envuélvelo solo cuando esté frío y el chocolate de encima, si lo hay, se haya endurecido, a las 4–5 horas. También se puede congelar.</p>
+91	<h2>Etiquetas</h2>
+92	<div class="tags"><span class="tag">Dulce</span><span class="tag">Plátano</span><span class="tag">Horno</span><span class="tag">Desayuno</span><span class="tag">Chocolate</span><span class="tag">Frutos secos</span></div>
+96	<p class="source">Receta original: <a href="https://www.tavolartegusto.it/ricetta/banana-bread-ricetta-originale/" target="_blank" rel="noopener">Tavolartegusto</a> (Simona Mirto), traducida del italiano con palabras nuestras. Cantidades de los añadidos comparadas con <a href="https://inquiringchef.com/wprm_print/26238" target="_blank" rel="noopener">Inquiring Chef</a> y <a href="https://sallysbakingaddiction.com/best-banana-bread-recipe/" target="_blank" rel="noopener">Sally's Baking Addiction</a>.</p>

@@ -199,6 +199,17 @@ window.HUB = {
       description: "Verdure e petto di pollo cotti insieme in pentola, verdure frullate col brodo e pollo sfilacciato. Scegli le porzioni e le dosi si ricalcolano.",
       tags: ["Zuppa", "Pollo", "Inverno", "Facile"],
       related: ["zuppa-fagioli-ditaloni"]
+    },
+    {
+      id: "banana-bread",
+      title: "Banana bread",
+      category: "Ricetta",
+      subtitle: "Dolce · 55 min",
+      date: "2026-12-07",
+      url: "pagine/ricette/banana-bread.html",
+      description: "Il plumcake americano di Tavolartegusto con le banane mature. Quattro versioni con un tocco: classico, con gocce di cioccolato, con frutta secca o con entrambe come l'originale. Scegli quanti stampi fare e le dosi si ricalcolano.",
+      tags: ["Dolce", "Banana", "Forno", "Colazione", "Cioccolato", "Frutta secca"],
+      related: ["torta-limone-papavero-ottolenghi"]
     }
   ]
 };

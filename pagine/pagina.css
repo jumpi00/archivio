@@ -139,6 +139,12 @@ header + .field-label { margin-top: 24px; }
 .versioni button small { display: block; font-size: 11px; color: var(--ink2); }
 .versioni button.active { background: var(--ink); color: var(--bg); }
 .versioni button.active small { color: var(--bg); }
+/* 4 o più versioni su telefono: griglia 2×2 */
+@media (max-width: 600px) {
+  .versioni:has(> button:nth-child(4)) { grid-template-columns: 1fr 1fr; gap: 1.5px; background: var(--ink); }
+  .versioni:has(> button:nth-child(4)) button { background: var(--panel); border-left: 0; }
+  .versioni:has(> button:nth-child(4)) button.active { background: var(--ink); }
+}
 [data-ver][hidden] { display: none !important; }
 
 /* pagine/condividi.js: il link all'Archivio solo per te */

@@ -14,7 +14,8 @@ window.HUB_TR = {
       "Merluzzo": "Cod", "Mirtilli": "Blueberries", "Pane": "Bread", "Pasta": "Pasta", "Pesce": "Fish",
       "Pistacchio": "Pistachio", "Pizza": "Pizza", "Pollo": "Chicken", "Primo": "First course", "Riso": "Rice",
       "Romana": "Roman", "Secondo": "Main course", "Senza forno": "No oven", "Senza glutine": "Gluten-free",
-      "Svizzera": "Switzerland", "Thai": "Thai", "Veloce": "Quick", "Weekend": "Weekend", "Zuppa": "Soup"
+      "Svizzera": "Switzerland", "Thai": "Thai", "Veloce": "Quick", "Weekend": "Weekend", "Zuppa": "Soup",
+      "Banana": "Banana", "Cioccolato": "Chocolate", "Frutta secca": "Nuts"
     },
     items: {
       "burfi-cocco-pistacchio": { title: "Coconut and pistachio burfi", subtitle: "Indian sweet · 45 min",
@@ -47,6 +48,8 @@ window.HUB_TR = {
         description: "75% hydration dough with a 24-hour rise, almost all of it in the fridge: thick pizza, soft inside and crisp underneath. Pick how many trays and the quantities update." },
       "torta-limone-papavero-ottolenghi": { title: "Lemon and poppy seed cake", subtitle: "Ottolenghi & Helen Goh · loaf cake",
         description: "The lemon and poppy seed loaf from Ottolenghi and Helen Goh's book «Sweet», with lemon glaze brushed on while hot. Pick how many loaves and the quantities update; at the bottom, alternatives to sour cream." },
+      "banana-bread": { title: "Banana bread", subtitle: "Dessert · 55 min",
+        description: "Tavolartegusto's American loaf with ripe bananas. Four versions at a tap: classic, with chocolate chips, with nuts or with both like the original. Pick how many tins and the quantities update." },
       "zuppa-pollo-cremosa": { title: "Creamy chicken soup", subtitle: "Cucina facile con Elena · 45 min",
         description: "Vegetables and chicken breast cooked together in one pot, vegetables blended with the broth and the chicken shredded. Pick the servings and the quantities update." }
     }
@@ -60,7 +63,8 @@ window.HUB_TR = {
       "Merluzzo": "Bacalao", "Mirtilli": "Arándanos", "Pane": "Pan", "Pasta": "Pasta", "Pesce": "Pescado",
       "Pistacchio": "Pistacho", "Pizza": "Pizza", "Pollo": "Pollo", "Primo": "Primer plato", "Riso": "Arroz",
       "Romana": "Romana", "Secondo": "Segundo", "Senza forno": "Sin horno", "Senza glutine": "Sin gluten",
-      "Svizzera": "Suiza", "Thai": "Tailandés", "Veloce": "Rápido", "Weekend": "Fin de semana", "Zuppa": "Sopa"
+      "Svizzera": "Suiza", "Thai": "Tailandés", "Veloce": "Rápido", "Weekend": "Fin de semana", "Zuppa": "Sopa",
+      "Banana": "Plátano", "Cioccolato": "Chocolate", "Frutta secca": "Frutos secos"
     },
     items: {
       "burfi-cocco-pistacchio": { title: "Burfi de coco y pistacho", subtitle: "Dulce indio · 45 min",
@@ -93,6 +97,8 @@ window.HUB_TR = {
         description: "Masa con un 75% de hidratación y 24 horas de levado, casi todas en la nevera: pizza alta, esponjosa por dentro y crujiente por debajo. Elige cuántas bandejas hacer y las cantidades se recalculan." },
       "torta-limone-papavero-ottolenghi": { title: "Bizcocho de limón y semillas de amapola", subtitle: "Ottolenghi & Helen Goh · bizcocho",
         description: "El bizcocho de limón y amapola del libro «Sweet» de Ottolenghi y Helen Goh, con glaseado de limón extendido en caliente. Elige cuántos bizcochos hacer y las cantidades se recalculan; al final, alternativas a la nata agria." },
+      "banana-bread": { title: "Banana bread", subtitle: "Dulce · 55 min",
+        description: "El bizcocho americano de Tavolartegusto con plátanos maduros. Cuatro versiones con un toque: clásico, con pepitas de chocolate, con frutos secos o con ambos como el original. Elige cuántos moldes hacer y las cantidades se recalculan." },
       "zuppa-pollo-cremosa": { title: "Sopa cremosa de pollo", subtitle: "Cucina facile con Elena · 45 min",
         description: "Verduras y pechuga de pollo cocidas juntas en la olla, verduras trituradas con el caldo y pollo desmenuzado. Elige las raciones y las cantidades se recalculan." }
     }

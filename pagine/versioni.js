@@ -9,6 +9,7 @@
     </div>
     data-default="lunga" sul div sceglie la versione iniziale (di base la prima)
     data-ver="corta" su qualunque elemento (ingrediente, passaggio, testo): si vede solo in quella versione
+    data-ver="corta media" (più versioni separate da spazio): si vede in ognuna di quelle
   e in fondo alla pagina <script src="../versioni.js?v=1"></script>.
 */
 (() => {
@@ -25,7 +26,7 @@
       b.classList.toggle("active", b.dataset.v === v);
       b.setAttribute("aria-pressed", b.dataset.v === v);
     });
-    document.querySelectorAll("[data-ver]").forEach(el => el.hidden = el.dataset.ver !== v);
+    document.querySelectorAll("[data-ver]").forEach(el => el.hidden = !el.dataset.ver.split(/\s+/).includes(v));
     try { localStorage.setItem(key, v); } catch {}
   }
   btns.forEach(b => b.addEventListener("click", () => set(b.dataset.v)));
