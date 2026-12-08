@@ -23,7 +23,8 @@
     "bacca|bacche": "pod|pods",
     "bustina|bustine": "sachet|sachets",
     "Stampi": "Loaf tins",
-    "Torte": "Tarts"
+    "Torte": "Tarts",
+    "foglio|fogli": "sheet|sheets"
   },
   "es": {
     "cucchiaio|cucchiai": "cucharada|cucharadas",
@@ -49,6 +50,7 @@
     "bacca|bacche": "vaina|vainas",
     "bustina|bustine": "sobre|sobres",
     "Stampi": "Moldes",
-    "Torte": "Tartas"
+    "Torte": "Tartas",
+    "foglio|fogli": "hoja|hojas"
   }
 }

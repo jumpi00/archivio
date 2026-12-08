@@ -55,6 +55,8 @@ window.HUB_TR = {
         description: "Margherita for two 30×40 cm trays with 1 kg of flour: 70% dough matured in the fridge, first bake with tomato only and mozzarella halfway. Steps explained one by one; pick how many trays and the quantities update." },
       "torta-della-nonna": { title: "Clubbo's torta della nonna", subtitle: "Recipe by TUC · pastry, custard and pine nuts",
         description: "Clubbo's torta della nonna: a lemony shortcrust shell, milk-and-cream custard, pine nuts on top and icing sugar. Pastry, custard and assembly explained step by step." },
+      "merluzzo-cartoccio-patate": { title: "Cod en papillote with potatoes and cherry tomatoes", subtitle: "Fish · 40 min · fresh or frozen",
+        description: "Cod fillets baked in paper parcels on a bed of potatoes with cherry tomatoes and oregano. A button switches between fresh and frozen fish (with thawing explained); adjustable servings." },
       "zuppa-pollo-cremosa": { title: "Creamy chicken soup", subtitle: "Cucina facile con Elena · 45 min",
         description: "Vegetables and chicken breast cooked together in one pot, vegetables blended with the broth and the chicken shredded. Pick the servings and the quantities update." }
     }
@@ -109,6 +111,8 @@ window.HUB_TR = {
         description: "Margarita para dos bandejas de 30×40 cm con 1 kg de harina: masa al 70% madurada en la nevera, primera cocción solo con tomate y mozzarella a mitad. Pasos explicados uno a uno; elige cuántas bandejas hacer y las cantidades se recalculan." },
       "torta-della-nonna": { title: "Torta della nonna de Clubbo", subtitle: "Receta de TUC · masa quebrada, crema y piñones",
         description: "La torta della nonna de Clubbo: base de masa quebrada al limón, crema de leche y nata, piñones por encima y azúcar glas. Masa, crema y montaje explicados paso a paso." },
+      "merluzzo-cartoccio-patate": { title: "Bacalao en papillote con patatas y tomates cherry", subtitle: "Pescado · 40 min · fresco o congelado",
+        description: "Lomos de bacalao al horno en papillote sobre una cama de patatas con tomates cherry y orégano. Un botón elige pescado fresco o congelado (con el descongelado explicado); raciones ajustables." },
       "zuppa-pollo-cremosa": { title: "Sopa cremosa de pollo", subtitle: "Cucina facile con Elena · 45 min",
         description: "Verduras y pechuga de pollo cocidas juntas en la olla, verduras trituradas con el caldo y pollo desmenuzado. Elige las raciones y las cantidades se recalculan." }
     }

@@ -232,6 +232,17 @@ window.HUB = {
       description: "La torta della nonna di Clubbo: guscio di frolla al limone, crema con latte e panna, pinoli in superficie e zucchero a velo. Frolla, crema e montaggio spiegati passo passo.",
       tags: ["Dolce", "Di famiglia", "Forno", "Crema", "Pinoli"],
       related: ["torta-limone-papavero-ottolenghi"]
+    },
+    {
+      id: "merluzzo-cartoccio-patate",
+      title: "Merluzzo al cartoccio con patate e pomodorini",
+      category: "Ricetta",
+      subtitle: "Pesce · 40 min · fresco o surgelato",
+      date: "2026-12-08",
+      url: "pagine/ricette/merluzzo-cartoccio-patate.html",
+      description: "Filetti di merluzzo in forno nella carta, su un letto di patate con pomodorini e origano. Un pulsante sceglie pesce fresco o surgelato (con lo scongelamento spiegato); porzioni regolabili.",
+      tags: ["Pesce", "Merluzzo", "Forno", "Facile", "Secondo"],
+      related: ["curry-merluzzo-cocco", "merluzzo-thai-cocco", "merluzzo-brodo-cocco-lime"]
     }
   ]
 };
