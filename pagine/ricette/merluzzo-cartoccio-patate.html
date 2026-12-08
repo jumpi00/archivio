@@ -18,21 +18,22 @@
   </header>
 
   <div class="versioni" data-default="surgelato">
-    <button type="button" data-v="surgelato">Surgelato<small>da scongelare</small></button>
+    <button type="button" data-v="surgelato">Surgelato<small>scongelato prima</small></button>
+    <button type="button" data-v="diretto">Dal freezer<small>senza scongelare</small></button>
     <button type="button" data-v="fresco">Fresco<small>pronto subito</small></button>
   </div>
 
   <dl class="facts">
     <div><dt>Porzioni</dt><dd data-porzioni>2</dd></div>
-    <div><dt>Tempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + scongelamento</span></dd></div>
+    <div><dt>Tempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + scongelamento</span><span data-ver="diretto">~55 min</span></dd></div>
     <div><dt>Forno</dt><dd>200 °C</dd></div>
-    <div><dt>Cottura</dt><dd>20 min</dd></div>
+    <div><dt>Cottura</dt><dd><span data-ver="surgelato fresco">20 min</span><span data-ver="diretto">30–35 min</span></dd></div>
   </dl>
 
   <h2>Ingredienti</h2>
   <div class="porzioni" data-base="2"></div>
   <ul class="ingredients">
-    <li data-ver="surgelato"><span>Filetti di merluzzo surgelati</span><span data-q="350" data-u="g">350 g</span></li>
+    <li data-ver="surgelato diretto"><span>Filetti di merluzzo surgelati</span><span data-q="350" data-u="g">350 g</span></li>
     <li data-ver="fresco"><span>Filetti di merluzzo freschi</span><span data-q="350" data-u="g">350 g</span></li>
     <li><span>Patate</span><span data-q="300" data-u="g">300 g</span></li>
     <li><span>Pomodorini</span><span data-q="200" data-u="g">200 g</span></li>
@@ -47,19 +48,22 @@
   <ol class="steps">
     <li data-ver="surgelato" class="key"><span><b>Scongela il pesce</b>Il modo migliore: la sera prima metti <span class="qty" data-q="350" data-u="g">350 g</span> di filetti in frigo, in un colino sopra un piatto. Se hai fretta: chiudili in un sacchetto ermetico e immergili in una ciotola di acqua fredda, cambiando l'acqua ogni 30 minuti, finché sono morbidi (di solito 30–60 minuti). Non usare acqua calda.</span></li>
     <li data-ver="surgelato"><span><b>Asciugalo bene</b>Appoggia i filetti scongelati su carta da cucina e tamponali sopra e sotto, premendo piano: il surgelato rilascia molta acqua, che altrimenti finisce nel cartoccio e lo fa bollire invece di cuocere. Tienili in frigo mentre prepari il resto.</span></li>
+    <li data-ver="diretto" class="key"><span><b>Sciacqua e asciuga</b>Togli <span class="qty" data-q="350" data-u="g">350 g</span> di filetti dal freezer solo adesso. Sciacquali un attimo sotto l'acqua fredda per togliere la crosticina di ghiaccio, poi asciugali bene con carta da cucina, sopra e sotto: così olio e sale si attaccano. Lasciali da parte (non in frigo) mentre prepari il resto.</span></li>
     <li data-ver="fresco"><span><b>Controlla le spine</b>Passa piano il polpastrello sulla polpa di <span class="qty" data-q="350" data-u="g">350 g</span> di filetti, contropelo: se senti una spina, sfilala con una pinzetta. Tamponali con carta da cucina e tienili in frigo mentre prepari il resto.</span></li>
     <li><span><b>Accendi il forno</b>Scalda il forno a 200 °C (statico) e metti sul fuoco una pentola d'acqua salata per le patate.</span></li>
     <li><span><b>Sbollenta le patate</b>Sbuccia <span class="qty" data-q="300" data-u="g">300 g</span> di patate e tagliale a cubetti di circa 1 cm. Quando l'acqua bolle, cuocile 5 minuti: devono restare ancora sode, finiranno di cuocere in forno. Scolale bene.</span></li>
     <li><span><b>Condisci le verdure</b>Taglia a metà <span class="qty" data-q="200" data-u="g">200 g</span> di pomodorini. In una ciotola mescola patate e pomodorini con metà dell'olio (<span class="qty" data-q="1" data-u="cucchiaio|cucchiai">1 cucchiaio</span>), metà dell'origano e un pizzico del sale.</span></li>
     <li class="key"><span><b>Prepara i cartocci</b>Per ogni porzione stendi un foglio di carta forno grande (circa 40 cm). Al centro fai un letto di patate, appoggiaci sopra un filetto e intorno i pomodorini. Condisci il pesce con il resto di olio, origano e sale e un pizzico di pepe.</span></li>
     <li><span><b>Chiudi a caramella</b>Porta insieme i due lati lunghi della carta sopra il pesce e ripiegali un paio di volte, lasciando un po' d'aria dentro. Poi attorciglia bene le due estremità, come una caramella, o legale con lo spago: il vapore non deve uscire.</span></li>
-    <li class="key"><span><b>Inforna</b>Metti i cartocci su una teglia e cuoci 20 minuti a 200 °C. Per controllare, apri appena un cartoccio: il pesce è pronto quando è bianco e opaco fino al centro e si sfalda con la forchetta. Se i filetti sono spessi<span data-ver="surgelato"> o ancora freddi al centro</span>, richiudi e cuoci altri 3–5 minuti.</span></li>
+    <li data-ver="surgelato fresco" class="key"><span><b>Inforna</b>Metti i cartocci su una teglia e cuoci 20 minuti a 200 °C. Per controllare, apri appena un cartoccio: il pesce è pronto quando è bianco e opaco fino al centro e si sfalda con la forchetta. Se i filetti sono spessi<span data-ver="surgelato"> o ancora freddi al centro</span>, richiudi e cuoci altri 3–5 minuti.</span></li>
+    <li data-ver="diretto" class="key"><span><b>Inforna</b>Metti i cartocci su una teglia e cuoci 30–35 minuti a 200 °C: il pesce ancora surgelato ha bisogno di circa metà tempo in più. Per controllare, apri appena un cartoccio e guarda il centro del filetto più spesso: deve essere bianco e opaco, non trasparente né freddo, e sfaldarsi con la forchetta. Se non lo è, richiudi e cuoci altri 5 minuti.</span></li>
     <li><span><b>Servi</b>Porta i cartocci in tavola chiusi e aprili nel piatto, attenzione al vapore caldo. Si mangia direttamente dalla carta.</span></li>
   </ol>
 
   <h2>Note</h2>
   <div class="note">
     <p data-ver="surgelato">Una volta scongelato, il pesce va cotto: non ricongelarlo da crudo.</p>
+    <p data-ver="diretto">Dal freezer il pesce rilascia più acqua: le patate vengono un po' più umide e il pesce più lessato che arrosto. Quando apri il cartoccio puoi scolare il fondo. Se ci pensi la sera prima, scongelarlo resta la scelta migliore.</p>
     <p>Se hai olive e capperi, aggiungine qualcuno prima di chiudere il cartoccio e metti meno sale.</p>
     <p>Le dosi sono per 2 porzioni, circa 175 g di pesce a testa.</p>
   </div>

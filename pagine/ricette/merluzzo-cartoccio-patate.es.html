@@ -18,21 +18,22 @@
   </header>
 
   <div class="versioni" data-default="surgelato">
-    <button type="button" data-v="surgelato">Congelado<small>para descongelar</small></button>
+    <button type="button" data-v="surgelato">Congelado<small>descongelado antes</small></button>
+    <button type="button" data-v="diretto">Del congelador<small>sin descongelar</small></button>
     <button type="button" data-v="fresco">Fresco<small>listo ya</small></button>
   </div>
 
   <dl class="facts">
     <div><dt>Raciones</dt><dd data-porzioni>2</dd></div>
-    <div><dt>Tiempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + descongelado</span></dd></div>
+    <div><dt>Tiempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + descongelado</span><span data-ver="diretto">~55 min</span></dd></div>
     <div><dt>Horno</dt><dd>200 °C</dd></div>
-    <div><dt>Cocción</dt><dd>20 min</dd></div>
+    <div><dt>Cocción</dt><dd><span data-ver="surgelato fresco">20 min</span><span data-ver="diretto">30–35 min</span></dd></div>
   </dl>
 
   <h2>Ingredientes</h2>
   <div class="porzioni" data-base="2"></div>
   <ul class="ingredients">
-    <li data-ver="surgelato"><span>Lomos de bacalao congelados</span><span data-q="350" data-u="g">350 g</span></li>
+    <li data-ver="surgelato diretto"><span>Lomos de bacalao congelados</span><span data-q="350" data-u="g">350 g</span></li>
     <li data-ver="fresco"><span>Lomos de bacalao frescos</span><span data-q="350" data-u="g">350 g</span></li>
     <li><span>Patatas</span><span data-q="300" data-u="g">300 g</span></li>
     <li><span>Tomates cherry</span><span data-q="200" data-u="g">200 g</span></li>
@@ -47,19 +48,22 @@
   <ol class="steps">
     <li data-ver="surgelato" class="key"><span><b>Descongela el pescado</b>Lo mejor: la noche antes pon <span class="qty" data-q="350" data-u="g">350 g</span> de lomos en la nevera, en un colador sobre un plato. Si tienes prisa: ciérralos en una bolsa hermética y sumérgelos en un bol de agua fría, cambiando el agua cada 30 minutos, hasta que estén blandos (normalmente 30–60 minutos). No uses agua caliente.</span></li>
     <li data-ver="surgelato"><span><b>Sécalo bien</b>Pon los lomos descongelados sobre papel de cocina y sécalos por arriba y por abajo, presionando suave: el congelado suelta mucha agua, que si no acaba en el papillote y hace que hierva en lugar de hornearse. Guárdalos en la nevera mientras preparas el resto.</span></li>
+    <li data-ver="diretto" class="key"><span><b>Enjuaga y seca</b>Saca <span class="qty" data-q="350" data-u="g">350 g</span> de lomos del congelador justo ahora. Enjuágalos un momento bajo el agua fría para quitar la capa de hielo y sécalos bien con papel de cocina, por arriba y por abajo: así el aceite y la sal se pegan. Déjalos aparte (no en la nevera) mientras preparas el resto.</span></li>
     <li data-ver="fresco"><span><b>Busca las espinas</b>Pasa suavemente la yema del dedo por la carne de <span class="qty" data-q="350" data-u="g">350 g</span> de lomos, a contrapelo: si notas una espina, sácala con unas pinzas. Sécalos con papel de cocina y guárdalos en la nevera mientras preparas el resto.</span></li>
     <li><span><b>Enciende el horno</b>Calienta el horno a 200 °C (arriba y abajo) y pon al fuego una olla de agua con sal para las patatas.</span></li>
     <li><span><b>Escalda las patatas</b>Pela <span class="qty" data-q="300" data-u="g">300 g</span> de patatas y córtalas en dados de 1 cm aproximadamente. Cuando el agua hierva, cuécelas 5 minutos: tienen que quedar todavía firmes, terminarán de hacerse en el horno. Escúrrelas bien.</span></li>
     <li><span><b>Aliña las verduras</b>Corta por la mitad <span class="qty" data-q="200" data-u="g">200 g</span> de tomates cherry. En un bol mezcla patatas y tomates con la mitad del aceite (<span class="qty" data-q="1" data-u="cucharada|cucharadas">1 cucharada</span>), la mitad del orégano y una pizca de la sal.</span></li>
     <li class="key"><span><b>Prepara los papillotes</b>Para cada ración extiende una hoja grande de papel de horno (unos 40 cm). En el centro haz una cama de patatas, pon encima un lomo y alrededor los tomates. Aliña el pescado con el resto del aceite, el orégano y la sal y una pizca de pimienta.</span></li>
     <li><span><b>Cierra como un caramelo</b>Junta los dos lados largos del papel sobre el pescado y dóblalos un par de veces, dejando un poco de aire dentro. Luego retuerce bien los dos extremos, como un caramelo, o átalos con cordel: el vapor no debe salir.</span></li>
-    <li class="key"><span><b>Al horno</b>Pon los papillotes en una bandeja y hornea 20 minutos a 200 °C. Para comprobarlo, abre un poco uno: el pescado está listo cuando está blanco y opaco hasta el centro y se deshace en láminas con el tenedor. Si los lomos son gruesos<span data-ver="surgelato"> o siguen fríos en el centro</span>, vuelve a cerrar y hornea otros 3–5 minutos.</span></li>
+    <li data-ver="surgelato fresco" class="key"><span><b>Al horno</b>Pon los papillotes en una bandeja y hornea 20 minutos a 200 °C. Para comprobarlo, abre un poco uno: el pescado está listo cuando está blanco y opaco hasta el centro y se deshace en láminas con el tenedor. Si los lomos son gruesos<span data-ver="surgelato"> o siguen fríos en el centro</span>, vuelve a cerrar y hornea otros 3–5 minutos.</span></li>
+    <li data-ver="diretto" class="key"><span><b>Al horno</b>Pon los papillotes en una bandeja y hornea 30–35 minutos a 200 °C: el pescado todavía congelado necesita aproximadamente la mitad más de tiempo. Para comprobarlo, abre un poco un papillote y mira el centro del lomo más grueso: debe estar blanco y opaco, no translúcido ni frío, y deshacerse en láminas con el tenedor. Si no, vuelve a cerrar y hornea otros 5 minutos.</span></li>
     <li><span><b>Sirve</b>Lleva los papillotes cerrados a la mesa y ábrelos en el plato, con cuidado con el vapor. Se come directamente del papel.</span></li>
   </ol>
 
   <h2>Notas</h2>
   <div class="note">
     <p data-ver="surgelato">Una vez descongelado, el pescado hay que cocinarlo: no lo vuelvas a congelar crudo.</p>
+    <p data-ver="diretto">Directo del congelador el pescado suelta más agua: las patatas quedan algo más húmedas y el pescado más cocido que asado. Al abrir el papillote puedes escurrir el fondo. Si te acuerdas la noche antes, descongelarlo sigue siendo la mejor opción.</p>
     <p>Si tienes aceitunas y alcaparras, añade unas pocas antes de cerrar el papillote y pon menos sal.</p>
     <p>Las cantidades son para 2 raciones, unos 175 g de pescado por persona.</p>
   </div>

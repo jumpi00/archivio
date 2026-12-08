@@ -240,7 +240,7 @@ window.HUB = {
       subtitle: "Ricetta di TUC · 40 min · fresco o surgelato",
       date: "2026-12-08",
       url: "pagine/ricette/merluzzo-cartoccio-patate.html",
-      description: "Filetti di merluzzo in forno nella carta, su un letto di patate con pomodorini e origano. Un pulsante sceglie pesce fresco o surgelato (con lo scongelamento spiegato); porzioni regolabili.",
+      description: "Filetti di merluzzo in forno nella carta, su un letto di patate con pomodorini e origano. Tre pulsanti: pesce fresco, surgelato scongelato prima, o direttamente dal freezer; porzioni regolabili.",
       tags: ["Pesce", "Merluzzo", "Forno", "Facile", "Secondo"],
       related: ["curry-merluzzo-cocco", "merluzzo-thai-cocco", "merluzzo-brodo-cocco-lime"]
     },

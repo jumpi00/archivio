@@ -4,77 +4,85 @@
 14	<span class="badge">Recipe</span>
 15	<h1>Cod en papillote with potatoes and cherry tomatoes</h1>
 16	<p class="sub">Fresh or frozen cod fillets baked in paper parcels, on a bed of potatoes, with cherry tomatoes and oregano.</p>
-20	<button type="button" data-v="surgelato">Frozen<small>to thaw</small></button>
-21	<button type="button" data-v="fresco">Fresh<small>ready to go</small></button>
-25	<div><dt>Servings</dt><dd data-porzioni>2</dd></div>
-26	<div><dt>Time</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + thawing</span></dd></div>
-27	<div><dt>Oven</dt><dd>200 °C</dd></div>
-28	<div><dt>Baking</dt><dd>20 min</dd></div>
-31	<h2>Ingredients</h2>
-34	<li data-ver="surgelato"><span>Frozen cod fillets</span>{1}</li>
-35	<li data-ver="fresco"><span>Fresh cod fillets</span>{1}</li>
-36	<li><span>Potatoes</span>{1}</li>
-37	<li><span>Cherry tomatoes</span>{1}</li>
-38	<li><span>Extra virgin olive oil</span>{1}</li>
-39	<li><span>Dried oregano</span>{1}</li>
-40	<li><span>Salt (about ¾ tsp per 2 servings)</span>{1}</li>
-41	<li><span>Pepper</span><span>a pinch</span></li>
-42	<li><span>Baking paper, one large sheet per serving</span>{1}</li>
-45	<h2>Method</h2>
-47	<li data-ver="surgelato" class="key"><span><b>Thaw the fish</b>The best way: the evening before, put {1} of fillets in the fridge, in a sieve over a plate. If you're in a hurry: seal them in a zip bag and submerge them in a bowl of cold water, changing the water every 30 minutes, until soft (usually 30–60 minutes). Don't use hot water.</span></li>
-48	<li data-ver="surgelato"><span><b>Dry it well</b>Lay the thawed fillets on kitchen paper and pat them on both sides, pressing gently: frozen fish releases a lot of water, which would otherwise end up in the parcel and make it boil instead of bake. Keep them in the fridge while you prepare the rest.</span></li>
-49	<li data-ver="fresco"><span><b>Check for bones</b>Gently run your fingertip over the flesh of {1} of fillets, against the grain: if you feel a bone, pull it out with tweezers. Pat them dry with kitchen paper and keep them in the fridge while you prepare the rest.</span></li>
-50	<li><span><b>Turn on the oven</b>Heat the oven to 200 °C (conventional) and put a pan of salted water on to boil for the potatoes.</span></li>
-51	<li><span><b>Parboil the potatoes</b>Peel {1} of potatoes and cut them into roughly 1 cm cubes. When the water boils, cook them for 5 minutes: they should still be firm, they'll finish cooking in the oven. Drain them well.</span></li>
-52	<li><span><b>Dress the vegetables</b>Halve {1} of cherry tomatoes. In a bowl toss potatoes and tomatoes with half the oil ({2}), half the oregano and a pinch of the salt.</span></li>
-53	<li class="key"><span><b>Make the parcels</b>For each serving lay out a large sheet of baking paper (about 40 cm). In the centre make a bed of potatoes, lay a fillet on top and the tomatoes around it. Season the fish with the rest of the oil, oregano and salt and a pinch of pepper.</span></li>
-54	<li><span><b>Close like a sweet wrapper</b>Bring the two long sides of the paper together over the fish and fold them over a couple of times, leaving a little air inside. Then twist the two ends tightly, like a sweet wrapper, or tie them with string: the steam must not escape.</span></li>
-55	<li class="key"><span><b>Bake</b>Put the parcels on a tray and bake for 20 minutes at 200 °C. To check, open one parcel slightly: the fish is ready when it's white and opaque right to the centre and flakes with a fork. If the fillets are thick<span data-ver="surgelato"> or still cold in the middle</span>, close it again and bake another 3–5 minutes.</span></li>
-56	<li><span><b>Serve</b>Bring the parcels to the table closed and open them on the plate, careful of the hot steam. Eat straight from the paper.</span></li>
-59	<h2>Notes</h2>
-61	<p data-ver="surgelato">Once thawed, the fish must be cooked: don't refreeze it raw.</p>
-62	<p>If you have olives and capers, add a few before closing the parcel and use less salt.</p>
-63	<p>The quantities are for 2 servings, about 175 g of fish each.</p>
-66	<h2>Tags</h2>
-67	<div class="tags"><span class="tag">Fish</span><span class="tag">Cod</span><span class="tag">Oven</span><span class="tag">Easy</span><span class="tag">Main course</span></div>
-71	<p class="source">Recipe by TUC, with the steps explained in more detail. Translated from Italian.</p>
+20	<button type="button" data-v="surgelato">Frozen<small>thawed first</small></button>
+21	<button type="button" data-v="diretto">From the freezer<small>no thawing</small></button>
+22	<button type="button" data-v="fresco">Fresh<small>ready to go</small></button>
+26	<div><dt>Servings</dt><dd data-porzioni>2</dd></div>
+27	<div><dt>Time</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + thawing</span><span data-ver="diretto">~55 min</span></dd></div>
+28	<div><dt>Oven</dt><dd>200 °C</dd></div>
+29	<div><dt>Baking</dt><dd><span data-ver="surgelato fresco">20 min</span><span data-ver="diretto">30–35 min</span></dd></div>
+32	<h2>Ingredients</h2>
+35	<li data-ver="surgelato diretto"><span>Frozen cod fillets</span>{1}</li>
+36	<li data-ver="fresco"><span>Fresh cod fillets</span>{1}</li>
+37	<li><span>Potatoes</span>{1}</li>
+38	<li><span>Cherry tomatoes</span>{1}</li>
+39	<li><span>Extra virgin olive oil</span>{1}</li>
+40	<li><span>Dried oregano</span>{1}</li>
+41	<li><span>Salt (about ¾ tsp per 2 servings)</span>{1}</li>
+42	<li><span>Pepper</span><span>a pinch</span></li>
+43	<li><span>Baking paper, one large sheet per serving</span>{1}</li>
+46	<h2>Method</h2>
+48	<li data-ver="surgelato" class="key"><span><b>Thaw the fish</b>The best way: the evening before, put {1} of fillets in the fridge, in a sieve over a plate. If you're in a hurry: seal them in a zip bag and submerge them in a bowl of cold water, changing the water every 30 minutes, until soft (usually 30–60 minutes). Don't use hot water.</span></li>
+49	<li data-ver="surgelato"><span><b>Dry it well</b>Lay the thawed fillets on kitchen paper and pat them on both sides, pressing gently: frozen fish releases a lot of water, which would otherwise end up in the parcel and make it boil instead of bake. Keep them in the fridge while you prepare the rest.</span></li>
+50	<li data-ver="diretto" class="key"><span><b>Rinse and dry</b>Take {1} of fillets out of the freezer only now. Rinse them briefly under cold water to remove the ice glaze, then dry them well with kitchen paper, top and bottom: that way the oil and salt stick. Set them aside (not in the fridge) while you prepare the rest.</span></li>
+51	<li data-ver="fresco"><span><b>Check for bones</b>Gently run your fingertip over the flesh of {1} of fillets, against the grain: if you feel a bone, pull it out with tweezers. Pat them dry with kitchen paper and keep them in the fridge while you prepare the rest.</span></li>
+52	<li><span><b>Turn on the oven</b>Heat the oven to 200 °C (conventional) and put a pan of salted water on to boil for the potatoes.</span></li>
+53	<li><span><b>Parboil the potatoes</b>Peel {1} of potatoes and cut them into roughly 1 cm cubes. When the water boils, cook them for 5 minutes: they should still be firm, they'll finish cooking in the oven. Drain them well.</span></li>
+54	<li><span><b>Dress the vegetables</b>Halve {1} of cherry tomatoes. In a bowl toss potatoes and tomatoes with half the oil ({2}), half the oregano and a pinch of the salt.</span></li>
+55	<li class="key"><span><b>Make the parcels</b>For each serving lay out a large sheet of baking paper (about 40 cm). In the centre make a bed of potatoes, lay a fillet on top and the tomatoes around it. Season the fish with the rest of the oil, oregano and salt and a pinch of pepper.</span></li>
+56	<li><span><b>Close like a sweet wrapper</b>Bring the two long sides of the paper together over the fish and fold them over a couple of times, leaving a little air inside. Then twist the two ends tightly, like a sweet wrapper, or tie them with string: the steam must not escape.</span></li>
+57	<li data-ver="surgelato fresco" class="key"><span><b>Bake</b>Put the parcels on a tray and bake for 20 minutes at 200 °C. To check, open one parcel slightly: the fish is ready when it's white and opaque right to the centre and flakes with a fork. If the fillets are thick<span data-ver="surgelato"> or still cold in the middle</span>, close it again and bake another 3–5 minutes.</span></li>
+58	<li data-ver="diretto" class="key"><span><b>Bake</b>Put the parcels on a tray and bake for 30–35 minutes at 200 °C: fish that is still frozen needs about half as long again. To check, open one parcel slightly and look at the centre of the thickest fillet: it should be white and opaque, not translucent or cold, and flake with a fork. If it isn't, close it again and bake another 5 minutes.</span></li>
+59	<li><span><b>Serve</b>Bring the parcels to the table closed and open them on the plate, careful of the hot steam. Eat straight from the paper.</span></li>
+62	<h2>Notes</h2>
+64	<p data-ver="surgelato">Once thawed, the fish must be cooked: don't refreeze it raw.</p>
+65	<p data-ver="diretto">Straight from the freezer the fish releases more water: the potatoes come out a bit wetter and the fish more poached than roasted. When you open the parcel you can pour off the liquid. If you think of it the evening before, thawing is still the better choice.</p>
+66	<p>If you have olives and capers, add a few before closing the parcel and use less salt.</p>
+67	<p>The quantities are for 2 servings, about 175 g of fish each.</p>
+70	<h2>Tags</h2>
+71	<div class="tags"><span class="tag">Fish</span><span class="tag">Cod</span><span class="tag">Oven</span><span class="tag">Easy</span><span class="tag">Main course</span></div>
+75	<p class="source">Recipe by TUC, with the steps explained in more detail. Translated from Italian.</p>
 @es
 5	<title>Bacalao en papillote con patatas y tomates cherry — Archivio</title>
 12	<a class="back" href="../../index.html#voce=merluzzo-cartoccio-patate">← Archivo</a>
 14	<span class="badge">Receta</span>
 15	<h1>Bacalao en papillote con patatas y tomates cherry</h1>
 16	<p class="sub">Lomos de bacalao frescos o congelados al horno en papillote, sobre una cama de patatas, con tomates cherry y orégano.</p>
-20	<button type="button" data-v="surgelato">Congelado<small>para descongelar</small></button>
-21	<button type="button" data-v="fresco">Fresco<small>listo ya</small></button>
-25	<div><dt>Raciones</dt><dd data-porzioni>2</dd></div>
-26	<div><dt>Tiempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + descongelado</span></dd></div>
-27	<div><dt>Horno</dt><dd>200 °C</dd></div>
-28	<div><dt>Cocción</dt><dd>20 min</dd></div>
-31	<h2>Ingredientes</h2>
-34	<li data-ver="surgelato"><span>Lomos de bacalao congelados</span>{1}</li>
-35	<li data-ver="fresco"><span>Lomos de bacalao frescos</span>{1}</li>
-36	<li><span>Patatas</span>{1}</li>
-37	<li><span>Tomates cherry</span>{1}</li>
-38	<li><span>Aceite de oliva virgen extra</span>{1}</li>
-39	<li><span>Orégano seco</span>{1}</li>
-40	<li><span>Sal (unos ¾ de cucharadita por cada 2 raciones)</span>{1}</li>
-41	<li><span>Pimienta</span><span>una pizca</span></li>
-42	<li><span>Papel de horno, una hoja grande por ración</span>{1}</li>
-45	<h2>Preparación</h2>
-47	<li data-ver="surgelato" class="key"><span><b>Descongela el pescado</b>Lo mejor: la noche antes pon {1} de lomos en la nevera, en un colador sobre un plato. Si tienes prisa: ciérralos en una bolsa hermética y sumérgelos en un bol de agua fría, cambiando el agua cada 30 minutos, hasta que estén blandos (normalmente 30–60 minutos). No uses agua caliente.</span></li>
-48	<li data-ver="surgelato"><span><b>Sécalo bien</b>Pon los lomos descongelados sobre papel de cocina y sécalos por arriba y por abajo, presionando suave: el congelado suelta mucha agua, que si no acaba en el papillote y hace que hierva en lugar de hornearse. Guárdalos en la nevera mientras preparas el resto.</span></li>
-49	<li data-ver="fresco"><span><b>Busca las espinas</b>Pasa suavemente la yema del dedo por la carne de {1} de lomos, a contrapelo: si notas una espina, sácala con unas pinzas. Sécalos con papel de cocina y guárdalos en la nevera mientras preparas el resto.</span></li>
-50	<li><span><b>Enciende el horno</b>Calienta el horno a 200 °C (arriba y abajo) y pon al fuego una olla de agua con sal para las patatas.</span></li>
-51	<li><span><b>Escalda las patatas</b>Pela {1} de patatas y córtalas en dados de 1 cm aproximadamente. Cuando el agua hierva, cuécelas 5 minutos: tienen que quedar todavía firmes, terminarán de hacerse en el horno. Escúrrelas bien.</span></li>
-52	<li><span><b>Aliña las verduras</b>Corta por la mitad {1} de tomates cherry. En un bol mezcla patatas y tomates con la mitad del aceite ({2}), la mitad del orégano y una pizca de la sal.</span></li>
-53	<li class="key"><span><b>Prepara los papillotes</b>Para cada ración extiende una hoja grande de papel de horno (unos 40 cm). En el centro haz una cama de patatas, pon encima un lomo y alrededor los tomates. Aliña el pescado con el resto del aceite, el orégano y la sal y una pizca de pimienta.</span></li>
-54	<li><span><b>Cierra como un caramelo</b>Junta los dos lados largos del papel sobre el pescado y dóblalos un par de veces, dejando un poco de aire dentro. Luego retuerce bien los dos extremos, como un caramelo, o átalos con cordel: el vapor no debe salir.</span></li>
-55	<li class="key"><span><b>Al horno</b>Pon los papillotes en una bandeja y hornea 20 minutos a 200 °C. Para comprobarlo, abre un poco uno: el pescado está listo cuando está blanco y opaco hasta el centro y se deshace en láminas con el tenedor. Si los lomos son gruesos<span data-ver="surgelato"> o siguen fríos en el centro</span>, vuelve a cerrar y hornea otros 3–5 minutos.</span></li>
-56	<li><span><b>Sirve</b>Lleva los papillotes cerrados a la mesa y ábrelos en el plato, con cuidado con el vapor. Se come directamente del papel.</span></li>
-59	<h2>Notas</h2>
-61	<p data-ver="surgelato">Una vez descongelado, el pescado hay que cocinarlo: no lo vuelvas a congelar crudo.</p>
-62	<p>Si tienes aceitunas y alcaparras, añade unas pocas antes de cerrar el papillote y pon menos sal.</p>
-63	<p>Las cantidades son para 2 raciones, unos 175 g de pescado por persona.</p>
-66	<h2>Etiquetas</h2>
-67	<div class="tags"><span class="tag">Pescado</span><span class="tag">Bacalao</span><span class="tag">Horno</span><span class="tag">Fácil</span><span class="tag">Segundo</span></div>
-71	<p class="source">Receta de TUC, con los pasos explicados con más detalle. Traducida del italiano.</p>
+20	<button type="button" data-v="surgelato">Congelado<small>descongelado antes</small></button>
+21	<button type="button" data-v="diretto">Del congelador<small>sin descongelar</small></button>
+22	<button type="button" data-v="fresco">Fresco<small>listo ya</small></button>
+26	<div><dt>Raciones</dt><dd data-porzioni>2</dd></div>
+27	<div><dt>Tiempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + descongelado</span><span data-ver="diretto">~55 min</span></dd></div>
+28	<div><dt>Horno</dt><dd>200 °C</dd></div>
+29	<div><dt>Cocción</dt><dd><span data-ver="surgelato fresco">20 min</span><span data-ver="diretto">30–35 min</span></dd></div>
+32	<h2>Ingredientes</h2>
+35	<li data-ver="surgelato diretto"><span>Lomos de bacalao congelados</span>{1}</li>
+36	<li data-ver="fresco"><span>Lomos de bacalao frescos</span>{1}</li>
+37	<li><span>Patatas</span>{1}</li>
+38	<li><span>Tomates cherry</span>{1}</li>
+39	<li><span>Aceite de oliva virgen extra</span>{1}</li>
+40	<li><span>Orégano seco</span>{1}</li>
+41	<li><span>Sal (unos ¾ de cucharadita por cada 2 raciones)</span>{1}</li>
+42	<li><span>Pimienta</span><span>una pizca</span></li>
+43	<li><span>Papel de horno, una hoja grande por ración</span>{1}</li>
+46	<h2>Preparación</h2>
+48	<li data-ver="surgelato" class="key"><span><b>Descongela el pescado</b>Lo mejor: la noche antes pon {1} de lomos en la nevera, en un colador sobre un plato. Si tienes prisa: ciérralos en una bolsa hermética y sumérgelos en un bol de agua fría, cambiando el agua cada 30 minutos, hasta que estén blandos (normalmente 30–60 minutos). No uses agua caliente.</span></li>
+49	<li data-ver="surgelato"><span><b>Sécalo bien</b>Pon los lomos descongelados sobre papel de cocina y sécalos por arriba y por abajo, presionando suave: el congelado suelta mucha agua, que si no acaba en el papillote y hace que hierva en lugar de hornearse. Guárdalos en la nevera mientras preparas el resto.</span></li>
+50	<li data-ver="diretto" class="key"><span><b>Enjuaga y seca</b>Saca {1} de lomos del congelador justo ahora. Enjuágalos un momento bajo el agua fría para quitar la capa de hielo y sécalos bien con papel de cocina, por arriba y por abajo: así el aceite y la sal se pegan. Déjalos aparte (no en la nevera) mientras preparas el resto.</span></li>
+51	<li data-ver="fresco"><span><b>Busca las espinas</b>Pasa suavemente la yema del dedo por la carne de {1} de lomos, a contrapelo: si notas una espina, sácala con unas pinzas. Sécalos con papel de cocina y guárdalos en la nevera mientras preparas el resto.</span></li>
+52	<li><span><b>Enciende el horno</b>Calienta el horno a 200 °C (arriba y abajo) y pon al fuego una olla de agua con sal para las patatas.</span></li>
+53	<li><span><b>Escalda las patatas</b>Pela {1} de patatas y córtalas en dados de 1 cm aproximadamente. Cuando el agua hierva, cuécelas 5 minutos: tienen que quedar todavía firmes, terminarán de hacerse en el horno. Escúrrelas bien.</span></li>
+54	<li><span><b>Aliña las verduras</b>Corta por la mitad {1} de tomates cherry. En un bol mezcla patatas y tomates con la mitad del aceite ({2}), la mitad del orégano y una pizca de la sal.</span></li>
+55	<li class="key"><span><b>Prepara los papillotes</b>Para cada ración extiende una hoja grande de papel de horno (unos 40 cm). En el centro haz una cama de patatas, pon encima un lomo y alrededor los tomates. Aliña el pescado con el resto del aceite, el orégano y la sal y una pizca de pimienta.</span></li>
+56	<li><span><b>Cierra como un caramelo</b>Junta los dos lados largos del papel sobre el pescado y dóblalos un par de veces, dejando un poco de aire dentro. Luego retuerce bien los dos extremos, como un caramelo, o átalos con cordel: el vapor no debe salir.</span></li>
+57	<li data-ver="surgelato fresco" class="key"><span><b>Al horno</b>Pon los papillotes en una bandeja y hornea 20 minutos a 200 °C. Para comprobarlo, abre un poco uno: el pescado está listo cuando está blanco y opaco hasta el centro y se deshace en láminas con el tenedor. Si los lomos son gruesos<span data-ver="surgelato"> o siguen fríos en el centro</span>, vuelve a cerrar y hornea otros 3–5 minutos.</span></li>
+58	<li data-ver="diretto" class="key"><span><b>Al horno</b>Pon los papillotes en una bandeja y hornea 30–35 minutos a 200 °C: el pescado todavía congelado necesita aproximadamente la mitad más de tiempo. Para comprobarlo, abre un poco un papillote y mira el centro del lomo más grueso: debe estar blanco y opaco, no translúcido ni frío, y deshacerse en láminas con el tenedor. Si no, vuelve a cerrar y hornea otros 5 minutos.</span></li>
+59	<li><span><b>Sirve</b>Lleva los papillotes cerrados a la mesa y ábrelos en el plato, con cuidado con el vapor. Se come directamente del papel.</span></li>
+62	<h2>Notas</h2>
+64	<p data-ver="surgelato">Una vez descongelado, el pescado hay que cocinarlo: no lo vuelvas a congelar crudo.</p>
+65	<p data-ver="diretto">Directo del congelador el pescado suelta más agua: las patatas quedan algo más húmedas y el pescado más cocido que asado. Al abrir el papillote puedes escurrir el fondo. Si te acuerdas la noche antes, descongelarlo sigue siendo la mejor opción.</p>
+66	<p>Si tienes aceitunas y alcaparras, añade unas pocas antes de cerrar el papillote y pon menos sal.</p>
+67	<p>Las cantidades son para 2 raciones, unos 175 g de pescado por persona.</p>
+70	<h2>Etiquetas</h2>
+71	<div class="tags"><span class="tag">Pescado</span><span class="tag">Bacalao</span><span class="tag">Horno</span><span class="tag">Fácil</span><span class="tag">Segundo</span></div>
+75	<p class="source">Receta de TUC, con los pasos explicados con más detalle. Traducida del italiano.</p>
