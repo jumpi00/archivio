@@ -237,7 +237,7 @@ window.HUB = {
       id: "merluzzo-cartoccio-patate",
       title: "Merluzzo al cartoccio con patate e pomodorini",
       category: "Ricetta",
-      subtitle: "Pesce · 40 min · fresco o surgelato",
+      subtitle: "Ricetta di TUC · 40 min · fresco o surgelato",
       date: "2026-12-08",
       url: "pagine/ricette/merluzzo-cartoccio-patate.html",
       description: "Filetti di merluzzo in forno nella carta, su un letto di patate con pomodorini e origano. Un pulsante sceglie pesce fresco o surgelato (con lo scongelamento spiegato); porzioni regolabili.",

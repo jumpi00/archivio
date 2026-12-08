@@ -37,7 +37,7 @@
 63	<p>The quantities are for 2 servings, about 175 g of fish each.</p>
 66	<h2>Tags</h2>
 67	<div class="tags"><span class="tag">Fish</span><span class="tag">Cod</span><span class="tag">Oven</span><span class="tag">Easy</span><span class="tag">Main course</span></div>
-71	<p class="source">Recipe from our own notes, with the steps explained in more detail. Translated from Italian.</p>
+71	<p class="source">Recipe by TUC, with the steps explained in more detail. Translated from Italian.</p>
 @es
 5	<title>Bacalao en papillote con patatas y tomates cherry — Archivio</title>
 12	<a class="back" href="../../index.html#voce=merluzzo-cartoccio-patate">← Archivo</a>
@@ -77,4 +77,4 @@
 63	<p>Las cantidades son para 2 raciones, unos 175 g de pescado por persona.</p>
 66	<h2>Etiquetas</h2>
 67	<div class="tags"><span class="tag">Pescado</span><span class="tag">Bacalao</span><span class="tag">Horno</span><span class="tag">Fácil</span><span class="tag">Segundo</span></div>
-71	<p class="source">Receta de nuestros apuntes, con los pasos explicados con más detalle. Traducida del italiano.</p>
+71	<p class="source">Receta de TUC, con los pasos explicados con más detalle. Traducida del italiano.</p>

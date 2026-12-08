@@ -133,6 +133,8 @@ ul.ingredients.check label { cursor: pointer; }
 
 /* pagine/versioni.js */
 header + .field-label { margin-top: 24px; }
+/* pulsanti versione subito sotto il titolo: niente linea in mezzo */
+header:has(+ .versioni) { border-bottom: 0; padding-bottom: 6px; }
 .versioni { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); margin: 0 0 24px; border: 1.5px solid var(--ink); border-radius: 10px; overflow: hidden; background: var(--panel); }
 .versioni button { padding: 10px 12px; font: inherit; font-size: 14px; line-height: 1.3; color: var(--ink); background: none; border: 0; cursor: pointer; }
 .versioni button + button { border-left: 1.5px solid var(--ink); }
