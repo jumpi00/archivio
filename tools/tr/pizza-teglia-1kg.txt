@@ -1,0 +1,104 @@
+@en
+5	<title>Margherita pan pizza (1 kg of flour) — Archivio</title>
+12	<a class="back" href="../../index.html#voce=pizza-teglia-1kg">← Archive</a>
+14	<span class="badge">Recipe</span>
+15	<h1>Margherita pan pizza (1 kg of flour)</h1>
+16	<p class="sub">Two 30×40 cm trays. 70% hydration dough, matured in the fridge for 18–24 hours; the mozzarella goes on halfway through baking.</p>
+20	<div><dt>Trays</dt><dd data-porzioni>2</dd></div>
+21	<div><dt>Tray</dt><dd>30×40 cm</dd></div>
+22	<div><dt>Hydration</dt><dd>70%</dd></div>
+23	<div><dt>Fridge</dt><dd>18–24 hours</dd></div>
+24	<div><dt>Oven</dt><dd>250–280 °C</dd></div>
+27	<h2>Ingredients</h2>
+29	<p class="group">Dough</p>
+31	<li><span>Type 0 or 00 pizza flour, strong (W 300–350)</span>{1}</li>
+32	<li><span>Cold water</span>{1}</li>
+33	<li><span>Fine salt</span>{1}</li>
+34	<li><span>Fresh yeast (the lower amount in summer, the higher in winter)</span>{1}</li>
+35	<li><span>Extra virgin olive oil, for the container and the trays</span><span>a drizzle</span></li>
+36	<li><span>Fine semolina (semola rimacinata), for shaping</span><span>as needed</span></li>
+38	<p class="group">Topping</p>
+40	<li><span>Tomato passata (250–300 g per tray)</span>{1}</li>
+41	<li><span>Fior di latte mozzarella (250 g per tray)</span>{1}</li>
+42	<li><span>Fine salt (5–8 g per 500 g of passata)</span><span>to taste</span></li>
+43	<li><span>Fresh basil</span><span>to taste</span></li>
+44	<li><span>Extra virgin olive oil</span><span>to taste</span></li>
+45	<li><span>Black pepper and dried oregano (optional)</span><span>to taste</span></li>
+48	<h2>Method</h2>
+49	<p class="group">The day before: the dough</p>
+51	<li><span><b>Dissolve the yeast</b>Weigh {1} of cold water. Pour a glass of it (about 150 g) into a cup and dissolve {2} of crumbled yeast, stirring with a teaspoon until there are no lumps.</span></li>
+52	<li><span><b>Start kneading</b>Put {1} of flour in a large bowl (or in a stand mixer with the dough hook, on low speed). Pour in the water with the yeast and mix until the flour has absorbed it all: at first it looks dry and lumpy, that's normal.</span></li>
+53	<li class="key"><span><b>The rest of the water, little by little</b>Add the remaining water a splash at a time (2–3 tablespoons). Add the next splash only once the previous one has been absorbed and the dough is no longer wet on the surface. This is the longest step: with 70% water, if you pour it all in at once the dough turns to mush and won't come together.</span></li>
+54	<li class="key"><span><b>The salt</b>When the dough has some structure, meaning it comes away from the sides of the bowl and resists when you pull it, add {1} of salt. Keep kneading for 5–10 minutes, until the dough is smooth and even and you can no longer feel the grains of salt.</span></li>
+55	<li><span><b>Into the fridge</b>Grease a roomy container with a drizzle of oil, put the dough in and close it with the lid or cling film. Put it in the fridge for 18–24 hours.</span></li>
+57	<p class="group">The next day</p>
+59	<li class="key"><span><b>Out of the fridge</b>Take the dough out and leave it covered at room temperature until it has doubled in volume. How long depends on how warm the kitchen is: usually a few hours. Watch the volume, not the clock.</span></li>
+60	<li><span><b>The sauce</b>Meanwhile pour {1} of passata into a bowl. Season it with the salt (5–8 g per 500 g), a swirl of oil, a few basil leaves torn by hand (or a pinch of oregano) and, if you like, some ground pepper. Stir and let it sit for 10–15 minutes.</span></li>
+61	<li><span><b>The mozzarella</b>Cut {1} of mozzarella into small pieces and put it in a sieve over a bowl: it needs to lose its milk, or it will make the pizza soggy.</span></li>
+62	<li><span><b>Oven and trays</b>Turn the oven to maximum, 250–280 °C, at least 30 minutes before baking. Lightly oil the trays (or line them with oiled baking paper).</span></li>
+63	<li class="key"><span><b>Shaping</b>Dust the work surface with semolina and tip the dough onto it. Divide it into two equal parts, one per tray. Put one in a tray and spread it by pressing with your fingertips from the centre outwards, without squashing too hard: that way the air bubbles stay in. Leave the centre a little thinner and the edges thicker. If the dough springs back, stop for 5–10 minutes and then carry on. Repeat with the other tray.</span></li>
+64	<li><span><b>The tomato</b>On each tray put 250–300 g of passata in the centre and spread it with the back of a spoon in a spiral outwards. Leave a border of about 2 cm free.</span></li>
+65	<li class="key"><span><b>First bake, tomato only</b>Put it in the oven and bake for 10–12 minutes with just the tomato. Best to start on the bottom of the oven, so the base cooks well.</span></li>
+66	<li class="key"><span><b>Add the mozzarella</b>Take the tray out, spread the drained mozzarella (250 g per tray) and put it back in, on the top shelf, for another 8–10 minutes: it's ready when the base is crisp and golden and the mozzarella has melted.</span></li>
+67	<li><span><b>The finishing touch</b>Take it out, add a few fresh basil leaves and a drizzle of raw oil. Let it rest a couple of minutes before cutting.</span></li>
+70	<h2>Notes</h2>
+72	<p>Thicker, softer pizza: after the fridge divide the dough straight away into two balls, one per tray, and let them rise for 4–6 hours before shaping.</p>
+73	<p>More open crumb, with a poolish: the evening before mix 300 g of flour, 300 g of water and 10 g of fresh yeast and leave it in the fridge for 16–20 hours. Then add it to the remaining flour and water (700 g and 400 g) and carry on as above.</p>
+74	<p>Baking: if your oven has a bottom-only element, use it for the first 10 minutes, then move the tray to the top to brown the surface.</p>
+75	<p>Passata: if it's very thick (like datterini) 250 g per tray is enough; if it's runnier go up to 300 g.</p>
+76	<p>Makes about 8–10 servings.</p>
+79	<h2>Tags</h2>
+80	<div class="tags"><span class="tag">Pizza</span><span class="tag">Yeasted</span><span class="tag">Oven</span><span class="tag">Weekend</span></div>
+84	<p class="source">Recipe by TUC, with the steps explained in more detail. Translated from Italian.</p>
+@es
+5	<title>Pizza margarita en bandeja (1 kg de harina) — Archivio</title>
+12	<a class="back" href="../../index.html#voce=pizza-teglia-1kg">← Archivo</a>
+14	<span class="badge">Receta</span>
+15	<h1>Pizza margarita en bandeja (1 kg de harina)</h1>
+16	<p class="sub">Dos bandejas de 30×40 cm. Masa con un 70% de hidratación, madurada en la nevera 18–24 horas; la mozzarella entra a mitad de cocción.</p>
+20	<div><dt>Bandejas</dt><dd data-porzioni>2</dd></div>
+21	<div><dt>Bandeja</dt><dd>30×40 cm</dd></div>
+22	<div><dt>Hidratación</dt><dd>70%</dd></div>
+23	<div><dt>Nevera</dt><dd>18–24 horas</dd></div>
+24	<div><dt>Horno</dt><dd>250–280 °C</dd></div>
+27	<h2>Ingredientes</h2>
+29	<p class="group">Masa</p>
+31	<li><span>Harina 0 o 00 para pizza, de fuerza (W 300–350)</span>{1}</li>
+32	<li><span>Agua fría</span>{1}</li>
+33	<li><span>Sal fina</span>{1}</li>
+34	<li><span>Levadura fresca de panadería (lo mínimo en verano, lo máximo en invierno)</span>{1}</li>
+35	<li><span>Aceite de oliva virgen extra, para el recipiente y las bandejas</span><span>un chorrito</span></li>
+36	<li><span>Sémola de trigo duro fina, para estirar</span><span>al gusto</span></li>
+38	<p class="group">Cobertura</p>
+40	<li><span>Tomate triturado (250–300 g por bandeja)</span>{1}</li>
+41	<li><span>Mozzarella fior di latte (250 g por bandeja)</span>{1}</li>
+42	<li><span>Sal fina (5–8 g por cada 500 g de tomate)</span><span>al gusto</span></li>
+43	<li><span>Albahaca fresca</span><span>al gusto</span></li>
+44	<li><span>Aceite de oliva virgen extra</span><span>al gusto</span></li>
+45	<li><span>Pimienta negra y orégano seco (opcionales)</span><span>al gusto</span></li>
+48	<h2>Preparación</h2>
+49	<p class="group">El día antes: la masa</p>
+51	<li><span><b>Disuelve la levadura</b>Pesa {1} de agua fría. Echa un vaso (unos 150 g) en una taza y disuelve {2} de levadura desmenuzada, removiendo con una cucharilla hasta que no queden grumos.</span></li>
+52	<li><span><b>Empieza a amasar</b>Pon {1} de harina en un bol grande (o en la amasadora con el gancho, a velocidad baja). Vierte el agua con la levadura y mezcla hasta que la harina la haya absorbido toda: al principio parece seca y grumosa, es normal.</span></li>
+53	<li class="key"><span><b>El resto del agua, poco a poco</b>Añade el agua que queda un chorrito cada vez (2–3 cucharadas). Echa el siguiente solo cuando el anterior se haya absorbido y la masa ya no esté mojada por fuera. Es el paso más largo: con un 70% de agua, si la echas toda de golpe la masa se vuelve una papilla y ya no liga.</span></li>
+54	<li class="key"><span><b>La sal</b>Cuando la masa ha cogido estructura, es decir, se despega de las paredes del bol y hace resistencia al estirarla, añade {1} de sal. Sigue amasando 5–10 minutos, hasta que la masa esté lisa y homogénea y ya no se noten los granos de sal.</span></li>
+55	<li><span><b>A la nevera</b>Unta un recipiente amplio con un chorrito de aceite, pon la masa dentro y ciérralo con la tapa o con film. Déjalo en la nevera 18–24 horas.</span></li>
+57	<p class="group">Al día siguiente</p>
+59	<li class="key"><span><b>Fuera de la nevera</b>Saca la masa y déjala tapada a temperatura ambiente hasta que doble su volumen. El tiempo depende de lo caliente que esté la cocina: normalmente unas horas. Fíjate en el volumen, no en el reloj.</span></li>
+60	<li><span><b>La salsa</b>Mientras tanto vierte {1} de tomate en un bol. Alíñalo con la sal (5–8 g por cada 500 g), un chorro de aceite, unas hojas de albahaca partidas con las manos (o una pizca de orégano) y, si te gusta, un poco de pimienta. Mezcla y deja que tome sabor 10–15 minutos.</span></li>
+61	<li><span><b>La mozzarella</b>Corta {1} de mozzarella en trocitos y ponla en un colador sobre un bol: tiene que soltar el suero, si no moja la pizza.</span></li>
+62	<li><span><b>Horno y bandejas</b>Enciende el horno al máximo, 250–280 °C, al menos 30 minutos antes de hornear. Unta ligeramente las bandejas con aceite (o fórralas con papel de horno untado).</span></li>
+63	<li class="key"><span><b>El estirado</b>Espolvorea la mesa con sémola y vuelca la masa encima. Divídela en dos partes iguales, una por bandeja. Pon una en la bandeja y extiéndela presionando con las yemas de los dedos del centro hacia los bordes, sin aplastar demasiado: así se mantienen las burbujas de aire. Deja el centro un poco más fino y los bordes más gruesos. Si la masa se encoge, para 5–10 minutos y luego sigue. Repite con la otra bandeja.</span></li>
+64	<li><span><b>El tomate</b>En cada bandeja pon 250–300 g de tomate en el centro y extiéndelo con el dorso de una cuchara haciendo una espiral hacia fuera. Deja libre un borde de unos 2 cm.</span></li>
+65	<li class="key"><span><b>Primera cocción, solo tomate</b>Hornea 10–12 minutos solo con el tomate. Mejor empezar en la parte baja del horno, así la base se hace bien.</span></li>
+66	<li class="key"><span><b>Añade la mozzarella</b>Saca la bandeja, reparte la mozzarella escurrida (250 g por bandeja) y vuelve a meterla, en la parte alta, otros 8–10 minutos: está lista cuando la base está crujiente y dorada y la mozzarella se ha fundido.</span></li>
+67	<li><span><b>El toque final</b>Sácala, añade unas hojas de albahaca fresca y un chorrito de aceite en crudo. Deja reposar un par de minutos antes de cortar.</span></li>
+70	<h2>Notas</h2>
+72	<p>Pizza más alta y esponjosa: al sacarla de la nevera divide la masa enseguida en dos bolas, una por bandeja, y déjalas levar 4–6 horas antes de estirarlas.</p>
+73	<p>Más alveolada, con poolish: la noche anterior mezcla 300 g de harina, 300 g de agua y 10 g de levadura fresca y déjalo en la nevera 16–20 horas. Luego añádelo a la harina y el agua restantes (700 g y 400 g) y sigue como arriba.</p>
+74	<p>Cocción: si el horno tiene resistencia solo abajo, úsala los primeros 10 minutos y luego pasa la bandeja a la parte alta para dorar la superficie.</p>
+75	<p>Tomate: si es muy denso (tipo datterini) bastan 250 g por bandeja; si es más líquido sube a 300 g.</p>
+76	<p>Salen unas 8–10 raciones.</p>
+79	<h2>Etiquetas</h2>
+80	<div class="tags"><span class="tag">Pizza</span><span class="tag">Masas fermentadas</span><span class="tag">Horno</span><span class="tag">Fin de semana</span></div>
+84	<p class="source">Receta de TUC, con los pasos explicados con más detalle. Traducida del italiano.</p>

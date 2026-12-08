@@ -210,6 +210,28 @@ window.HUB = {
       description: "Il plumcake americano di Tavolartegusto con le banane mature. Quattro versioni con un tocco: classico, con gocce di cioccolato, con frutta secca o con entrambe come l'originale. Scegli quanti stampi fare e le dosi si ricalcolano.",
       tags: ["Dolce", "Banana", "Forno", "Colazione", "Cioccolato", "Frutta secca"],
       related: ["torta-limone-papavero-ottolenghi"]
+    },
+    {
+      id: "pizza-teglia-1kg",
+      title: "Pizza margherita in teglia (1 kg)",
+      category: "Ricetta",
+      subtitle: "Ricetta di TUC · 2 teglie · 18–24 ore in frigo",
+      date: "2026-12-08",
+      url: "pagine/ricette/pizza-teglia-1kg.html",
+      description: "Margherita per due teglie da 30×40 cm con 1 kg di farina: impasto al 70% maturato in frigo, prima cottura col solo pomodoro e mozzarella a metà. Passaggi spiegati uno per uno; scegli quante teglie fare e le dosi si ricalcolano.",
+      tags: ["Pizza", "Lievitati", "Forno", "Weekend"],
+      related: ["pizza-teglia-claude", "pizza-teglia-simo", "pizza-teglia-romana"]
+    },
+    {
+      id: "torta-della-nonna",
+      title: "Torta della nonna di Clubbo",
+      category: "Ricetta",
+      subtitle: "Ricetta di TUC · frolla, crema e pinoli",
+      date: "2026-12-08",
+      url: "pagine/ricette/torta-della-nonna.html",
+      description: "La torta della nonna di Clubbo: guscio di frolla al limone, crema con latte e panna, pinoli in superficie e zucchero a velo. Frolla, crema e montaggio spiegati passo passo.",
+      tags: ["Dolce", "Di famiglia", "Forno", "Crema", "Pinoli"],
+      related: ["torta-limone-papavero-ottolenghi"]
     }
   ]
 };

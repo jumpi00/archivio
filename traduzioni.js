@@ -15,7 +15,8 @@ window.HUB_TR = {
       "Pistacchio": "Pistachio", "Pizza": "Pizza", "Pollo": "Chicken", "Primo": "First course", "Riso": "Rice",
       "Romana": "Roman", "Secondo": "Main course", "Senza forno": "No oven", "Senza glutine": "Gluten-free",
       "Svizzera": "Switzerland", "Thai": "Thai", "Veloce": "Quick", "Weekend": "Weekend", "Zuppa": "Soup",
-      "Banana": "Banana", "Cioccolato": "Chocolate", "Frutta secca": "Nuts"
+      "Banana": "Banana", "Cioccolato": "Chocolate", "Frutta secca": "Nuts",
+      "Crema": "Custard", "Pinoli": "Pine nuts"
     },
     items: {
       "burfi-cocco-pistacchio": { title: "Coconut and pistachio burfi", subtitle: "Indian sweet · 45 min",
@@ -50,6 +51,10 @@ window.HUB_TR = {
         description: "The lemon and poppy seed loaf from Ottolenghi and Helen Goh's book «Sweet», with lemon glaze brushed on while hot. Pick how many loaves and the quantities update; at the bottom, alternatives to sour cream." },
       "banana-bread": { title: "Banana bread", subtitle: "Dessert · 55 min",
         description: "Tavolartegusto's American loaf with ripe bananas. Four versions at a tap: classic, with chocolate chips, with nuts or with both like the original. Pick how many tins and the quantities update." },
+      "pizza-teglia-1kg": { title: "Margherita pan pizza (1 kg)", subtitle: "Recipe by TUC · 2 trays · 18–24 hours in the fridge",
+        description: "Margherita for two 30×40 cm trays with 1 kg of flour: 70% dough matured in the fridge, first bake with tomato only and mozzarella halfway. Steps explained one by one; pick how many trays and the quantities update." },
+      "torta-della-nonna": { title: "Clubbo's torta della nonna", subtitle: "Recipe by TUC · pastry, custard and pine nuts",
+        description: "Clubbo's torta della nonna: a lemony shortcrust shell, milk-and-cream custard, pine nuts on top and icing sugar. Pastry, custard and assembly explained step by step." },
       "zuppa-pollo-cremosa": { title: "Creamy chicken soup", subtitle: "Cucina facile con Elena · 45 min",
         description: "Vegetables and chicken breast cooked together in one pot, vegetables blended with the broth and the chicken shredded. Pick the servings and the quantities update." }
     }
@@ -64,7 +69,8 @@ window.HUB_TR = {
       "Pistacchio": "Pistacho", "Pizza": "Pizza", "Pollo": "Pollo", "Primo": "Primer plato", "Riso": "Arroz",
       "Romana": "Romana", "Secondo": "Segundo", "Senza forno": "Sin horno", "Senza glutine": "Sin gluten",
       "Svizzera": "Suiza", "Thai": "Tailandés", "Veloce": "Rápido", "Weekend": "Fin de semana", "Zuppa": "Sopa",
-      "Banana": "Plátano", "Cioccolato": "Chocolate", "Frutta secca": "Frutos secos"
+      "Banana": "Plátano", "Cioccolato": "Chocolate", "Frutta secca": "Frutos secos",
+      "Crema": "Crema", "Pinoli": "Piñones"
     },
     items: {
       "burfi-cocco-pistacchio": { title: "Burfi de coco y pistacho", subtitle: "Dulce indio · 45 min",
@@ -99,6 +105,10 @@ window.HUB_TR = {
         description: "El bizcocho de limón y amapola del libro «Sweet» de Ottolenghi y Helen Goh, con glaseado de limón extendido en caliente. Elige cuántos bizcochos hacer y las cantidades se recalculan; al final, alternativas a la nata agria." },
       "banana-bread": { title: "Banana bread", subtitle: "Dulce · 55 min",
         description: "El bizcocho americano de Tavolartegusto con plátanos maduros. Cuatro versiones con un toque: clásico, con pepitas de chocolate, con frutos secos o con ambos como el original. Elige cuántos moldes hacer y las cantidades se recalculan." },
+      "pizza-teglia-1kg": { title: "Pizza margarita en bandeja (1 kg)", subtitle: "Receta de TUC · 2 bandejas · 18–24 horas en la nevera",
+        description: "Margarita para dos bandejas de 30×40 cm con 1 kg de harina: masa al 70% madurada en la nevera, primera cocción solo con tomate y mozzarella a mitad. Pasos explicados uno a uno; elige cuántas bandejas hacer y las cantidades se recalculan." },
+      "torta-della-nonna": { title: "Torta della nonna de Clubbo", subtitle: "Receta de TUC · masa quebrada, crema y piñones",
+        description: "La torta della nonna de Clubbo: base de masa quebrada al limón, crema de leche y nata, piñones por encima y azúcar glas. Masa, crema y montaje explicados paso a paso." },
       "zuppa-pollo-cremosa": { title: "Sopa cremosa de pollo", subtitle: "Cucina facile con Elena · 45 min",
         description: "Verduras y pechuga de pollo cocidas juntas en la olla, verduras trituradas con el caldo y pollo desmenuzado. Elige las raciones y las cantidades se recalculan." }
     }

@@ -1,0 +1,120 @@
+@en
+5	<title>Clubbo's torta della nonna — Archivio</title>
+12	<a class="back" href="../../index.html#voce=torta-della-nonna">← Archive</a>
+14	<span class="badge">Recipe</span>
+15	<h1>Clubbo's torta della nonna</h1>
+16	<p class="sub">A lemony shortcrust shell filled with a milk-and-cream custard, topped with pine nuts and icing sugar.</p>
+20	<div><dt>Tarts</dt><dd data-porzioni>1</dd></div>
+21	<div><dt>Tin</dt><dd>Ø 26 cm</dd></div>
+22	<div><dt>Pastry in the fridge</dt><dd>30 min</dd></div>
+23	<div><dt>Baking</dt><dd>50 min · 170 °C</dd></div>
+26	<h2>Ingredients</h2>
+28	<p class="group">Shortcrust pastry</p>
+30	<li><span>Plain (00) flour</span>{1}</li>
+31	<li><span>Butter, straight from the fridge</span>{1}</li>
+32	<li><span>Sugar</span>{1}</li>
+33	<li><span>Egg</span>{1}</li>
+34	<li><span>Baking powder</span>{1}</li>
+35	<li><span>Grated lemon zest</span><span>to taste</span></li>
+36	<li><span>Salt</span><span>a pinch</span></li>
+38	<p class="group">Custard</p>
+40	<li><span>Egg yolks</span>{1}</li>
+41	<li><span>Sugar</span>{1}</li>
+42	<li><span>Plain (00) flour</span>{1}</li>
+43	<li><span>Milk</span>{1}</li>
+44	<li><span>Fresh single cream</span>{1}</li>
+45	<li><span>Vanillin (or 1 tsp vanilla extract)</span>{1}</li>
+46	<li><span>Grated lemon zest</span><span>to taste</span></li>
+48	<p class="group">To finish</p>
+50	<li><span>Pine nuts</span>{1}</li>
+51	<li><span>Icing sugar</span><span>to taste</span></li>
+52	<li><span>Butter and flour for the tin</span><span>as needed</span></li>
+55	<h2>Method</h2>
+56	<p class="group">The shortcrust pastry</p>
+58	<li><span><b>The dry ingredients</b>In a wide bowl mix {1} of flour, {2} of sugar, {3} of baking powder, a pinch of salt and the grated zest of half a lemon (only the yellow part: the white is bitter).</span></li>
+59	<li class="key"><span><b>The butter</b>Add {1} of cold butter cut into cubes. Rub it into the flour between your fingertips, quickly, until the mixture looks like coarse sand and you can't see any more pieces of butter.</span></li>
+60	<li class="key"><span><b>The egg and the dough</b>Make a well in the centre, break in {1} and knead quickly, just until everything comes together in a smooth ball. Don't work it for long: the warmth of your hands melts the butter and the pastry turns hard and crumbly.</span></li>
+61	<li><span><b>Into the fridge</b>Flatten the ball into a disc a couple of centimetres thick, wrap it in cling film and put it in the fridge for at least 30 minutes. Meanwhile make the custard.</span></li>
+63	<p class="group">The custard</p>
+65	<li><span><b>Warm the milk and cream</b>In a small pan pour {1} of milk and {2} of cream. Heat over medium heat until the first bubbles appear around the edge, without letting it boil, then turn off the heat.</span></li>
+66	<li><span><b>Yolks and sugar</b>In a heavy-based saucepan, still off the heat, whisk {1} egg yolks and {2} of sugar for a couple of minutes, until the mixture turns paler.</span></li>
+67	<li><span><b>Flour and vanillin</b>Sift {1} of flour and {2} of vanillin over the yolks and whisk until there are no lumps.</span></li>
+68	<li><span><b>Add the hot milk</b>Pour the hot milk and cream onto the yolks in a thin stream, a little at a time, whisking all the time: if you pour it all in at once the yolks may scramble.</span></li>
+69	<li class="key"><span><b>Cook the custard</b>Put the pan over medium-low heat and stir without stopping, running the whisk over the bottom and into the corners too, where the custard sticks. After a few minutes it suddenly thickens: when it starts to bubble and coats the spoon, cook 1 more minute while stirring and turn off the heat.</span></li>
+70	<li><span><b>Lemon and cooling</b>Off the heat add the grated zest of the other half of the lemon and stir. Pour the custard into a bowl, cover it with cling film pressed directly onto the surface (so no skin forms) and let it cool to lukewarm.</span></li>
+72	<p class="group">Assembly and baking</p>
+74	<li><span><b>Oven and tin</b>Heat the oven to 170 °C conventional. Butter the 26 cm tin, put in a tablespoon of flour and turn it until the sides are coated; turn it upside down and tap out the excess flour.</span></li>
+75	<li class="key"><span><b>Roll out the pastry</b>Roll the pastry out between two sheets of baking paper to about half a centimetre thick, in a circle of about 34 cm: bigger than the tin, because it has to go up the sides. Remove the top sheet, flip the pastry into the tin and remove the other sheet.</span></li>
+76	<li><span><b>Line the tin</b>Press the pastry against the base and sides with your fingers, leaving an edge 3–4 cm high. Trim the excess with a knife. If it tears, patch the holes by pressing a scrap of leftover pastry over them.</span></li>
+77	<li><span><b>The custard</b>Pour the lukewarm custard into the pastry shell and level it with the back of a spoon.</span></li>
+78	<li><span><b>The pine nuts</b>Scatter {1} of pine nuts evenly over the whole surface.</span></li>
+79	<li class="key"><span><b>Baking</b>Bake at 170 °C for 50 minutes, on the middle shelf. It's ready when the pastry edges are golden and the custard, when you move the tin, barely wobbles in the centre but is no longer liquid.</span></li>
+80	<li><span><b>Cooling and icing sugar</b>Let it cool completely in the tin: once cold the custard firms up and the tart slices neatly. Only then take it out of the tin and dust it with icing sugar through a sieve.</span></li>
+83	<h2>Notes</h2>
+85	<p>The recipe only says «lemon zest» for the pastry and for the custard: here I've split one lemon in half between the two.</p>
+86	<p>If the pine nuts darken too much before the end, cover the tart with a sheet of foil for the last 10–15 minutes.</p>
+87	<p>If the pastry is too hard to roll straight out of the fridge, leave it 5 minutes at room temperature.</p>
+88	<p>Because of the custard, the tart keeps in the fridge, covered, for 2–3 days. Take it out half an hour before eating.</p>
+91	<h2>Tags</h2>
+92	<div class="tags"><span class="tag">Dessert</span><span class="tag">Family recipe</span><span class="tag">Oven</span><span class="tag">Custard</span><span class="tag">Pine nuts</span></div>
+96	<p class="source">Recipe by TUC (Clubbo's torta della nonna), with the steps explained in more detail. Translated from Italian.</p>
+@es
+5	<title>Torta della nonna de Clubbo — Archivio</title>
+12	<a class="back" href="../../index.html#voce=torta-della-nonna">← Archivo</a>
+14	<span class="badge">Receta</span>
+15	<h1>Torta della nonna de Clubbo</h1>
+16	<p class="sub">Una base de masa quebrada al limón rellena de crema de leche y nata, cubierta de piñones y azúcar glas.</p>
+20	<div><dt>Tartas</dt><dd data-porzioni>1</dd></div>
+21	<div><dt>Molde</dt><dd>Ø 26 cm</dd></div>
+22	<div><dt>Masa en la nevera</dt><dd>30 min</dd></div>
+23	<div><dt>Cocción</dt><dd>50 min · 170 °C</dd></div>
+26	<h2>Ingredientes</h2>
+28	<p class="group">Masa quebrada</p>
+30	<li><span>Harina de trigo 00</span>{1}</li>
+31	<li><span>Mantequilla, recién sacada de la nevera</span>{1}</li>
+32	<li><span>Azúcar</span>{1}</li>
+33	<li><span>Huevo</span>{1}</li>
+34	<li><span>Levadura química</span>{1}</li>
+35	<li><span>Ralladura de limón</span><span>al gusto</span></li>
+36	<li><span>Sal</span><span>una pizca</span></li>
+38	<p class="group">Crema</p>
+40	<li><span>Yemas</span>{1}</li>
+41	<li><span>Azúcar</span>{1}</li>
+42	<li><span>Harina de trigo 00</span>{1}</li>
+43	<li><span>Leche</span>{1}</li>
+44	<li><span>Nata líquida fresca</span>{1}</li>
+45	<li><span>Vainillina (o 1 cucharadita de extracto de vainilla)</span>{1}</li>
+46	<li><span>Ralladura de limón</span><span>al gusto</span></li>
+48	<p class="group">Para terminar</p>
+50	<li><span>Piñones</span>{1}</li>
+51	<li><span>Azúcar glas</span><span>al gusto</span></li>
+52	<li><span>Mantequilla y harina para el molde</span><span>al gusto</span></li>
+55	<h2>Preparación</h2>
+56	<p class="group">La masa quebrada</p>
+58	<li><span><b>Los ingredientes secos</b>En un bol amplio mezcla {1} de harina, {2} de azúcar, {3} de levadura, una pizca de sal y la ralladura de medio limón (solo la parte amarilla: la blanca amarga).</span></li>
+59	<li class="key"><span><b>La mantequilla</b>Añade {1} de mantequilla fría en dados. Frótala con la harina entre las yemas de los dedos, rápido, hasta que la mezcla parezca arena gruesa y no se vean trozos de mantequilla.</span></li>
+60	<li class="key"><span><b>El huevo y la bola</b>Haz un hueco en el centro, casca {1} y amasa rápido, solo hasta que todo se una en una bola lisa. No la trabajes mucho: el calor de las manos derrite la mantequilla y la masa queda dura y se desmigaja.</span></li>
+61	<li><span><b>A la nevera</b>Aplasta la bola en un disco de un par de centímetros de grosor, envuélvela en film y métela en la nevera al menos 30 minutos. Mientras tanto prepara la crema.</span></li>
+63	<p class="group">La crema</p>
+65	<li><span><b>Calienta la leche y la nata</b>En un cazo vierte {1} de leche y {2} de nata. Caliéntalas a fuego medio hasta que en los bordes salgan las primeras burbujas, sin que hiervan, y apaga.</span></li>
+66	<li><span><b>Yemas y azúcar</b>En un cazo de fondo grueso, todavía fuera del fuego, bate con unas varillas {1} yemas y {2} de azúcar un par de minutos, hasta que la mezcla aclare.</span></li>
+67	<li><span><b>Harina y vainillina</b>Tamiza sobre las yemas {1} de harina y {2} de vainillina y mezcla con las varillas hasta que no queden grumos.</span></li>
+68	<li><span><b>Añade la leche caliente</b>Vierte la leche y la nata calientes sobre las yemas en un hilo, poco a poco, sin dejar de batir: si las echas de golpe, las yemas pueden cuajarse.</span></li>
+69	<li class="key"><span><b>Cuece la crema</b>Pon el cazo a fuego medio-bajo y remueve sin parar, pasando las varillas también por el fondo y las esquinas, donde la crema se pega. A los pocos minutos espesa de repente: cuando hace las primeras burbujas y napa la cuchara, cuece 1 minuto más removiendo y apaga.</span></li>
+70	<li><span><b>Limón y enfriado</b>Fuera del fuego añade la ralladura de la otra mitad del limón y mezcla. Pasa la crema a un bol, cúbrela con film pegado a la superficie (así no se forma piel) y deja que se temple.</span></li>
+72	<p class="group">Montaje y cocción</p>
+74	<li><span><b>Horno y molde</b>Enciende el horno a 170 °C arriba y abajo. Unta con mantequilla el molde de 26 cm, echa una cucharada de harina y gíralo hasta cubrir las paredes; dale la vuelta y golpéalo para quitar la harina sobrante.</span></li>
+75	<li class="key"><span><b>Estira la masa</b>Estira la masa entre dos hojas de papel de horno con el rodillo, de medio centímetro de grosor aproximadamente, en un círculo de unos 34 cm: más grande que el molde, porque tiene que subir por los bordes. Quita la hoja de arriba, vuelca la masa en el molde y quita la otra hoja.</span></li>
+76	<li><span><b>Forra el molde</b>Pega la masa al fondo y a las paredes presionando con los dedos, y deja un borde de 3–4 cm de alto. Corta la que sobra con un cuchillo. Si se rompe, tapa los agujeros presionando encima un trocito de masa sobrante.</span></li>
+77	<li><span><b>La crema</b>Vierte la crema templada en la base de masa y nivélala con el dorso de una cuchara.</span></li>
+78	<li><span><b>Los piñones</b>Reparte {1} de piñones por toda la superficie, de forma uniforme.</span></li>
+79	<li class="key"><span><b>Cocción</b>Hornea a 170 °C durante 50 minutos, en la altura media. Está lista cuando la masa de los bordes está dorada y la crema, al mover el molde, apenas tiembla en el centro pero ya no está líquida.</span></li>
+80	<li><span><b>Enfriado y azúcar glas</b>Déjala enfriar del todo en el molde: en frío la crema se asienta y la tarta se corta bien. Solo entonces desmóldala y espolvoréala con azúcar glas con un colador.</span></li>
+83	<h2>Notas</h2>
+85	<p>La receta solo dice «ralladura de limón» para la masa y para la crema: aquí he repartido un limón, mitad y mitad.</p>
+86	<p>Si los piñones se oscurecen demasiado antes del final, cubre la tarta con papel de aluminio los últimos 10–15 minutos.</p>
+87	<p>Si la masa está demasiado dura para estirarla recién salida de la nevera, déjala 5 minutos a temperatura ambiente.</p>
+88	<p>Por la crema, la tarta se conserva en la nevera, tapada, 2–3 días. Sácala media hora antes de comerla.</p>
+91	<h2>Etiquetas</h2>
+92	<div class="tags"><span class="tag">Dulce</span><span class="tag">De familia</span><span class="tag">Horno</span><span class="tag">Crema</span><span class="tag">Piñones</span></div>
+96	<p class="source">Receta de TUC (la torta della nonna de Clubbo), con los pasos explicados con más detalle. Traducida del italiano.</p>
