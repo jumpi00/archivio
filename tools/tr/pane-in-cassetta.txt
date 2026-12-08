@@ -1,0 +1,114 @@
+@en
+5	<title>Super-soft sandwich loaf — Archivio</title>
+12	<a class="back" href="../../index.html#voce=pane-in-cassetta">← Archive</a>
+14	<span class="badge">Recipe</span>
+15	<h1>Super-soft sandwich loaf</h1>
+16	<p class="sub">Japanese milk bread (Hokkaido milk bread, or shokupan): tall and fluffy thanks to the tangzhong, a little cooked paste of milk and flour.</p>
+18	<a class="primary" href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Original recipe ↗</a>
+19	<a href="https://www.instagram.com/reel/DY4NsIbsLxD/" target="_blank" rel="noopener">▶ Shokupan video</a>
+24	<img src="https://stefanocavada.it/wp-content/uploads/2020/04/pane-in-cassetta-1-600x900.jpg" alt="Tall, fluffy sandwich loaf" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+25	<figcaption>Photo: <a href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Stefano Cavada</a></figcaption>
+29	<button type="button" data-v="planetaria">Stand mixer<small>with the dough hook</small></button>
+30	<button type="button" data-v="mano">By hand<small>on the worktop</small></button>
+34	<div><dt>Loaf tins</dt><dd data-porzioni>1</dd></div>
+35	<div><dt>Tin</dt><dd>28×14 cm</dd></div>
+36	<div><dt>Rising</dt><dd>1 h + 1 h</dd></div>
+37	<div><dt>Oven</dt><dd>30 min · 180 °C</dd></div>
+40	<h2>Ingredients</h2>
+42	<p class="group">Tangzhong</p>
+44	<li><span>Milk</span>{1}</li>
+45	<li><span>Manitoba (strong bread) flour</span>{1}</li>
+47	<p class="group">Dough</p>
+49	<li><span>Manitoba (strong bread) flour</span>{1}</li>
+50	<li><span>Sugar</span>{1}</li>
+51	<li><span>Dried yeast (or 18 g of fresh yeast per tin)</span>{1}</li>
+52	<li><span>Fine salt</span>{1}</li>
+53	<li><span>Lukewarm milk (about 30 °C)</span>{1}</li>
+54	<li><span>Melted butter</span>{1}</li>
+55	<li><span>Egg</span>{1}</li>
+57	<p class="group">For brushing</p>
+59	<li><span>Egg</span>{1}</li>
+60	<li><span>Milk</span>{1}</li>
+63	<h2>Method</h2>
+65	<li class="key"><span><b>The tangzhong</b>In a small pan whisk {1} of milk and {2} of flour until there are no lumps. Put it over medium-low heat and stir without stopping for a couple of minutes, until it turns into a thick paste, like soft polenta. Take it off the heat, pour it into a bowl and let it cool.</span></li>
+66	<li><span><b>Butter and liquids</b>Melt {1} of butter and let it cool to lukewarm. In a jug whisk together {2} of lukewarm milk (about 30 °C, just warm to the touch), the melted butter and {3}.</span></li>
+67	<li><span><b>The dry ingredients</b>In the stand mixer bowl put {1} of flour, {2} of sugar and {3} of dried yeast (if you use fresh, crumble it into the milk from the previous step). Don't add the salt yet.</span></li>
+68	<li data-ver="mano"><span><b>The dry ingredients</b>In a large bowl put {1} of flour, {2} of sugar and {3} of dried yeast (if you use fresh, crumble it into the milk from the previous step). Don't add the salt yet.</span></li>
+69	<li><span><b>Start kneading</b>Pour the liquids and the now-cold tangzhong into the bowl and knead with the dough hook on low speed until the flour has absorbed everything.</span></li>
+70	<li data-ver="mano"><span><b>Start kneading</b>Make a well in the flour, pour in the liquids and the now-cold tangzhong and mix with a spatula or wooden spoon, from the centre outwards, until there's no dry flour left. You get a soft, sticky dough: that's how it should be.</span></li>
+71	<li class="key"><span><b>The salt and kneading</b>Add {1} of salt and knead on medium speed for about 8 minutes, until the dough is smooth, elastic and comes away from the sides. At first it's sticky: don't add flour.</span></li>
+72	<li data-ver="mano" class="key"><span><b>The salt and kneading</b>Tip the dough onto a clean worktop, without flour, and sprinkle {1} of salt over it. Knead for 12–15 minutes: stretch the dough by pushing it forward with your palm, fold it back over itself, give it a quarter turn and start again. At first it sticks to your hands and the worktop: use a dough scraper and don't add flour. It's ready when it's smooth and a small piece stretches into a thin film without tearing straight away.</span></li>
+73	<li><span><b>First rise</b>Put the dough in a bowl, cover it with a plate or cling film and leave it for 60 minutes somewhere warm (for example in the switched-off oven with the light on).</span></li>
+74	<li><span><b>Three balls</b>Tip the dough onto the worktop and divide it into 3 equal pieces, about 260 g each (weigh them on the scale). Round each piece into a ball, cover them with cling film and let them rest 5 minutes.</span></li>
+75	<li class="key"><span><b>Fold in three</b>With a rolling pin roll a ball into an oval of about 30×12 cm, with the long side running away from you. Fold the top third down to the centre and press it with your wrist; then fold the bottom third over it and press that too. You get a three-layer rectangle.</span></li>
+76	<li class="key"><span><b>Roll up</b>Turn the rectangle 90° and roll it up tightly starting from the short top edge, like a little strudel. Pinch the seam well with your fingers so it doesn't open in the oven. Repeat the folding and rolling with the other two balls.</span></li>
+77	<li><span><b>Into the tin</b>Take a bread or loaf tin of about 28×14 cm, non-stick or lined with baking paper. Put the three rolls in side by side, seam side down.</span></li>
+78	<li><span><b>Second rise</b>Cover the tin with a tea towel and let it rise for 60 minutes somewhere warm: the rolls puff up and reach about the rim of the tin. In the last quarter of an hour heat the oven to 180 °C conventional (160 °C fan).</span></li>
+79	<li><span><b>Brush</b>Beat {1} with {2} of milk and gently brush the top, without pressing down on the dough.</span></li>
+80	<li class="key"><span><b>Baking</b>Bake on the bottom of the oven for about 30 minutes. Halfway through, when the top is already golden, cover it with a sheet of foil so it doesn't get too dark.</span></li>
+81	<li><span><b>Cooling</b>Take it out and leave the bread in the tin for 5 minutes, then turn it out and let it cool completely on a wire rack: that way the base doesn't get soggy. Slice it only once it's cold.</span></li>
+84	<h2>Notes</h2>
+86	<p>The tangzhong binds more water into the dough: that's why the bread stays soft for days.</p>
+87	<p data-ver="mano">By hand the dough is harder work because it's rich and soft: if after a few minutes it's too sticky, stop for 5 minutes covered and then carry on, it gets easier.</p>
+88	<p>The video is @ilpugliesechecucina's shokupan: same technique, different quantities and a bigger loaf (475 g of flour, 8 g of fresh yeast, 80 g of soft butter).</p>
+89	<p>Great still warm with jam, or toasted for a ham and cheese toastie.</p>
+92	<h2>Tags</h2>
+93	<div class="tags"><span class="tag">Bread</span><span class="tag">Yeasted</span><span class="tag">Oven</span><span class="tag">Breakfast</span></div>
+97	<p class="source">Original recipe: <a href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Stefano Cavada</a>, translated from Italian in our own words. Video: <a href="https://www.instagram.com/reel/DY4NsIbsLxD/" target="_blank" rel="noopener">@ilpugliesechecucina</a> on Instagram.</p>
+@es
+5	<title>Pan de molde superesponjoso — Archivio</title>
+12	<a class="back" href="../../index.html#voce=pane-in-cassetta">← Archivo</a>
+14	<span class="badge">Receta</span>
+15	<h1>Pan de molde superesponjoso</h1>
+16	<p class="sub">El pan de leche japonés (Hokkaido milk bread, o shokupan): alto y esponjoso gracias al tangzhong, una cremita de leche y harina cocidas.</p>
+18	<a class="primary" href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Receta original ↗</a>
+19	<a href="https://www.instagram.com/reel/DY4NsIbsLxD/" target="_blank" rel="noopener">▶ Vídeo shokupan</a>
+24	<img src="https://stefanocavada.it/wp-content/uploads/2020/04/pane-in-cassetta-1-600x900.jpg" alt="Pan de molde alto y esponjoso" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+25	<figcaption>Foto: <a href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Stefano Cavada</a></figcaption>
+29	<button type="button" data-v="planetaria">Amasadora<small>con el gancho</small></button>
+30	<button type="button" data-v="mano">A mano<small>sobre la mesa</small></button>
+34	<div><dt>Moldes</dt><dd data-porzioni>1</dd></div>
+35	<div><dt>Molde</dt><dd>28×14 cm</dd></div>
+36	<div><dt>Levado</dt><dd>1 h + 1 h</dd></div>
+37	<div><dt>Horno</dt><dd>30 min · 180 °C</dd></div>
+40	<h2>Ingredientes</h2>
+42	<p class="group">Tangzhong</p>
+44	<li><span>Leche</span>{1}</li>
+45	<li><span>Harina manitoba (de fuerza)</span>{1}</li>
+47	<p class="group">Masa</p>
+49	<li><span>Harina manitoba (de fuerza)</span>{1}</li>
+50	<li><span>Azúcar</span>{1}</li>
+51	<li><span>Levadura seca de panadería (o 18 g de fresca por molde)</span>{1}</li>
+52	<li><span>Sal fina</span>{1}</li>
+53	<li><span>Leche tibia (unos 30 °C)</span>{1}</li>
+54	<li><span>Mantequilla derretida</span>{1}</li>
+55	<li><span>Huevo</span>{1}</li>
+57	<p class="group">Para pintar</p>
+59	<li><span>Huevo</span>{1}</li>
+60	<li><span>Leche</span>{1}</li>
+63	<h2>Preparación</h2>
+65	<li class="key"><span><b>El tangzhong</b>En un cazo mezcla con unas varillas {1} de leche y {2} de harina hasta que no queden grumos. Ponlo a fuego medio-bajo y remueve sin parar un par de minutos, hasta que se convierta en una cremita espesa, como una polenta blanda. Retíralo del fuego, pásalo a un bol y deja que se enfríe.</span></li>
+66	<li><span><b>Mantequilla y líquidos</b>Derrite {1} de mantequilla y deja que se temple. En una jarra bate juntos {2} de leche tibia (unos 30 °C, apenas caliente al dedo), la mantequilla derretida y {3}.</span></li>
+67	<li><span><b>Los ingredientes secos</b>En el bol de la amasadora pon {1} de harina, {2} de azúcar y {3} de levadura seca (si usas fresca, desmenúzala en la leche del paso anterior). No añadas todavía la sal.</span></li>
+68	<li data-ver="mano"><span><b>Los ingredientes secos</b>En un bol grande pon {1} de harina, {2} de azúcar y {3} de levadura seca (si usas fresca, desmenúzala en la leche del paso anterior). No añadas todavía la sal.</span></li>
+69	<li><span><b>Empieza a amasar</b>Vierte en el bol los líquidos y el tangzhong ya frío y amasa con el gancho a velocidad baja, hasta que la harina lo haya absorbido todo.</span></li>
+70	<li data-ver="mano"><span><b>Empieza a amasar</b>Haz un hueco en la harina, vierte los líquidos y el tangzhong ya frío y mezcla con una espátula o una cuchara de madera, del centro hacia fuera, hasta que no quede harina seca. Sale una masa blanda y pegajosa: así tiene que ser.</span></li>
+71	<li class="key"><span><b>La sal y el amasado</b>Añade {1} de sal y amasa a velocidad media unos 8 minutos, hasta que la masa esté lisa, elástica y se despegue de las paredes. Al principio está pegajosa: no añadas harina.</span></li>
+72	<li data-ver="mano" class="key"><span><b>La sal y el amasado</b>Vuelca la masa sobre la mesa limpia, sin harina, y espolvorea encima {1} de sal. Amasa 12–15 minutos: estira la masa empujándola hacia delante con la palma, dóblala sobre sí misma, gírala un cuarto de vuelta y vuelve a empezar. Al principio se pega a las manos y a la mesa: ayúdate con una rasqueta y no añadas harina. Está lista cuando está lisa y, al estirar un trocito, forma una película fina sin romperse enseguida.</span></li>
+73	<li><span><b>Primer levado</b>Pon la masa en un bol, tápalo con un plato o con film y déjalo 60 minutos en un sitio templado (por ejemplo en el horno apagado con la luz encendida).</span></li>
+74	<li><span><b>Tres bolitas</b>Vuelca la masa sobre la mesa y divídela en 3 trozos iguales, de unos 260 g cada uno (pésalos con la báscula). Bolea cada trozo, tápalos con film y déjalos reposar 5 minutos.</span></li>
+75	<li class="key"><span><b>Pliegue en tres</b>Con el rodillo estira una bolita en un óvalo de unos 30×12 cm, con el lado largo en vertical delante de ti. Dobla el tercio de arriba hacia el centro y presiónalo con la muñeca; luego dobla encima el tercio de abajo y presiónalo también. Sale un rectángulo de tres capas.</span></li>
+76	<li class="key"><span><b>Enrolla</b>Gira el rectángulo 90° y enróllalo apretado empezando por el lado corto de arriba, como un pequeño strudel. Pellizca bien el cierre con los dedos para que no se abra en el horno. Repite el pliegue y el enrollado con las otras dos bolitas.</span></li>
+77	<li><span><b>Al molde</b>Coge un molde de pan o de bizcocho de unos 28×14 cm, antiadherente o forrado con papel de horno. Pon dentro los tres rollos uno al lado del otro, con el cierre hacia abajo.</span></li>
+78	<li><span><b>Segundo levado</b>Tapa el molde con un paño y deja levar 60 minutos en un sitio templado: los rollos se hinchan y llegan más o menos al borde del molde. En el último cuarto de hora enciende el horno a 180 °C arriba y abajo (160 °C con ventilador).</span></li>
+79	<li><span><b>Pinta</b>Bate {1} con {2} de leche y pinta la superficie con cuidado, sin aplastar la masa.</span></li>
+80	<li class="key"><span><b>Cocción</b>Hornea en la parte baja del horno unos 30 minutos. A mitad de cocción, cuando la superficie ya está dorada, cúbrela con papel de aluminio para que no se oscurezca demasiado.</span></li>
+81	<li><span><b>Enfriado</b>Saca el pan y déjalo 5 minutos en el molde, luego desmóldalo y deja que se enfríe del todo sobre una rejilla: así la base no se humedece. Córtalo solo cuando esté frío.</span></li>
+84	<h2>Notas</h2>
+86	<p>El tangzhong retiene más agua en la masa: por eso el pan se mantiene tierno durante días.</p>
+87	<p data-ver="mano">A mano la masa cuesta más porque es rica y blanda: si a los pocos minutos está demasiado pegajosa, para 5 minutos tapada y luego sigue, se vuelve más fácil.</p>
+88	<p>El vídeo es el shokupan de @ilpugliesechecucina: misma técnica, cantidades distintas y un pan más grande (475 g de harina, 8 g de levadura fresca, 80 g de mantequilla blanda).</p>
+89	<p>Buenísimo todavía caliente con mermelada, o tostado para un sándwich de jamón y queso.</p>
+92	<h2>Etiquetas</h2>
+93	<div class="tags"><span class="tag">Pan</span><span class="tag">Masas fermentadas</span><span class="tag">Horno</span><span class="tag">Desayuno</span></div>
+97	<p class="source">Receta original: <a href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Stefano Cavada</a>, traducida del italiano con palabras nuestras. Vídeo: <a href="https://www.instagram.com/reel/DY4NsIbsLxD/" target="_blank" rel="noopener">@ilpugliesechecucina</a> en Instagram.</p>

@@ -243,6 +243,17 @@ window.HUB = {
       description: "Filetti di merluzzo in forno nella carta, su un letto di patate con pomodorini e origano. Un pulsante sceglie pesce fresco o surgelato (con lo scongelamento spiegato); porzioni regolabili.",
       tags: ["Pesce", "Merluzzo", "Forno", "Facile", "Secondo"],
       related: ["curry-merluzzo-cocco", "merluzzo-thai-cocco", "merluzzo-brodo-cocco-lime"]
+    },
+    {
+      id: "pane-in-cassetta",
+      title: "Pane in cassetta morbidissimo",
+      category: "Ricetta",
+      subtitle: "Pane · shokupan giapponese · ~3 h",
+      date: "2026-12-08",
+      url: "pagine/ricette/pane-in-cassetta.html",
+      description: "Il pane al latte giapponese di Stefano Cavada: tangzhong, tre rotoli affiancati nello stampo, pane alto e soffice per giorni. Un pulsante sceglie se impastare con la planetaria o a mano. Tra le risorse il video dello shokupan di @ilpugliesechecucina.",
+      tags: ["Pane", "Lievitati", "Forno", "Colazione"],
+      related: ["pane-ticinese", "lemon-rolls-cambrea"]
     }
   ]
 };
