@@ -50,12 +50,15 @@
   const T = d => (window.t || (x => x.it))(d);
   const label = box.dataset.label || T({ it: "Porzioni", en: "Servings", es: "Raciones" });
   box.innerHTML = `<span class="field-label">${label}</span>
-    <div class="stepper"><button type="button" aria-label="${T({ it: "Meno", en: "Fewer", es: "Menos" })}">−</button>${passo ? `<input type="number" inputmode="numeric" min="${min}" max="${max}" step="${passo}" aria-label="${label}"><span class="unita">g</span>` : "<output></output>"}<button type="button" aria-label="${T({ it: "Più", en: "More", es: "Más" })}">+</button></div>`;
+    <div class="stepper"><button type="button" aria-label="${T({ it: "Meno", en: "Fewer", es: "Menos" })}">−</button>${passo ? `<label class="campo"><input type="number" inputmode="numeric" min="${min}" max="${max}" step="${passo}" aria-label="${label}"><span class="unita">g</span></label>` : "<output></output>"}<button type="button" aria-label="${T({ it: "Più", en: "More", es: "Más" })}">+</button></div>`;
   const [minus, plus] = box.querySelectorAll("button");
   const out = box.querySelector("output, input");
 
+  // il campo grammi è largo quanto il numero, così numero + "g" restano centrati
+  const fit = () => out.style.width = Math.max(1, String(out.value).length) + "ch";
   function render(typing) {
     if (!typing) out[passo ? "value" : "textContent"] = n;
+    if (passo) fit();
     minus.disabled = n <= min;
     plus.disabled = n >= max;
     document.querySelectorAll("[data-porzioni]").forEach(el => el.textContent = n);
@@ -68,7 +71,7 @@
   minus.addEventListener("click", () => { n = Math.max(min, Math.ceil(n / step) * step - step); render(); });
   plus.addEventListener("click", () => { n = Math.min(max, Math.floor(n / step) * step + step); render(); });
   if (passo) {
-    out.addEventListener("input", () => { const v = Math.round(+out.value); if (v >= min && v <= max) { n = v; render(true); } });
+    out.addEventListener("input", () => { fit(); const v = Math.round(+out.value); if (v >= min && v <= max) { n = v; render(true); } });
     out.addEventListener("change", () => render());
   }
   render();
