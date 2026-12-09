@@ -16,7 +16,7 @@ window.HUB_TR = {
       "Romana": "Roman", "Secondo": "Main course", "Senza forno": "No oven", "Senza glutine": "Gluten-free",
       "Svizzera": "Switzerland", "Thai": "Thai", "Veloce": "Quick", "Weekend": "Weekend", "Zuppa": "Soup",
       "Banana": "Banana", "Cioccolato": "Chocolate", "Frutta secca": "Nuts",
-      "Crema": "Custard", "Pinoli": "Pine nuts"
+      "Crema": "Custard", "Pinoli": "Pine nuts", "Yogurt": "Yogurt", "Padella": "Pan-fried"
     },
     items: {
       "burfi-cocco-pistacchio": { title: "Coconut and pistachio burfi", subtitle: "Indian sweet · 45 min",
@@ -49,6 +49,8 @@ window.HUB_TR = {
         description: "75% hydration dough with a 24-hour rise, almost all of it in the fridge: thick pizza, soft inside and crisp underneath. Pick how many trays and the quantities update." },
       "torta-limone-papavero-ottolenghi": { title: "Lemon and poppy seed cake", subtitle: "Ottolenghi & Helen Goh · loaf cake",
         description: "The lemon and poppy seed loaf from Ottolenghi and Helen Goh's book «Sweet», with lemon glaze brushed on while hot. Pick how many loaves and the quantities update; at the bottom, alternatives to sour cream." },
+      "pancake-yogurt-greco": { title: "Greek yogurt pancakes", subtitle: "Breakfast · 20 min",
+        description: "Tall, fluffy pancakes made with Greek yogurt, from Feel Good Foodie's and Laura Fuentes's recipes. Type how many grams of yogurt you have: the quantities update and you see how many pancakes you'll get." },
       "banana-bread": { title: "Banana bread", subtitle: "Dessert · 55 min",
         description: "Tavolartegusto's American loaf with ripe bananas. Four versions at a tap: classic, with chocolate chips, with nuts or with both like the original. Pick how many tins and the quantities update." },
       "pizza-teglia-1kg": { title: "Margherita pan pizza (1 kg)", subtitle: "Recipe by TUC · 2 trays · 18–24 hours in the fridge",
@@ -74,7 +76,7 @@ window.HUB_TR = {
       "Romana": "Romana", "Secondo": "Segundo", "Senza forno": "Sin horno", "Senza glutine": "Sin gluten",
       "Svizzera": "Suiza", "Thai": "Tailandés", "Veloce": "Rápido", "Weekend": "Fin de semana", "Zuppa": "Sopa",
       "Banana": "Plátano", "Cioccolato": "Chocolate", "Frutta secca": "Frutos secos",
-      "Crema": "Crema", "Pinoli": "Piñones"
+      "Crema": "Crema", "Pinoli": "Piñones", "Yogurt": "Yogur", "Padella": "En sartén"
     },
     items: {
       "burfi-cocco-pistacchio": { title: "Burfi de coco y pistacho", subtitle: "Dulce indio · 45 min",
@@ -107,6 +109,8 @@ window.HUB_TR = {
         description: "Masa con un 75% de hidratación y 24 horas de levado, casi todas en la nevera: pizza alta, esponjosa por dentro y crujiente por debajo. Elige cuántas bandejas hacer y las cantidades se recalculan." },
       "torta-limone-papavero-ottolenghi": { title: "Bizcocho de limón y semillas de amapola", subtitle: "Ottolenghi & Helen Goh · bizcocho",
         description: "El bizcocho de limón y amapola del libro «Sweet» de Ottolenghi y Helen Goh, con glaseado de limón extendido en caliente. Elige cuántos bizcochos hacer y las cantidades se recalculan; al final, alternativas a la nata agria." },
+      "pancake-yogurt-greco": { title: "Tortitas de yogur griego", subtitle: "Desayuno · 20 min",
+        description: "Tortitas altas y esponjosas con yogur griego, a partir de las recetas de Feel Good Foodie y Laura Fuentes. Escribe cuántos gramos de yogur tienes: las cantidades se recalculan y ves cuántas tortitas te salen." },
       "banana-bread": { title: "Banana bread", subtitle: "Dulce · 55 min",
         description: "El bizcocho americano de Tavolartegusto con plátanos maduros. Cuatro versiones con un toque: clásico, con pepitas de chocolate, con frutos secos o con ambos como el original. Elige cuántos moldes hacer y las cantidades se recalculan." },
       "pizza-teglia-1kg": { title: "Pizza margarita en bandeja (1 kg)", subtitle: "Receta de TUC · 2 bandejas · 18–24 horas en la nevera",

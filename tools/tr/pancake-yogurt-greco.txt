@@ -1,0 +1,90 @@
+@en
+5	<title>Greek yogurt pancakes — Archivio</title>
+12	<a class="back" href="../../index.html#voce=pancake-yogurt-greco">← Archive</a>
+14	<span class="badge">Recipe</span>
+15	<h1>Greek yogurt pancakes</h1>
+16	<p class="sub">Tall, fluffy pancakes with Greek yogurt instead of buttermilk. Type how much yogurt you have: the quantities and the number of pancakes adjust.</p>
+18	<a class="primary" href="https://feelgoodfoodie.net/recipe/greek-yogurt-pancakes/" target="_blank" rel="noopener">Feel Good Foodie ↗</a>
+19	<a href="https://www.laurafuentes.com/greek-yogurt-pancakes/" target="_blank" rel="noopener">Laura Fuentes ↗</a>
+24	<img src="https://feelgoodfoodie.net/wp-content/uploads/2023/08/Greek-Yogurt-Pancakes-12.jpg" alt="Stack of Greek yogurt pancakes with berries and maple syrup" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+25	<figcaption>Photo: <a href="https://feelgoodfoodie.net/recipe/greek-yogurt-pancakes/" target="_blank" rel="noopener">Feel Good Foodie</a></figcaption>
+29	<div><dt>Pancakes</dt><dd>~<span data-conta="0.04">10</span></dd></div>
+30	<div><dt>Diameter</dt><dd>~10 cm</dd></div>
+31	<div><dt>Time</dt><dd>20 min</dd></div>
+32	<div><dt>Heat</dt><dd>medium</dd></div>
+35	<h2>Ingredients</h2>
+37	<p class="resa">You'll get about <b><span data-conta="0.04">10</span> pancakes</b> of 10 cm (a 60 ml ladle each).</p>
+39	<li><span>Greek yogurt, full-fat or low-fat</span>{1}</li>
+40	<li><span>Plain (00) flour</span>{1}</li>
+41	<li><span>Beaten eggs (about {1})</span>{2}</li>
+42	<li><span>Milk (or water)</span>{1}</li>
+43	<li><span>Melted butter</span>{1}</li>
+44	<li><span>Light brown sugar</span>{1}</li>
+45	<li><span>Baking powder (about 2 tsp per 250 g of yogurt)</span>{1}</li>
+46	<li><span>Baking soda (about ¼ tsp per 250 g of yogurt)</span>{1}</li>
+47	<li><span>Vanilla extract</span>{1}</li>
+48	<li><span>Salt</span><span>a pinch</span></li>
+49	<li><span>Butter or oil for the pan</span><span>as needed</span></li>
+52	<h2>Method</h2>
+54	<li><span><b>Dry ingredients</b>In a bowl mix {1} of flour, {2} of sugar, {3} of baking powder, {4} of baking soda and the salt. If the baking powder or soda is lumpy, sift it.</span></li>
+55	<li><span><b>Wet ingredients</b>In a larger bowl beat the eggs, then add {1} of yogurt, {2} of milk, the vanilla and {3} of lukewarm melted butter. Whisk until smooth.</span></li>
+56	<li class="key"><span><b>Combine without overmixing</b>Pour the dry ingredients into the wet ones and stir with a spatula just until no dry flour is left. A few lumps are fine: overmixing makes the pancakes rubbery. The batter is thick, thicker than for classic pancakes.</span></li>
+57	<li><span><b>The pan</b>Heat a large non-stick pan over medium heat. Once hot, grease it lightly with a thin film of butter or oil spread with kitchen paper.</span></li>
+58	<li class="key"><span><b>First side</b>Pour one small ladle of batter per pancake (60 ml, about 4 tablespoons) and spread it slightly with the back of the ladle: a large pan fits 3–4. Cook 2–3 minutes, until bubbles appear on top, the edges look dry and the underside is golden.</span></li>
+59	<li><span><b>Flip only once</b>Flip the pancake and cook another 1–2 minutes, until puffed and cooked through. Don't press it with the spatula or it will deflate.</span></li>
+60	<li><span><b>The rest</b>Grease the pan again and carry on with the remaining batter. If the pancakes brown before they puff up, lower the heat a little. To keep them warm, put them on a tray in the oven at 90 °C.</span></li>
+61	<li><span><b>Serve</b>With maple syrup, berries, banana or an extra spoonful of yogurt.</span></li>
+64	<h2>Notes</h2>
+66	<p>The quantities sit halfway between the two source recipes: Feel Good Foodie uses more baking powder and a little sugar, Laura Fuentes adds melted butter to the batter. With 250 g of yogurt (about 1 US cup) both make 8–12 pancakes, depending on size.</p>
+67	<p>With small batches, when the egg doesn't come out whole, beat one egg and weigh only the grams shown (a shelled medium egg weighs about 50 g).</p>
+68	<p>Full-fat or low-fat Greek yogurt both work, plain or flavoured: if it's already sweetened, leave out the sugar. With regular yogurt, which is runnier than Greek, leave out the milk.</p>
+69	<p>For blueberries or chocolate chips, scatter them over the pancake right after pouring it into the pan, before flipping.</p>
+70	<p>They keep in the fridge for up to 3 days in a closed container, with a sheet of baking paper between them. They also freeze: first on a tray, apart, then in a bag, for up to 3 months. Reheat from frozen in the oven at 180 °C for 10 minutes, or in the microwave in 30-second bursts.</p>
+73	<h2>Tags</h2>
+74	<div class="tags"><span class="tag">Dessert</span><span class="tag">Breakfast</span><span class="tag">Yogurt</span><span class="tag">Pan-fried</span><span class="tag">Quick</span></div>
+78	<p class="source">Source recipes: <a href="https://feelgoodfoodie.net/recipe/greek-yogurt-pancakes/" target="_blank" rel="noopener">Feel Good Foodie</a> (Yumna Jawad) and <a href="https://www.laurafuentes.com/greek-yogurt-pancakes/" target="_blank" rel="noopener">Laura Fuentes</a>, combined and rewritten in our own words.</p>
+@es
+5	<title>Tortitas de yogur griego — Archivio</title>
+12	<a class="back" href="../../index.html#voce=pancake-yogurt-greco">← Archivo</a>
+14	<span class="badge">Receta</span>
+15	<h1>Tortitas de yogur griego</h1>
+16	<p class="sub">Tortitas altas y esponjosas, con yogur griego en lugar de suero de mantequilla. Escribe cuánto yogur tienes: las cantidades y el número de tortitas se ajustan.</p>
+18	<a class="primary" href="https://feelgoodfoodie.net/recipe/greek-yogurt-pancakes/" target="_blank" rel="noopener">Feel Good Foodie ↗</a>
+19	<a href="https://www.laurafuentes.com/greek-yogurt-pancakes/" target="_blank" rel="noopener">Laura Fuentes ↗</a>
+24	<img src="https://feelgoodfoodie.net/wp-content/uploads/2023/08/Greek-Yogurt-Pancakes-12.jpg" alt="Pila de tortitas de yogur griego con frutos rojos y sirope de arce" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')">
+25	<figcaption>Foto: <a href="https://feelgoodfoodie.net/recipe/greek-yogurt-pancakes/" target="_blank" rel="noopener">Feel Good Foodie</a></figcaption>
+29	<div><dt>Tortitas</dt><dd>~<span data-conta="0.04">10</span></dd></div>
+30	<div><dt>Diámetro</dt><dd>~10 cm</dd></div>
+31	<div><dt>Tiempo</dt><dd>20 min</dd></div>
+32	<div><dt>Fuego</dt><dd>medio</dd></div>
+35	<h2>Ingredientes</h2>
+37	<p class="resa">Salen unas <b><span data-conta="0.04">10</span> tortitas</b> de 10 cm (un cacillo de 60 ml cada una).</p>
+39	<li><span>Yogur griego, entero o desnatado</span>{1}</li>
+40	<li><span>Harina de trigo común</span>{1}</li>
+41	<li><span>Huevos batidos (unos {1})</span>{2}</li>
+42	<li><span>Leche (o agua)</span>{1}</li>
+43	<li><span>Mantequilla derretida</span>{1}</li>
+44	<li><span>Azúcar moreno</span>{1}</li>
+45	<li><span>Levadura química (unas 2 cucharaditas por cada 250 g de yogur)</span>{1}</li>
+46	<li><span>Bicarbonato (unas ¼ de cucharadita por cada 250 g de yogur)</span>{1}</li>
+47	<li><span>Extracto de vainilla</span>{1}</li>
+48	<li><span>Sal</span><span>una pizca</span></li>
+49	<li><span>Mantequilla o aceite para la sartén</span><span>c.s.</span></li>
+52	<h2>Preparación</h2>
+54	<li><span><b>Los ingredientes secos</b>En un bol mezcla {1} de harina, {2} de azúcar, {3} de levadura, {4} de bicarbonato y la sal. Si la levadura o el bicarbonato tienen grumos, tamízalos.</span></li>
+55	<li><span><b>Los ingredientes líquidos</b>En un bol más grande bate los huevos y añade {1} de yogur, {2} de leche, la vainilla y {3} de mantequilla derretida tibia. Bate hasta que quede liso.</span></li>
+56	<li class="key"><span><b>Mezcla sin trabajar demasiado</b>Vierte los secos en los líquidos y mezcla con una espátula solo hasta que no quede harina seca. Algún grumo está bien: si mezclas de más, las tortitas quedan gomosas. La masa es espesa, más que la de las tortitas clásicas.</span></li>
+57	<li><span><b>La sartén</b>Calienta una sartén antiadherente grande a fuego medio. Cuando esté caliente, úntala apenas con una capa fina de mantequilla o aceite extendida con papel de cocina.</span></li>
+58	<li class="key"><span><b>Primera cara</b>Vierte un cacillo de masa por tortita (60 ml, unas 4 cucharadas) y extiéndela un poco con el dorso del cacillo: en una sartén grande caben 3–4. Cocina 2–3 minutos, hasta que salgan burbujas arriba, los bordes parezcan secos y la base esté dorada.</span></li>
+59	<li><span><b>Dale la vuelta una sola vez</b>Gira la tortita y cocina 1–2 minutos más, hasta que esté hinchada y hecha por dentro. No la aplastes con la espátula o se desinfla.</span></li>
+60	<li><span><b>Las demás</b>Vuelve a untar la sartén y sigue con el resto de la masa. Si las tortitas se doran antes de hincharse, baja un poco el fuego. Para mantenerlas calientes, ponlas en una bandeja en el horno a 90 °C.</span></li>
+61	<li><span><b>Sirve</b>Con sirope de arce, frutos rojos, plátano o una cucharada más de yogur.</span></li>
+64	<h2>Notas</h2>
+66	<p>Las cantidades están a medio camino entre las dos recetas de partida: Feel Good Foodie pone más levadura y algo de azúcar, Laura Fuentes añade mantequilla derretida a la masa. Con 250 g de yogur (más o menos 1 taza americana) ambas salen 8–12 tortitas, según el tamaño.</p>
+67	<p>Con cantidades pequeñas, cuando el huevo no sale entero, bate un huevo y pesa solo los gramos indicados (un huevo mediano sin cáscara pesa unos 50 g).</p>
+68	<p>Sirve el yogur griego entero o desnatado, natural o de sabores: si ya está azucarado, quita el azúcar. Con un yogur normal, más líquido que el griego, quita la leche.</p>
+69	<p>Para arándanos o pepitas de chocolate, espárcelos sobre la tortita recién vertida en la sartén, antes de darle la vuelta.</p>
+70	<p>Se conservan en la nevera hasta 3 días en un recipiente cerrado, con papel de horno entre una y otra. También se pueden congelar: primero en una bandeja, separadas, y luego en una bolsa, hasta 3 meses. Caliéntalas sin descongelar en el horno a 180 °C durante 10 minutos, o en el microondas en tandas de 30 segundos.</p>
+73	<h2>Etiquetas</h2>
+74	<div class="tags"><span class="tag">Dulce</span><span class="tag">Desayuno</span><span class="tag">Yogur</span><span class="tag">En sartén</span><span class="tag">Rápido</span></div>
+78	<p class="source">Recetas de partida: <a href="https://feelgoodfoodie.net/recipe/greek-yogurt-pancakes/" target="_blank" rel="noopener">Feel Good Foodie</a> (Yumna Jawad) y <a href="https://www.laurafuentes.com/greek-yogurt-pancakes/" target="_blank" rel="noopener">Laura Fuentes</a>, unidas y reescritas con nuestras palabras.</p>

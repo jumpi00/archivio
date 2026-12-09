@@ -129,6 +129,11 @@ ul.ingredients.check label { cursor: pointer; }
 .stepper { display: inline-flex; align-items: center; border: 1.5px solid var(--ink); border-radius: 10px; background: var(--panel); overflow: hidden; }
 .stepper button { width: 44px; height: 40px; font: inherit; font-size: 18px; color: var(--ink); background: none; border: 0; cursor: pointer; }
 .stepper button:disabled { color: var(--line); cursor: default; }
+.stepper input { width: 64px; height: 40px; padding: 0 0 0 8px; font: inherit; font-size: 15px; font-weight: 500; text-align: right; color: var(--ink); background: none; border: 0; border-left: 1px solid var(--line); -moz-appearance: textfield; }
+.stepper input::-webkit-inner-spin-button, .stepper input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.stepper .unita { padding: 0 10px 0 4px; font-size: 15px; font-weight: 500; line-height: 40px; border-right: 1px solid var(--line); }
+.resa { margin: -2px 0 14px; font-size: 14px; color: var(--ink2); }
+.resa b { color: var(--ink); font-weight: 600; }
 .stepper output { min-width: 44px; padding: 0 4px; text-align: center; font-size: 15px; font-weight: 500; border-left: 1px solid var(--line); border-right: 1px solid var(--line); line-height: 40px; }
 
 /* pagine/versioni.js */
@@ -195,7 +200,7 @@ font[style*="background-color"] { background: none !important; box-shadow: none 
   figure.hero { break-inside: avoid; }
   figure.hero img { max-height: 6cm; width: auto; max-width: 100%; }
   .stepper, .versioni { border: 0; background: none; }
-  .stepper output { border: 0; line-height: 1.5; min-width: 0; padding: 0 0 0 6px; }
+  .stepper output, .stepper input, .stepper .unita { border: 0; line-height: 1.5; min-width: 0; padding: 0 0 0 6px; }
   .versioni { display: block; margin-bottom: 12px; }
   .versioni button.active { background: none; color: var(--ink); padding: 0; text-align: left; }
   .versioni button.active small { color: var(--ink2); }

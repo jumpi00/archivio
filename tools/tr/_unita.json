@@ -24,7 +24,8 @@
     "bustina|bustine": "sachet|sachets",
     "Stampi": "Loaf tins",
     "Torte": "Tarts",
-    "foglio|fogli": "sheet|sheets"
+    "foglio|fogli": "sheet|sheets",
+    "Yogurt greco che hai": "Greek yogurt you have"
   },
   "es": {
     "cucchiaio|cucchiai": "cucharada|cucharadas",
@@ -51,6 +52,7 @@
     "bustina|bustine": "sobre|sobres",
     "Stampi": "Moldes",
     "Torte": "Tartas",
-    "foglio|fogli": "hoja|hojas"
+    "foglio|fogli": "hoja|hojas",
+    "Yogurt greco che hai": "Yogur griego que tienes"
   }
 }

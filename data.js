@@ -201,6 +201,17 @@ window.HUB = {
       related: ["zuppa-fagioli-ditaloni"]
     },
     {
+      id: "pancake-yogurt-greco",
+      title: "Pancake allo yogurt greco",
+      category: "Ricetta",
+      subtitle: "Colazione · 20 min",
+      date: "2026-12-09",
+      url: "pagine/ricette/pancake-yogurt-greco.html",
+      description: "Pancake alti e soffici con lo yogurt greco, dalle ricette di Feel Good Foodie e Laura Fuentes. Scrivi quanti grammi di yogurt hai: le dosi si ricalcolano e vedi quanti pancake ti escono.",
+      tags: ["Dolce", "Colazione", "Yogurt", "Padella", "Veloce"],
+      related: ["banana-bread"]
+    },
+    {
       id: "banana-bread",
       title: "Banana bread",
       category: "Ricetta",
