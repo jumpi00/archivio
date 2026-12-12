@@ -60,7 +60,7 @@ window.HUB_TR = {
       "merluzzo-cartoccio-patate": { title: "Cod en papillote with potatoes and cherry tomatoes", subtitle: "Recipe by TUC · 40 min · fresh or frozen",
         description: "Cod fillets baked in paper parcels on a bed of potatoes with cherry tomatoes and oregano. Three buttons: fresh fish, frozen and thawed first, or straight from the freezer; adjustable servings." },
       "pane-in-cassetta": { title: "Super-soft sandwich loaf", subtitle: "Bread · Japanese shokupan · ~3 h",
-        description: "Stefano Cavada's Japanese milk bread: tangzhong, three rolls side by side in the tin, a tall loaf that stays soft for days. A button switches between stand mixer and kneading by hand. In the resources, @ilpugliesechecucina's shokupan video." },
+        description: "Stefano Cavada's Japanese milk bread: tangzhong, three rolls side by side in the tin, a tall loaf that stays soft for days. Pick the tin (the original 28×14 or 21×11.5×11) and stand mixer or kneading by hand. In the resources, @ilpugliesechecucina's shokupan video." },
       "zuppa-pollo-cremosa": { title: "Creamy chicken soup", subtitle: "Cucina facile con Elena · 45 min",
         description: "Vegetables and chicken breast cooked together in one pot, vegetables blended with the broth and the chicken shredded. Pick the servings and the quantities update." }
     }
@@ -120,7 +120,7 @@ window.HUB_TR = {
       "merluzzo-cartoccio-patate": { title: "Bacalao en papillote con patatas y tomates cherry", subtitle: "Receta de TUC · 40 min · fresco o congelado",
         description: "Lomos de bacalao al horno en papillote sobre una cama de patatas con tomates cherry y orégano. Tres botones: pescado fresco, congelado y descongelado antes, o directo del congelador; raciones ajustables." },
       "pane-in-cassetta": { title: "Pan de molde superesponjoso", subtitle: "Pan · shokupan japonés · ~3 h",
-        description: "El pan de leche japonés de Stefano Cavada: tangzhong, tres rollos en el molde, un pan alto y tierno durante días. Un botón elige entre amasadora y amasado a mano. En los recursos, el vídeo del shokupan de @ilpugliesechecucina." },
+        description: "El pan de leche japonés de Stefano Cavada: tangzhong, tres rollos en el molde, un pan alto y tierno durante días. Elige el molde (28×14 original o 21×11,5×11) y si amasar con amasadora o a mano. En los recursos, el vídeo del shokupan de @ilpugliesechecucina." },
       "zuppa-pollo-cremosa": { title: "Sopa cremosa de pollo", subtitle: "Cucina facile con Elena · 45 min",
         description: "Verduras y pechuga de pollo cocidas juntas en la olla, verduras trituradas con el caldo y pollo desmenuzado. Elige las raciones y las cantidades se recalculan." }
     }

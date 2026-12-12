@@ -6,7 +6,7 @@
 <title>Pan de molde superesponjoso — Archivio</title>
 <script src="../lingua.js?v=4"></script>
 <script src="../condividi.js?v=4"></script>
-<link rel="stylesheet" href="../pagina.css?v=23">
+<link rel="stylesheet" href="../pagina.css?v=26">
 </head>
 <body>
 <div class="page">
@@ -26,6 +26,12 @@
     <figcaption>Foto: <a href="https://stefanocavada.it/recipe/pane-in-cassetta-morbidissimo/" target="_blank" rel="noopener">Stefano Cavada</a></figcaption>
   </figure>
 
+  <span class="field-label">Molde</span>
+  <div class="versioni" data-key="stampo" data-default="originale">
+    <button type="button" data-v="originale">28×14 cm<small>original</small></button>
+    <button type="button" data-v="alto">21×11,5×11 cm<small>alto y estrecho</small></button>
+  </div>
+  <span class="field-label">Amasado</span>
   <div class="versioni" data-default="planetaria">
     <button type="button" data-v="planetaria">Amasadora<small>con el gancho</small></button>
     <button type="button" data-v="mano">A mano<small>sobre la mesa</small></button>
@@ -33,26 +39,33 @@
 
   <dl class="facts">
     <div><dt>Moldes</dt><dd data-porzioni>1</dd></div>
-    <div><dt>Molde</dt><dd>28×14 cm</dd></div>
+    <div><dt>Molde</dt><dd><span data-ver="originale">28×14 cm</span><span data-ver="alto">21×11,5×11 cm</span></dd></div>
     <div><dt>Levado</dt><dd>1 h + 1 h</dd></div>
-    <div><dt>Horno</dt><dd>30 min · 180 °C</dd></div>
+    <div><dt>Horno</dt><dd><span data-ver="originale">30</span><span data-ver="alto">35</span> min · 180 °C</dd></div>
   </dl>
 
   <h2>Ingredientes</h2>
   <div class="porzioni" data-base="1" data-label="Moldes" data-preciso></div>
   <p class="group">Tangzhong</p>
   <ul class="ingredients">
-    <li><span>Leche</span><span data-q="100" data-u="ml">100 ml</span></li>
-    <li><span>Harina manitoba (de fuerza)</span><span data-q="20" data-u="g">20 g</span></li>
+    <li data-ver="originale"><span>Leche</span><span data-q="100" data-u="ml">100 ml</span></li>
+    <li data-ver="alto"><span>Leche</span><span data-q="85" data-u="ml">85 ml</span></li>
+    <li data-ver="originale"><span>Harina manitoba (de fuerza)</span><span data-q="20" data-u="g">20 g</span></li>
+    <li data-ver="alto"><span>Harina manitoba (de fuerza)</span><span data-q="17" data-u="g">17 g</span></li>
   </ul>
   <p class="group">Masa</p>
   <ul class="ingredients">
-    <li><span>Harina manitoba (de fuerza)</span><span data-q="375" data-u="g">375 g</span></li>
-    <li><span>Azúcar</span><span data-q="60" data-u="g">60 g</span></li>
-    <li><span>Levadura seca de panadería (o 18 g de fresca por molde)</span><span data-q="5" data-u="g">5 g</span></li>
+    <li data-ver="originale"><span>Harina manitoba (de fuerza)</span><span data-q="375" data-u="g">375 g</span></li>
+    <li data-ver="alto"><span>Harina manitoba (de fuerza)</span><span data-q="320" data-u="g">320 g</span></li>
+    <li data-ver="originale"><span>Azúcar</span><span data-q="60" data-u="g">60 g</span></li>
+    <li data-ver="alto"><span>Azúcar</span><span data-q="50" data-u="g">50 g</span></li>
+    <li data-ver="originale"><span>Levadura seca de panadería (o 18 g de fresca por molde)</span><span data-q="5" data-u="g">5 g</span></li>
+    <li data-ver="alto"><span>Levadura seca de panadería (o 15 g de fresca por molde)</span><span data-q="4" data-u="g">4 g</span></li>
     <li><span>Sal fina</span><span data-q="0.5" data-u="cucharadita|cucharaditas">½ cucharadita</span></li>
-    <li><span>Leche tibia (unos 30 °C)</span><span data-q="160" data-u="ml">160 ml</span></li>
-    <li><span>Mantequilla derretida</span><span data-q="60" data-u="g">60 g</span></li>
+    <li data-ver="originale"><span>Leche tibia (unos 30 °C)</span><span data-q="160" data-u="ml">160 ml</span></li>
+    <li data-ver="alto"><span>Leche tibia (unos 30 °C)</span><span data-q="130" data-u="ml">130 ml</span></li>
+    <li data-ver="originale"><span>Mantequilla derretida</span><span data-q="60" data-u="g">60 g</span></li>
+    <li data-ver="alto"><span>Mantequilla derretida</span><span data-q="50" data-u="g">50 g</span></li>
     <li><span>Huevo</span><span data-q="1" data-u="huevo|huevos" data-int>1 huevo</span></li>
   </ul>
   <p class="group">Para pintar</p>
@@ -63,27 +76,29 @@
 
   <h2>Preparación</h2>
   <ol class="steps">
-    <li class="key"><span><b>El tangzhong</b>En un cazo mezcla con unas varillas <span class="qty" data-q="100" data-u="ml">100 ml</span> de leche y <span class="qty" data-q="20" data-u="g">20 g</span> de harina hasta que no queden grumos. Ponlo a fuego medio-bajo y remueve sin parar un par de minutos, hasta que se convierta en una cremita espesa, como una polenta blanda. Retíralo del fuego, pásalo a un bol y deja que se enfríe.</span></li>
-    <li><span><b>Mantequilla y líquidos</b>Derrite <span class="qty" data-q="60" data-u="g">60 g</span> de mantequilla y deja que se temple. En una jarra bate juntos <span class="qty" data-q="160" data-u="ml">160 ml</span> de leche tibia (unos 30 °C, apenas caliente al dedo), la mantequilla derretida y <span class="qty" data-q="1" data-u="huevo|huevos" data-int>1 huevo</span>.</span></li>
-    <li><span><b>Los ingredientes secos</b>En el bol de la amasadora pon <span class="qty" data-q="375" data-u="g">375 g</span> de harina, <span class="qty" data-q="60" data-u="g">60 g</span> de azúcar y <span class="qty" data-q="5" data-u="g">5 g</span> de levadura seca (si usas fresca, desmenúzala en la leche del paso anterior). No añadas todavía la sal.</span></li>
-    <li data-ver="mano"><span><b>Los ingredientes secos</b>En un bol grande pon <span class="qty" data-q="375" data-u="g">375 g</span> de harina, <span class="qty" data-q="60" data-u="g">60 g</span> de azúcar y <span class="qty" data-q="5" data-u="g">5 g</span> de levadura seca (si usas fresca, desmenúzala en la leche del paso anterior). No añadas todavía la sal.</span></li>
-    <li><span><b>Empieza a amasar</b>Vierte en el bol los líquidos y el tangzhong ya frío y amasa con el gancho a velocidad baja, hasta que la harina lo haya absorbido todo.</span></li>
+    <li class="key"><span><b>El tangzhong</b>En un cazo mezcla con unas varillas <span class="qty" data-ver="originale" data-q="100" data-u="ml">100 ml</span><span class="qty" data-ver="alto" data-q="85" data-u="ml">85 ml</span> de leche y <span class="qty" data-ver="originale" data-q="20" data-u="g">20 g</span><span class="qty" data-ver="alto" data-q="17" data-u="g">17 g</span> de harina hasta que no queden grumos. Ponlo a fuego medio-bajo y remueve sin parar un par de minutos, hasta que se convierta en una cremita espesa, como una polenta blanda. Retíralo del fuego, pásalo a un bol y deja que se enfríe.</span></li>
+    <li><span><b>Mantequilla y líquidos</b>Derrite <span class="qty" data-ver="originale" data-q="60" data-u="g">60 g</span><span class="qty" data-ver="alto" data-q="50" data-u="g">50 g</span> de mantequilla y deja que se temple. En una jarra bate juntos <span class="qty" data-ver="originale" data-q="160" data-u="ml">160 ml</span><span class="qty" data-ver="alto" data-q="130" data-u="ml">130 ml</span> de leche tibia (unos 30 °C, apenas caliente al dedo), la mantequilla derretida y <span class="qty" data-q="1" data-u="huevo|huevos" data-int>1 huevo</span>.</span></li>
+    <li data-ver="planetaria"><span><b>Los ingredientes secos</b>En el bol de la amasadora pon <span class="qty" data-ver="originale" data-q="375" data-u="g">375 g</span><span class="qty" data-ver="alto" data-q="320" data-u="g">320 g</span> de harina, <span class="qty" data-ver="originale" data-q="60" data-u="g">60 g</span><span class="qty" data-ver="alto" data-q="50" data-u="g">50 g</span> de azúcar y <span class="qty" data-ver="originale" data-q="5" data-u="g">5 g</span><span class="qty" data-ver="alto" data-q="4" data-u="g">4 g</span> de levadura seca (si usas fresca, desmenúzala en la leche del paso anterior). No añadas todavía la sal.</span></li>
+    <li data-ver="mano"><span><b>Los ingredientes secos</b>En un bol grande pon <span class="qty" data-ver="originale" data-q="375" data-u="g">375 g</span><span class="qty" data-ver="alto" data-q="320" data-u="g">320 g</span> de harina, <span class="qty" data-ver="originale" data-q="60" data-u="g">60 g</span><span class="qty" data-ver="alto" data-q="50" data-u="g">50 g</span> de azúcar y <span class="qty" data-ver="originale" data-q="5" data-u="g">5 g</span><span class="qty" data-ver="alto" data-q="4" data-u="g">4 g</span> de levadura seca (si usas fresca, desmenúzala en la leche del paso anterior). No añadas todavía la sal.</span></li>
+    <li data-ver="planetaria"><span><b>Empieza a amasar</b>Vierte en el bol los líquidos y el tangzhong ya frío y amasa con el gancho a velocidad baja, hasta que la harina lo haya absorbido todo.</span></li>
     <li data-ver="mano"><span><b>Empieza a amasar</b>Haz un hueco en la harina, vierte los líquidos y el tangzhong ya frío y mezcla con una espátula o una cuchara de madera, del centro hacia fuera, hasta que no quede harina seca. Sale una masa blanda y pegajosa: así tiene que ser.</span></li>
-    <li class="key"><span><b>La sal y el amasado</b>Añade <span class="qty" data-q="0.5" data-u="cucharadita|cucharaditas">½ cucharadita</span> de sal y amasa a velocidad media unos 8 minutos, hasta que la masa esté lisa, elástica y se despegue de las paredes. Al principio está pegajosa: no añadas harina.</span></li>
+    <li data-ver="planetaria" class="key"><span><b>La sal y el amasado</b>Añade <span class="qty" data-q="0.5" data-u="cucharadita|cucharaditas">½ cucharadita</span> de sal y amasa a velocidad media unos 8 minutos, hasta que la masa esté lisa, elástica y se despegue de las paredes. Al principio está pegajosa: no añadas harina.</span></li>
     <li data-ver="mano" class="key"><span><b>La sal y el amasado</b>Vuelca la masa sobre la mesa limpia, sin harina, y espolvorea encima <span class="qty" data-q="0.5" data-u="cucharadita|cucharaditas">½ cucharadita</span> de sal. Amasa 12–15 minutos: estira la masa empujándola hacia delante con la palma, dóblala sobre sí misma, gírala un cuarto de vuelta y vuelve a empezar. Al principio se pega a las manos y a la mesa: ayúdate con una rasqueta y no añadas harina. Está lista cuando está lisa y, al estirar un trocito, forma una película fina sin romperse enseguida.</span></li>
     <li><span><b>Primer levado</b>Pon la masa en un bol, tápalo con un plato o con film y déjalo 60 minutos en un sitio templado (por ejemplo en el horno apagado con la luz encendida).</span></li>
-    <li><span><b>Tres bolitas</b>Vuelca la masa sobre la mesa y divídela en 3 trozos iguales, de unos 260 g cada uno (pésalos con la báscula). Bolea cada trozo, tápalos con film y déjalos reposar 5 minutos.</span></li>
+    <li><span><b>Tres bolitas</b>Vuelca la masa sobre la mesa y divídela en 3 trozos iguales, de unos <span data-ver="originale">260</span><span data-ver="alto">230</span> g cada uno (pésalos con la báscula). Bolea cada trozo, tápalos con film y déjalos reposar 5 minutos.</span></li>
     <li class="key"><span><b>Pliegue en tres</b>Con el rodillo estira una bolita en un óvalo de unos 30×12 cm, con el lado largo en vertical delante de ti. Dobla el tercio de arriba hacia el centro y presiónalo con la muñeca; luego dobla encima el tercio de abajo y presiónalo también. Sale un rectángulo de tres capas.</span></li>
     <li class="key"><span><b>Enrolla</b>Gira el rectángulo 90° y enróllalo apretado empezando por el lado corto de arriba, como un pequeño strudel. Pellizca bien el cierre con los dedos para que no se abra en el horno. Repite el pliegue y el enrollado con las otras dos bolitas.</span></li>
-    <li><span><b>Al molde</b>Coge un molde de pan o de bizcocho de unos 28×14 cm, antiadherente o forrado con papel de horno. Pon dentro los tres rollos uno al lado del otro, con el cierre hacia abajo.</span></li>
-    <li><span><b>Segundo levado</b>Tapa el molde con un paño y deja levar 60 minutos en un sitio templado: los rollos se hinchan y llegan más o menos al borde del molde. En el último cuarto de hora enciende el horno a 180 °C arriba y abajo (160 °C con ventilador).</span></li>
+    <li><span><b>Al molde</b>Coge un molde de pan o de bizcocho <span data-ver="originale">de unos 28×14 cm</span><span data-ver="alto">alto de 21×11,5×11 cm</span>, antiadherente o forrado con papel de horno. Pon dentro los tres rollos uno al lado del otro, con el cierre hacia abajo.</span></li>
+    <li><span><b>Segundo levado</b>Tapa el molde con un paño y deja levar 60 minutos en un sitio templado: los rollos se hinchan y <span data-ver="originale">llegan más o menos al borde del molde.</span><span data-ver="alto">llegan a 1–2 cm del borde del molde. Si después de 60 minutos siguen bajos, espera otros 10–15.</span> En el último cuarto de hora enciende el horno a 180 °C arriba y abajo (160 °C con ventilador).</span></li>
     <li><span><b>Pinta</b>Bate <span class="qty" data-q="1" data-u="huevo|huevos" data-int>1 huevo</span> con <span class="qty" data-q="1" data-u="cucharada|cucharadas">1 cucharada</span> de leche y pinta la superficie con cuidado, sin aplastar la masa.</span></li>
-    <li class="key"><span><b>Cocción</b>Hornea en la parte baja del horno unos 30 minutos. A mitad de cocción, cuando la superficie ya está dorada, cúbrela con papel de aluminio para que no se oscurezca demasiado.</span></li>
+    <li class="key"><span><b>Cocción</b>Hornea en la parte baja del horno <span data-ver="originale">unos 30 minutos.</span><span data-ver="alto">unos 35 minutos: el pan es más alto y el calor tarda más en llegar al centro. Si tienes termómetro, el centro debe marcar 92–94 °C.</span> A mitad de cocción, cuando la superficie ya está dorada, cúbrela con papel de aluminio para que no se oscurezca demasiado.</span></li>
     <li><span><b>Enfriado</b>Saca el pan y déjalo 5 minutos en el molde, luego desmóldalo y deja que se enfríe del todo sobre una rejilla: así la base no se humedece. Córtalo solo cuando esté frío.</span></li>
   </ol>
 
   <h2>Notas</h2>
   <div class="note">
+    <p data-ver="alto">Cantidades para el molde de 21×11,5×11 cm: calculadas a partir del volumen (unos 2,6 litros), no están en la receta de Stefano Cavada. Es más o menos el 85% de la masa original, con el huevo entero y un poco menos de leche para compensar.</p>
+    <p data-ver="alto">Si el molde tiene tapa y quieres un pan cuadrado, ciérralo cuando la masa esté a unos 2 cm del borde; no hace falta pintarlo ni usar aluminio. Engrasa también el interior de la tapa.</p>
     <p>El tangzhong retiene más agua en la masa: por eso el pan se mantiene tierno durante días.</p>
     <p data-ver="mano">A mano la masa cuesta más porque es rica y blanda: si a los pocos minutos está demasiado pegajosa, para 5 minutos tapada y luego sigue, se vuelve más fácil.</p>
     <p>El vídeo es el shokupan de @ilpugliesechecucina: misma técnica, cantidades distintas y un pan más grande (475 g de harina, 8 g de levadura fresca, 80 g de mantequilla blanda).</p>
@@ -99,7 +114,7 @@
 </div>
 <script src="../spesa.js?v=2"></script>
 <script src="../porzioni.js?v=4"></script>
-<script src="../versioni.js?v=3"></script>
+<script src="../versioni.js?v=4"></script>
 <script src="../archivia.js?v=2"></script>
 <script src="../commenti.js?v=2"></script>
 </body>
