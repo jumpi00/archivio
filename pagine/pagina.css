@@ -193,6 +193,20 @@ body > .skiptranslate, iframe.skiptranslate, .goog-te-banner-frame, #goog-gt-tt,
 body { top: 0 !important; }
 font[style*="background-color"] { background: none !important; box-shadow: none !important; }
 
+/* pagine/condividi.js: contenitori per la stampa a due colonne, invisibili sullo schermo */
+.stampa-corpo, .stampa-sx, .stampa-dx { display: contents; }
+
+/* pagine/condividi.js: scelta una/due colonne prima di stampare */
+.stampa-popup { width: min(360px, calc(100vw - 32px)); padding: 20px; border: 1.5px solid var(--ink); border-radius: 12px; background: var(--bg); color: var(--ink); font: inherit; text-align: center; }
+.stampa-popup::backdrop { background: rgba(17,17,17,.35); }
+.stampa-popup p { margin: 0 0 14px; font-weight: 500; }
+.stampa-scelte { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stampa-scelte button { display: grid; justify-items: center; gap: 12px; padding: 18px 8px 14px; font: inherit; font-size: 14px; line-height: 1.35; color: var(--ink); background: var(--panel); border: 1.5px solid var(--line); border-radius: 10px; cursor: pointer; }
+.stampa-scelte button:hover, .stampa-scelte button[aria-pressed="true"] { border-color: var(--ink); }
+.stampa-scelte svg { width: 48px; height: 60px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.stampa-scelte small { display: block; font-size: 12px; color: var(--ink2); }
+.stampa-annulla { margin-top: 14px; padding: 4px 8px; font: inherit; font-size: 13px; color: var(--ink2); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
 /* Stampa (pulsante in condividi.js): solo la ricetta, con porzioni e versione scelte */
 @media print {
   @page { margin: 14mm; }
@@ -211,4 +225,40 @@ font[style*="background-color"] { background: none !important; box-shadow: none 
   ul.ingredients li, ol.steps li, .note { break-inside: avoid; }
   h2 { break-after: avoid; margin-top: 24px; }
   a { text-decoration: none; }
+  .stampa-popup { display: none !important; }
+
+  /* due colonne: in alto titolo, foto e dati; sotto ingredienti e note a sinistra, procedimento a destra */
+  .stampa-2 body { font-size: 8.5pt; line-height: 1.35; }
+  .stampa-2 .stampa-corpo { display: block; clear: both; padding-top: 12px; }
+  .stampa-2 .stampa-sx { display: block; float: left; clear: left; width: 36%; }
+  .stampa-2 .stampa-dx { display: block; float: right; clear: right; width: 61%; }
+  .stampa-2 .stampa-corpo h2 { margin: 0 0 6px; }
+  .stampa-2 .stampa-dx ~ .stampa-sx h2, .stampa-2 .stampa-corpo * ~ h2 { margin-top: 16px; }
+  .stampa-2 h1 { font-size: 18pt; margin: 4px 0 2px; }
+  .stampa-2 header { padding: 8px 0; border-bottom: 1.5px solid var(--ink); }
+  .stampa-2 .sub, .stampa-2 .facts dd, .stampa-2 .note, .stampa-2 .resa { font-size: 8.5pt; }
+  .stampa-2 figure.hero { float: left; width: 4.6cm; margin: 10px 8mm 0 0; }
+  .stampa-2 figure.hero img { width: 100%; height: 3.4cm; }
+  .stampa-2 figure.hero figcaption { font-size: 8pt; }
+  .stampa-2 .field-label:has(+ .versioni) { display: none; }
+  .stampa-2 .versioni { margin: 10px 0 0; overflow: hidden; }
+  .stampa-2 .versioni button.active { font-size: 9pt; }
+  .stampa-2 .versioni button.active small { display: inline; font-size: 9pt; margin-left: 6px; }
+  .stampa-2 .facts { margin-top: 10px; overflow: hidden; border-bottom: 0; }
+  .stampa-2 .facts div { flex-basis: 80px; padding: 4px 0; }
+  .stampa-2 .porzioni { margin-bottom: 6px; }
+  .stampa-2 select.field { margin-bottom: 6px; padding: 2px 0; border: 0; background: none; font-size: 8pt; }
+  .stampa-2 .stepper output, .stampa-2 .stepper .campo { padding: 0; text-align: left; justify-content: flex-start; height: auto; }
+  .stampa-2 .stepper input { height: auto; }
+  .stampa-2 .group { margin: 10px 0 4px; font-size: 9pt; break-after: avoid; }
+  .stampa-2 ul.ingredients li { padding: 3px 8px; gap: 8px; }
+  .stampa-2 ul.ingredients.check small { font-size: 8pt; }
+  /* passaggi non a griglia: Safari spezzava le righe a fine pagina */
+  .stampa-2 ol.steps li { display: block; position: relative; margin: 0; padding: 5px 6px 5px 30px; }
+  .stampa-2 ol.steps li[hidden] { display: none; }
+  .stampa-2 ol.steps li::before { position: absolute; left: 6px; }
+  .stampa-2 .note { border: 0; padding: 0; break-inside: auto; }
+  .stampa-2 .note p { margin-bottom: 6px; break-inside: avoid; }
+  .stampa-2 .swap li { grid-template-columns: 1fr; padding: 4px 0; }
+  .stampa-2 .source { clear: both; margin: 0; padding-top: 12px; font-size: 8pt; }
 }
