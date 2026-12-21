@@ -18,6 +18,7 @@
     url         percorso della pagina, oppure un link esterno; vuoto = pagina non ancora creata
     description testo mostrato nel pannello di dettaglio
     tags        lista di etichette (servono per filtri e ricerca)
+    soloIt      true se la pagina esiste solo in italiano (niente nome.en.html e nome.es.html)
     related     lista di id di altre voci collegate
 */
 window.HUB = {
@@ -265,6 +266,30 @@ window.HUB = {
       description: "Il pane al latte giapponese di Stefano Cavada: tangzhong, tre rotoli affiancati nello stampo, pane alto e soffice per giorni. Scegli lo stampo (28×14 originale o 21×11,5×11) e se impastare con la planetaria o a mano. Tra le risorse il video dello shokupan di @ilpugliesechecucina.",
       tags: ["Pane", "Lievitati", "Forno", "Colazione"],
       related: ["pane-ticinese", "lemon-rolls-cambrea"]
+    },
+    {
+      id: "santo-stefano-2026",
+      title: "Menù di Santo Stefano 2026",
+      category: "Menù",
+      subtitle: "26 dicembre · 16 persone",
+      date: "2026-12-21",
+      url: "pagine/ricette/santo-stefano-2026.html",
+      soloIt: true,
+      description: "Hugo, sette antipasti, roselline allo zafferano su ragù e palline di Natale al cioccolato. Con il contatore delle persone, le ricette di ogni piatto, le cose da fare giorno per giorno, la lista della spesa e l'attrezzatura.",
+      tags: ["Natale", "Antipasto", "Primo", "Dolce", "Senza glutine"],
+      related: ["natale-2026"]
+    },
+    {
+      id: "natale-2026",
+      title: "Menù di Natale 2026",
+      category: "Menù",
+      subtitle: "25 dicembre · 14 persone",
+      date: "2026-12-21",
+      url: "pagine/ricette/natale-2026.html",
+      soloIt: true,
+      description: "Spritz veneziano, sette antipasti, lasagne, carne e panettone con due creme. Con il contatore delle persone, le ricette di ogni piatto, le cose da fare giorno per giorno, la lista della spesa e l'attrezzatura.",
+      tags: ["Natale", "Antipasto", "Primo", "Dolce", "Senza glutine"],
+      related: ["santo-stefano-2026"]
     }
   ]
 };

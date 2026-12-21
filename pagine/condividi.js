@@ -7,7 +7,7 @@
   - Aggiunge un pulsante "Stampa": chiede se stampare su una o due colonne (due = meno carta), poi stampa
     la ricetta con le porzioni e la versione scelte (lo stile di stampa è in fondo a pagina.css).
     L'ultima scelta resta salvata: vale anche se stampi dal menu del browser (Cmd+P), che non può chiedere.
-  Per usarlo: <script src="../condividi.js?v=5"></script> dentro <head>, prima di pagina.css.
+  Per usarlo: <script src="../condividi.js?v=6"></script> dentro <head>, prima di pagina.css.
 */
 (() => {
   let owner = false;
@@ -41,7 +41,7 @@
     const body = document.createElement("div");
     body.className = "stampa-corpo";
     const first = [...page.children].find(el => el.tagName === "H2");
-    if (first) {
+    if (first && !document.querySelector(".stampa-corpo")) { // le pagine menù li hanno già, uno per piatto
       const secs = [];
       for (let el = first; el && el.id !== "commenti" && !el.matches(".source, .archivia"); el = el.nextElementSibling) {
         if (el.tagName === "H2" && el.nextElementSibling?.matches(".tags")) break;

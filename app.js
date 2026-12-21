@@ -7,7 +7,7 @@
   const trItem = i => {
     const x = TR && TR.items[i.id];
     if (!x) return i;
-    const url = /^pagine\/ricette\/[^/]+\.html$/.test(i.url || "") ? i.url.replace(/\.html$/, `.${LANG}.html`) : i.url;
+    const url = !i.soloIt && /^pagine\/ricette\/[^/]+\.html$/.test(i.url || "") ? i.url.replace(/\.html$/, `.${LANG}.html`) : i.url;
     return { ...i, ...x, url, category: TR.categories[i.category] || i.category, tags: (i.tags || []).map(t => TR.tags[t] || t) };
   };
   const { title } = window.HUB;

@@ -14,6 +14,14 @@
     data-passo="10" data-min="50"                      facoltativo: si conta in grammi (es. lo yogurt che hai), a passi di 10,
                                                        e il numero si può anche scrivere a mano; data-base = grammi della ricetta
     <span data-conta="0.04">10</span>                  un numero derivato (es. pancake = grammi × 0,04), intero e minimo 1
+    data-max="40"                                      facoltativo: numero massimo (di base 20)
+    data-scelte="14:a tavola|18:spesa"          facoltativo: pulsanti rapidi accanto al contatore
+  Menù (più ricette nella stessa pagina, ognuna con le sue porzioni):
+    <div data-per="8"> … </div>                        le dosi qui dentro sono quelle della fonte, per 8 persone
+    data-per="7" data-intero                           solo dosi intere (es. uno stampo ogni 7 persone)
+    data-fisso                                         dosi che non cambiano con le persone
+    <span data-dosi></span>                            quante dosi intere servono
+  A ogni cambio parte l'evento "porzioni" su document (lo usa menu.js).
   e in fondo alla pagina <script src="../porzioni.js?v=1"></script>, dopo spesa.js.
 */
 (() => {
@@ -23,7 +31,7 @@
   const precise = "preciso" in box.dataset;
   const key = "hub.porzioni." + location.pathname;
   const passo = +box.dataset.passo || 0;           // modalità grammi
-  const min = passo ? +box.dataset.min || passo : 1, max = passo ? base * 10 : 20;
+  const min = passo ? +box.dataset.min || passo : 1, max = +box.dataset.max || (passo ? base * 10 : 20);
   let n = base;
   try { n = +localStorage.getItem(key) || base; } catch {}
 
@@ -47,11 +55,28 @@
     return r.map(frac).join("–") + (one ? " " + (last > 1 ? many : one) : "");
   }
 
+  // di quanto moltiplicare una dose
+  function factor(el) {
+    if (el.closest("[data-fisso]")) return 1;
+    const z = el.closest("[data-per]");
+    if (!z) return n / base;
+    const f = n / +z.dataset.per;
+    return "intero" in z.dataset ? Math.ceil(f - 0.01) : f;
+  }
+  window.hubFattore = factor;
+
   const T = d => (window.t || (x => x.it))(d);
   const label = box.dataset.label || T({ it: "Porzioni", en: "Servings", es: "Raciones" });
   box.innerHTML = `<span class="field-label">${label}</span>
     <div class="stepper"><button type="button" aria-label="${T({ it: "Meno", en: "Fewer", es: "Menos" })}">−</button>${passo ? `<label class="campo"><input type="number" inputmode="numeric" min="${min}" max="${max}" step="${passo}" aria-label="${label}"><span class="unita">g</span></label>` : "<output></output>"}<button type="button" aria-label="${T({ it: "Più", en: "More", es: "Más" })}">+</button></div>`;
   const [minus, plus] = box.querySelectorAll("button");
+  const rapidi = (box.dataset.scelte || "").split("|").filter(Boolean).map(s => {
+    const [v, testo] = s.split(":"), b = document.createElement("button");
+    b.type = "button"; b.className = "rapido"; b.textContent = v + " " + testo;
+    b.addEventListener("click", () => { n = +v; render(); });
+    box.append(b);
+    return [+v, b];
+  });
   const out = box.querySelector("output, input");
 
   // il campo grammi è largo quanto il numero, così numero + "g" restano centrati
@@ -63,8 +88,11 @@
     plus.disabled = n >= max;
     document.querySelectorAll("[data-porzioni]").forEach(el => el.textContent = n);
     document.querySelectorAll("[data-conta]").forEach(el => el.textContent = Math.max(1, Math.round(n * +el.dataset.conta)));
-    document.querySelectorAll("[data-q]").forEach(el => el.textContent = fmt(el, n / base));
+    document.querySelectorAll("[data-q]").forEach(el => el.textContent = fmt(el, factor(el)));
+    document.querySelectorAll("[data-dosi]").forEach(el => el.textContent = factor(el));
+    rapidi.forEach(([v, b]) => b.setAttribute("aria-pressed", v === n));
     try { n === base ? localStorage.removeItem(key) : localStorage.setItem(key, n); } catch {}
+    document.dispatchEvent(new Event("porzioni"));
   }
   const step = passo || 1;
   // con i grammi, − e + portano al multiplo di 10 più vicino (173 → 170 / 180)

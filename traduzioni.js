@@ -6,8 +6,9 @@
 */
 window.HUB_TR = {
   en: {
-    categories: { "Ricetta": "Recipe" },
+    categories: { "Ricetta": "Recipe", "Menù": "Menu" },
     tags: {
+      "Natale": "Christmas", "Antipasto": "Starter",
       "Branzino": "Sea bass", "Cannella": "Cinnamon", "Cocco": "Coconut", "Colazione": "Breakfast", "Curry": "Curry",
       "Di famiglia": "Family recipe", "Dolce": "Dessert", "Facile": "Easy", "Forno": "Oven", "India": "India",
       "Inverno": "Winter", "Legumi": "Legumes", "Lievitati": "Yeasted", "Lime": "Lime", "Limone": "Lemon",
@@ -19,6 +20,10 @@ window.HUB_TR = {
       "Crema": "Custard", "Pinoli": "Pine nuts", "Yogurt": "Yogurt", "Padella": "Pan-fried"
     },
     items: {
+      "natale-2026": { title: "Christmas menu 2026", subtitle: "25 December · 14 people · in Italian",
+        description: "The 25 December menu with a people counter, recipes, day-by-day to-dos, shopping list and equipment. The page is in Italian only." },
+      "santo-stefano-2026": { title: "Boxing Day menu 2026", subtitle: "26 December · 16 people · in Italian",
+        description: "The 26 December menu with a people counter, recipes, day-by-day to-dos, shopping list and equipment. The page is in Italian only." },
       "burfi-cocco-pistacchio": { title: "Coconut and pistachio burfi", subtitle: "Indian sweet · 45 min",
         description: "Hebbar's Kitchen's nariyal barfi, translated, less sweet and topped with chopped pistachios. Quantities worked out for the IKEA dish you pick." },
       "lemon-rolls-cambrea": { title: "Lemon rolls · Cambrea Bakes", subtitle: "Lemon rolls · 2 h 30",
@@ -66,8 +71,9 @@ window.HUB_TR = {
     }
   },
   es: {
-    categories: { "Ricetta": "Receta" },
+    categories: { "Ricetta": "Receta", "Menù": "Menú" },
     tags: {
+      "Natale": "Navidad", "Antipasto": "Entrante",
       "Branzino": "Lubina", "Cannella": "Canela", "Cocco": "Coco", "Colazione": "Desayuno", "Curry": "Curry",
       "Di famiglia": "De familia", "Dolce": "Dulce", "Facile": "Fácil", "Forno": "Horno", "India": "India",
       "Inverno": "Invierno", "Legumi": "Legumbres", "Lievitati": "Masas fermentadas", "Lime": "Lima", "Limone": "Limón",
@@ -79,6 +85,10 @@ window.HUB_TR = {
       "Crema": "Crema", "Pinoli": "Piñones", "Yogurt": "Yogur", "Padella": "En sartén"
     },
     items: {
+      "natale-2026": { title: "Menú de Navidad 2026", subtitle: "25 de diciembre · 14 personas · en italiano",
+        description: "El menú del 25 de diciembre con contador de personas, recetas, tareas día a día, lista de la compra y utensilios. La página está solo en italiano." },
+      "santo-stefano-2026": { title: "Menú de San Esteban 2026", subtitle: "26 de diciembre · 16 personas · en italiano",
+        description: "El menú del 26 de diciembre con contador de personas, recetas, tareas día a día, lista de la compra y utensilios. La página está solo en italiano." },
       "burfi-cocco-pistacchio": { title: "Burfi de coco y pistacho", subtitle: "Dulce indio · 45 min",
         description: "El nariyal barfi de Hebbar's Kitchen, traducido, menos dulce y con pistacho picado por encima. Cantidades calculadas para la fuente de IKEA que elijas." },
       "lemon-rolls-cambrea": { title: "Lemon rolls · Cambrea Bakes", subtitle: "Rollos de limón · 2 h 30",
