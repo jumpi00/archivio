@@ -142,6 +142,17 @@ body.sheet-open .scrim { opacity: 1; pointer-events: auto; }
 .rel span { display: block; }
 .rel small { display: block; font-size: 12px; font-style: italic; color: var(--ink2); }
 .sheet .tags .tag { cursor: pointer; }
+/* passaggi per cucinare (data.js: passaggi) */
+.passaggi h6 { margin: 18px 0 4px; font-size: 14px; font-weight: 500; }
+.passaggi ol { list-style: none; margin: 0; padding: 0; }
+.passaggi li { border-bottom: 1px solid var(--line); }
+.passaggi label { display: grid; grid-template-columns: 18px 22px 1fr; gap: 10px; padding: 10px 0; font-size: 14px; line-height: 1.45; cursor: pointer; }
+.passaggi input { width: 16px; height: 16px; margin: 2px 0 0; accent-color: var(--ink); cursor: pointer; }
+.passaggi .n { color: var(--ink2); }
+.passaggi b { font-weight: 500; }
+.passaggi small { display: block; margin-top: 2px; font-size: 13px; color: var(--ink2); }
+.passaggi label:has(:checked) { opacity: .45; }
+.passaggi label:has(:checked) b { text-decoration: line-through; }
 .help code { font-size: 13px; background: color-mix(in srgb, var(--ink) 8%, transparent); padding: 1px 5px; border-radius: 4px; }
 .help ol { padding-left: 20px; font-size: 14px; line-height: 1.7; }
 .help pre { font: 12px/1.5 var(--font); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; }

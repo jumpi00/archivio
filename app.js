@@ -248,11 +248,32 @@
       <a class="pill-btn primary" ${i.url ? `href="${esc(i.url)}"${ext ? ' target="_blank" rel="noopener"' : ""}` : 'aria-disabled="true"'}>
         ${ext ? ICON.open : ICON.arrow}${i.url ? (ext ? T({ it: "Apri link", en: "Open link", es: "Abrir enlace" }) : T({ it: "Apri pagina", en: "Open page", es: "Abrir página" })) : T({ it: "Pagina non ancora creata", en: "Page not created yet", es: "Página aún no creada" })}
       </a>
+      ${passaggiBlock(i)}
       ${rel.length ? `<h5>${T({ it: "Collegati", en: "Related", es: "Relacionadas" })}</h5>${rel.map(r => `
         <button class="rel" data-open="${esc(r.id)}">${ICON.arrow}<span>${esc(r.title)}<small>${esc([r.category, r.subtitle].filter(Boolean).join(" · "))}</small></span></button>`).join("")}` : ""}
       ${(i.tags || []).length ? `<h5>${T({ it: "Tag", en: "Tags", es: "Etiquetas" })}</h5><div class="tags" style="--c:${color(i)}">${i.tags.map(t => `<button class="tag" data-filter-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
     `);
   }
+
+  // Passaggi per cucinare, da spuntare: stesse spunte della pagina del menù (pagine/menu.js, lista "fare")
+  const passKey = i => "hub.menu." + new URL(i.url, location.href).pathname;
+  const passDone = i => { try { return new Set(JSON.parse(localStorage.getItem(passKey(i))) || []); } catch { return new Set(); } };
+  const passId = s => "fare/" + s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  function passaggiBlock(i) {
+    if (!i.passaggi) return "";
+    const done = passDone(i);
+    let n = 0;
+    return `<section class="passaggi" data-passaggi="${esc(i.id)}"><h5>${T({ it: "Passaggi per cucinare", en: "Cooking steps", es: "Pasos para cocinar" })}</h5>${i.passaggi.map(g => `
+      <h6>${esc(g.quando)}</h6>
+      <ol>${g.voci.map(([a, b]) => `<li><label><input type="checkbox" value="${passId(a)}"${done.has(passId(a)) ? " checked" : ""}><span class="n">${String(++n).padStart(2, "0")}</span><span><b>${esc(a)}</b>${b ? `<small>${esc(b)}</small>` : ""}</span></label></li>`).join("")}</ol>`).join("")}</section>`;
+  }
+  document.addEventListener("change", e => {
+    const box = e.target.closest("[data-passaggi]");
+    if (!box) return;
+    const i = byId[box.dataset.passaggi], done = passDone(i);
+    e.target.checked ? done.add(e.target.value) : done.delete(e.target.value);
+    try { localStorage.setItem(passKey(i), JSON.stringify([...done])); } catch {}
+  });
 
   const pinField = () => pinStore.get() ? "" : `<label for="archivePin">PIN</label>
       <input id="archivePin" type="password" inputmode="numeric" autocomplete="off" required>`;

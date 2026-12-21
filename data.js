@@ -19,6 +19,8 @@
     description testo mostrato nel pannello di dettaglio
     tags        lista di etichette (servono per filtri e ricerca)
     soloIt      true se la pagina esiste solo in italiano (niente nome.en.html e nome.es.html)
+    passaggi    facoltativo: piano di cucina mostrato nel pannello, [{ quando: "24 dicembre", voci: [["Cosa", "dettaglio"]] }].
+                Le spunte sono le stesse della lista "Cose da fare" nella pagina (menu.js), se i nomi coincidono
     related     lista di id di altre voci collegate
 */
 window.HUB = {
@@ -275,6 +277,38 @@ window.HUB = {
       date: "2026-12-21",
       url: "pagine/ricette/santo-stefano-2026.html",
       soloIt: true,
+      passaggi: [
+        { quando: "24 dicembre: anticipare il più possibile", voci: [
+          ["Ragù delle roselline", "Insieme a quello delle lasagne, in un'altra pentola. In frigo ben coperto."],
+          ["Zucca e flan di zucca", "Cuoci la zucca, poi i flan a bagnomaria. In frigo dentro gli stampini."],
+          ["Gusci delle palline di Natale", "Cuocili, falli raffreddare e chiudili in un contenitore."]
+        ] },
+        { quando: "25 dicembre, sera: circa un'ora e mezza", voci: [
+          ["Palline di Natale", "Crema, montaggio e glassa. In frigo tutta la notte."],
+          ["Lessare uova e patate", "Uova sode con il guscio e patate per le corone, in frigo."],
+          ["Polpettine", "Broccoli, impasto e palline già passate nel pangrattato. In frigo crude e coperte."],
+          ["Cavolo e carote", "Tagliati, con il condimento in un vasetto a parte."],
+          ["Ricotta e frigo", "Ricotta delle roselline a scolare, prosecco al fresco, ghiaccio in freezer."]
+        ] },
+        { quando: "26 dicembre, mattina", voci: [
+          ["Corona piccola senza glutine", "Per prima: montata e cotta prima di aprire la farina."],
+          ["Pasta allo zafferano", "Impasta e lasciala riposare 30 minuti."],
+          ["Roselline", "Ripieno, stesura e forma, come nel reel. Se puoi fatti aiutare: è il lavoro più lungo."],
+          ["Secondo", "Tempi della ricetta scelta: è ancora da decidere."],
+          ["Corone di sfoglia", "25-30 minuti a 180 °C. Buone anche tiepide."],
+          ["Farcire le uova", "Mimosa, tonnate e alla greca. In frigo fino al momento di servire."],
+          ["Finocchi e arance", "Affettati e tenuti separati, senza condimento."]
+        ] },
+        { quando: "26 dicembre, all'ultimo", voci: [
+          ["Polpettine in forno", "10-12 minuti a 200 °C."],
+          ["Flan e fonduta", "Scalda i flan, sciogli il pecorino nella panna e versala sopra."],
+          ["Condire le insalate", "Finocchi e arance, poi cavolo e carote."],
+          ["Mazza frissa", "Per ultima, 20 minuti prima di servirla. Prima il pentolino con la farina di mais."],
+          ["Hugo", "Bicchiere per bicchiere. Analcolico per le bambine."],
+          ["Primo", "Scalda il ragù, prepara il risotto della persona celiaca nel suo pentolino, poi cuoci le roselline."],
+          ["Dolce", "Tira fuori le palline 20 minuti prima. Per la persona celiaca il panettone senza glutine."]
+        ] }
+      ],
       description: "Hugo, sette antipasti, roselline allo zafferano su ragù e palline di Natale al cioccolato. Con il contatore delle persone, le ricette di ogni piatto, le cose da fare giorno per giorno, la lista della spesa e l'attrezzatura.",
       tags: ["Natale", "Antipasto", "Primo", "Dolce", "Senza glutine"],
       related: ["natale-2026"]
@@ -287,6 +321,39 @@ window.HUB = {
       date: "2026-12-21",
       url: "pagine/ricette/natale-2026.html",
       soloIt: true,
+      passaggi: [
+        { quando: "24 dicembre: cucinare in anticipo", voci: [
+          ["Ragù", "Per primo, perché cuoce da solo. Fanne in più per le mini pie (circa 550 g) e lascialo raffreddare."],
+          ["Teglia piccola di lasagne senza glutine", "Besciamella con maizena, montata prima di aprire la farina. In frigo coperta, da cuocere domani."],
+          ["Mini pie senza glutine", "Formata nel suo stampino e messa in frigo cruda."],
+          ["Lessare patate, carote, piselli e uova", "Le patate degli sformati in una pentola con la buccia, il resto a cubetti per l'insalata russa."],
+          ["Sformati", "Montali con le patate ancora tiepide e cuocili già oggi, compreso quello delle bambine. Domani si scaldano e basta."],
+          ["Lasagne grandi", "Besciamella e montaggio. In frigo coperte, crude."],
+          ["Patè di fegatini", "Dopo il frullatore, pellicola a contatto e frigo: domani è più buono."],
+          ["Insalata russa", "Maionese, poi unisci le verdure quando sono fredde."],
+          ["Mini pie", "Con il ragù ormai freddo. In frigo crude, si cuociono domani."],
+          ["Crema al limone e crema al mascarpone", "In due ciotole coperte, in frigo."],
+          ["Polenta e ricotta", "Taglia la polenta a quadrotti e metti la ricotta a scolare in frigo."],
+          ["Carne", "Quello che si può anticipare dipende dalla ricetta: è ancora da scegliere."],
+          ["Frigo e tavola", "Prosecco, Select e soda al fresco, ghiaccio in freezer, tavola apparecchiata."]
+        ] },
+        { quando: "25 dicembre, mattina", voci: [
+          ["Fuori dal frigo", "Lasagne e carne circa un'ora prima di infornarle."],
+          ["Carne in forno", "Tempi della ricetta scelta. Se hai un forno solo, decidi da qui l'orario di tutto il resto."],
+          ["Mousse", "Ricotta e limone per i crostini, prosciutto e ricotta per le bambine."],
+          ["Fagottini", "Prima quello senza glutine. Farciti e cotti stamattina: il giorno prima la sfoglia si ammorbidisce."],
+          ["Cuocere le mini pie", "Prima quella senza glutine, poi le altre, circa 25 minuti a 180 °C."],
+          ["Crostini di polenta", "Circa 15-20 minuti a 200 °C. Si farciscono all'ultimo."]
+        ] },
+        { quando: "25 dicembre, all'ultimo", voci: [
+          ["Lasagne in forno", "Entrano quando vi sedete per gli antipasti. Quelle senza glutine nella loro teglia, sul ripiano sopra."],
+          ["Scaldare gli sformati", "Pochi minuti, poi tagliali a fette."],
+          ["Farcire i crostini", "Patè su metà, ricotta con menta e pepe rosa sull'altra metà."],
+          ["Mazza frissa", "Per ultima, 20 minuti prima di servirla. Prima il pentolino con la farina di mais."],
+          ["Spritz", "Preparati bicchiere per bicchiere. Analcolico per le bambine."],
+          ["Dolce", "Prima il panettone senza glutine, con il suo coltello, poi gli altri con le due creme."]
+        ] }
+      ],
       description: "Spritz veneziano, sette antipasti, lasagne, carne e panettone con due creme. Con il contatore delle persone, le ricette di ogni piatto, le cose da fare giorno per giorno, la lista della spesa e l'attrezzatura.",
       tags: ["Natale", "Antipasto", "Primo", "Dolce", "Senza glutine"],
       related: ["santo-stefano-2026"]
