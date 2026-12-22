@@ -37,8 +37,10 @@ ol.steps li { counter-increment: s; display: grid; grid-template-columns: 36px 1
 ol.steps li::before { content: counter(s, decimal-leading-zero); color: var(--c, var(--ink)); font-weight: 500; }
 
 /* avviso glutine, prima degli ingredienti: obbligatorio in ogni ricetta */
-.glutine { margin: 20px 0 0; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 12px; font-size: 14px; }
-.glutine b { display: block; font-weight: 500; }
+.glutine { margin: 20px 0 0; padding: 16px 20px; border-radius: 12px; background: var(--ink); color: var(--bg); font-size: 14px; }
+.glutine b { display: block; margin-bottom: 4px; font-size: 18px; font-weight: 500; line-height: 1.35; }
+.glutine a { color: inherit; }
+.menu .glutine { margin-bottom: 10px; }
 .note { border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; font-size: 14px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { font-size: 12px; padding: 1px 7px; border-radius: 5px; border: 1px solid var(--c, var(--ink2)); color: var(--c, var(--ink)); }
@@ -246,6 +248,7 @@ font[style*="background-color"] { background: none !important; box-shadow: none 
   .back, .links, .spesa-reset, .stepper button, .versioni button:not(.active), #commenti, .archivia, footer.lingua, .tags, h2:has(+ .tags), ul.ingredients.check input { display: none !important; }
   figure.hero { break-inside: avoid; }
   figure.hero img { max-height: 6cm; width: auto; max-width: 100%; }
+  .glutine { background: none; color: var(--ink); border: 2.5px solid var(--ink); break-inside: avoid; }   /* niente fondo nero su carta */
   .stepper, .versioni { border: 0; background: none; }
   .stepper output, .stepper .campo { border: 0; line-height: 1.5; min-width: 0; padding: 0 0 0 6px; }
   .versioni { display: block; margin-bottom: 12px; }
