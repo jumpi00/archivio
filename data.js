@@ -281,10 +281,11 @@ window.HUB = {
         { quando: "24 dicembre: anticipare il più possibile", voci: [
           ["Ragù delle roselline", "Insieme a quello delle lasagne, in un'altra pentola. In frigo ben coperto."],
           ["Zucca e flan di zucca", "Cuoci la zucca, poi i flan a bagnomaria. In frigo dentro gli stampini."],
+          ["Palline senza glutine: le 4 mezze sfere", "Per prime, prima di aprire la farina. In un contenitore solo loro."],
           ["Gusci delle palline di Natale", "Cuocili, falli raffreddare e chiudili in un contenitore."]
         ] },
         { quando: "25 dicembre, sera: circa un'ora e mezza", voci: [
-          ["Palline di Natale", "Crema, montaggio e glassa. In frigo tutta la notte."],
+          ["Palline di Natale", "Crema, montaggio e glassa. Prima le 2 senza glutine, poi le altre. In frigo tutta la notte, separate."],
           ["Lessare uova e patate", "Uova sode con il guscio e patate per le corone, in frigo."],
           ["Polpettine", "Broccoli, impasto e palline già passate nel pangrattato. In frigo crude e coperte."],
           ["Cavolo e carote", "Tagliati, con il condimento in un vasetto a parte."],
@@ -292,6 +293,7 @@ window.HUB = {
         ] },
         { quando: "26 dicembre, mattina", voci: [
           ["Corona piccola senza glutine", "Per prima: montata e cotta prima di aprire la farina."],
+          ["Roselline senza glutine", "Subito dopo la corona piccola, sempre prima di aprire la farina. La pasta riposa 30 minuti."],
           ["Pasta allo zafferano", "Impasta e lasciala riposare 30 minuti."],
           ["Roselline", "Ripieno, stesura e forma, come nel reel. Se puoi fatti aiutare: è il lavoro più lungo."],
           ["Secondo", "Tempi della ricetta scelta: è ancora da decidere."],
@@ -305,8 +307,8 @@ window.HUB = {
           ["Condire le insalate", "Finocchi e arance, poi cavolo e carote."],
           ["Mazza frissa", "Per ultima, 20 minuti prima di servirla. Prima il pentolino con la farina di mais."],
           ["Hugo", "Bicchiere per bicchiere. Analcolico per le bambine."],
-          ["Primo", "Scalda il ragù, prepara il risotto della persona celiaca nel suo pentolino, poi cuoci le roselline."],
-          ["Dolce", "Tira fuori le palline 20 minuti prima. Per la persona celiaca il panettone senza glutine."]
+          ["Primo", "Scalda il ragù, cuoci prima le roselline senza glutine nella loro pentola, poi le altre."],
+          ["Dolce", "Tira fuori le palline 20 minuti prima. Le 2 senza glutine su un piattino loro."]
         ] }
       ],
       description: "Hugo, sette antipasti, roselline allo zafferano su ragù e palline di Natale al cioccolato. Con il contatore delle persone, le ricette di ogni piatto, le cose da fare giorno per giorno, la lista della spesa e l'attrezzatura.",
