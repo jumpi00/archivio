@@ -13,6 +13,7 @@
 30	<div><dt>Cooking</dt><dd>20 min</dd></div>
 31	<div><dt>Total</dt><dd>~30 min</dd></div>
 34	<h2>Ingredients</h2>
+34	<p class="glutine"><b>Gluten-free, if you check the labels.</b> Check the curry powder and coconut milk.</p>
 36	<p class="group">Rice</p>
 38	<li><span>Jasmine rice</span>{1}</li>
 39	<li><span>Water</span>{1}</li>
@@ -67,6 +68,7 @@
 30	<div><dt>Cocción</dt><dd>20 min</dd></div>
 31	<div><dt>Total</dt><dd>~30 min</dd></div>
 34	<h2>Ingredientes</h2>
+34	<p class="glutine"><b>Sin gluten, si compruebas las etiquetas.</b> Comprueba el curry en polvo y la leche de coco.</p>
 36	<p class="group">Arroz</p>
 38	<li><span>Arroz jazmín</span>{1}</li>
 39	<li><span>Agua</span>{1}</li>

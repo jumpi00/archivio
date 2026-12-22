@@ -12,6 +12,7 @@
 30	<div><dt>Diameter</dt><dd>~10 cm</dd></div>
 31	<div><dt>Time</dt><dd>20 min</dd></div>
 32	<div><dt>Heat</dt><dd>medium</dd></div>
+34	<p class="glutine"><b>Contains gluten.</b> It's in the flour. You can try the same weight of gluten-free baking mix: we haven't tried it. Check the baking powder too.</p>
 35	<h2>Ingredients</h2>
 37	<p class="resa">You'll get about <b><span data-conta="0.04">10</span> pancakes</b> of 10 cm (a 60 ml ladle each).</p>
 39	<li><span>Greek yogurt, full-fat or low-fat</span>{1}</li>
@@ -57,6 +58,7 @@
 30	<div><dt>Diámetro</dt><dd>~10 cm</dd></div>
 31	<div><dt>Tiempo</dt><dd>20 min</dd></div>
 32	<div><dt>Fuego</dt><dd>medio</dd></div>
+34	<p class="glutine"><b>Contiene gluten.</b> Está en la harina. Puedes probar la misma cantidad de mezcla sin gluten para repostería: no lo hemos probado. Comprueba también la levadura.</p>
 35	<h2>Ingredientes</h2>
 37	<p class="resa">Salen unas <b><span data-conta="0.04">10</span> tortitas</b> de 10 cm (un cacillo de 60 ml cada una).</p>
 39	<li><span>Yogur griego, entero o desnatado</span>{1}</li>

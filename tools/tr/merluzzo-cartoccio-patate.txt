@@ -11,6 +11,7 @@
 27	<div><dt>Time</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + thawing</span><span data-ver="diretto">~55 min</span></dd></div>
 28	<div><dt>Oven</dt><dd>200 °C</dd></div>
 29	<div><dt>Baking</dt><dd><span data-ver="surgelato fresco">20 min</span><span data-ver="diretto">30–35 min</span></dd></div>
+31	<p class="glutine"><b>Gluten-free.</b> Frozen cod must be plain, not breaded or floured.</p>
 32	<h2>Ingredients</h2>
 35	<li data-ver="surgelato diretto"><span>Frozen cod fillets</span>{1}</li>
 36	<li data-ver="fresco"><span>Fresh cod fillets</span>{1}</li>
@@ -55,6 +56,7 @@
 27	<div><dt>Tiempo</dt><dd><span data-ver="fresco">~40 min</span><span data-ver="surgelato">~40 min + descongelado</span><span data-ver="diretto">~55 min</span></dd></div>
 28	<div><dt>Horno</dt><dd>200 °C</dd></div>
 29	<div><dt>Cocción</dt><dd><span data-ver="surgelato fresco">20 min</span><span data-ver="diretto">30–35 min</span></dd></div>
+31	<p class="glutine"><b>Sin gluten.</b> El bacalao congelado debe ser al natural, sin rebozar ni enharinar.</p>
 32	<h2>Ingredientes</h2>
 35	<li data-ver="surgelato diretto"><span>Lomos de bacalao congelados</span>{1}</li>
 36	<li data-ver="fresco"><span>Lomos de bacalao frescos</span>{1}</li>

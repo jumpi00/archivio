@@ -36,6 +36,9 @@ ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; }
 ol.steps li { counter-increment: s; display: grid; grid-template-columns: 36px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 ol.steps li::before { content: counter(s, decimal-leading-zero); color: var(--c, var(--ink)); font-weight: 500; }
 
+/* avviso glutine, prima degli ingredienti: obbligatorio in ogni ricetta */
+.glutine { margin: 20px 0 0; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 12px; font-size: 14px; }
+.glutine b { display: block; font-weight: 500; }
 .note { border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; font-size: 14px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { font-size: 12px; padding: 1px 7px; border-radius: 5px; border: 1px solid var(--c, var(--ink2)); color: var(--c, var(--ink)); }

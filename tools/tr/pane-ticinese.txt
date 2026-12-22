@@ -11,6 +11,7 @@
 26	<div><dt>Time</dt><dd>~2 h 30</dd></div>
 27	<div><dt>Oven</dt><dd>220 → 200 °C</dd></div>
 30	<h2>Ingredients</h2>
+30	<p class="glutine"><b>Contains gluten.</b> It's in the flour, and here it gives the dough its structure: a straight swap won't do. For a gluten-free version use a bread and pizza mix, with the water amounts given on the pack.</p>
 32	<p class="group">Each loaf is made of 5 rolls of 85 g and weighs about 400 g once baked.</p>
 33	<p class="group">Dough</p>
 35	<li><span>Type 0 flour (11–12% protein) or Swiss Zopf flour</span>{1}</li>
@@ -58,6 +59,7 @@
 26	<div><dt>Tiempo</dt><dd>~2 h 30</dd></div>
 27	<div><dt>Horno</dt><dd>220 → 200 °C</dd></div>
 30	<h2>Ingredientes</h2>
+30	<p class="glutine"><b>Contiene gluten.</b> Está en la harina, y aquí da estructura a la masa: no basta con cambiarla. Para la versión sin gluten usa una mezcla para pan y pizza, con las cantidades de agua que indica el paquete.</p>
 32	<p class="group">Cada barra está hecha de 5 panecillos de 85 g y pesa unos 400 g una vez cocida.</p>
 33	<p class="group">Masa</p>
 35	<li><span>Harina 0 (11–12% de proteína) o harina para trenza suiza</span>{1}</li>

@@ -18,6 +18,7 @@
 41	<div><dt>Tin</dt><dd><span data-ver="originale">28×14 cm</span><span data-ver="alto">21×11.5×11 cm</span></dd></div>
 42	<div><dt>Rising</dt><dd>1 h + 1 h</dd></div>
 43	<div><dt>Oven</dt><dd><span data-ver="originale">30</span><span data-ver="alto">35</span> min · 180 °C</dd></div>
+45	<p class="glutine"><b>Contains gluten.</b> It's in the flour, and here it gives the dough its structure: a straight swap won't do. For a gluten-free version use a bread and pizza mix, with the water amounts given on the pack.</p>
 46	<h2>Ingredients</h2>
 48	<p class="group">Tangzhong</p>
 50	<li data-ver="originale"><span>Milk</span>{1}</li>
@@ -88,6 +89,7 @@
 41	<div><dt>Molde</dt><dd><span data-ver="originale">28×14 cm</span><span data-ver="alto">21×11,5×11 cm</span></dd></div>
 42	<div><dt>Levado</dt><dd>1 h + 1 h</dd></div>
 43	<div><dt>Horno</dt><dd><span data-ver="originale">30</span><span data-ver="alto">35</span> min · 180 °C</dd></div>
+45	<p class="glutine"><b>Contiene gluten.</b> Está en la harina, y aquí da estructura a la masa: no basta con cambiarla. Para la versión sin gluten usa una mezcla para pan y pizza, con las cantidades de agua que indica el paquete.</p>
 46	<h2>Ingredientes</h2>
 48	<p class="group">Tangzhong</p>
 50	<li data-ver="originale"><span>Leche</span>{1}</li>

@@ -15,6 +15,7 @@
 36	<div><dt>Tin</dt><dd>25×10 cm</dd></div>
 37	<div><dt>Baking</dt><dd>35–40 min</dd></div>
 38	<div><dt>Oven</dt><dd>190 → 180 °C</dd></div>
+40	<p class="glutine"><b>Contains gluten.</b> It's in the flour. You can try the same weight of gluten-free baking mix: we haven't tried it. Check the baking powder, chocolate chips and nuts too.</p>
 41	<h2>Ingredients</h2>
 44	<li><span>Ripe bananas (even with slightly blackened skins)</span>{1}</li>
 45	<li><span>Plain (00) flour</span>{1}</li>
@@ -73,6 +74,7 @@
 36	<div><dt>Molde</dt><dd>25×10 cm</dd></div>
 37	<div><dt>Cocción</dt><dd>35–40 min</dd></div>
 38	<div><dt>Horno</dt><dd>190 → 180 °C</dd></div>
+40	<p class="glutine"><b>Contiene gluten.</b> Está en la harina. Puedes probar la misma cantidad de mezcla sin gluten para repostería: no lo hemos probado. Comprueba también la levadura, las pepitas de chocolate y los frutos secos.</p>
 41	<h2>Ingredientes</h2>
 44	<li><span>Plátanos maduros (aunque tengan la piel algo ennegrecida)</span>{1}</li>
 45	<li><span>Harina de trigo 00</span>{1}</li>

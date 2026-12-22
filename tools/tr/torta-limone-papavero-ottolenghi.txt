@@ -13,6 +13,7 @@
 30	<div><dt>Baking</dt><dd>55–65 min</dd></div>
 31	<div><dt>Oven</dt><dd>165 °C, no fan</dd></div>
 34	<h2>Ingredients</h2>
+34	<p class="glutine"><b>Contains gluten.</b> It's in the flour. You can try the same weight of gluten-free baking mix: we haven't tried it. Check the baking powder and icing sugar too.</p>
 36	<p class="group">Cake</p>
 38	<li><span>Large eggs</span>{1}</li>
 39	<li><span>Caster sugar</span>{1}</li>
@@ -68,6 +69,7 @@
 30	<div><dt>Cocción</dt><dd>55–65 min</dd></div>
 31	<div><dt>Horno</dt><dd>165 °C estático</dd></div>
 34	<h2>Ingredientes</h2>
+34	<p class="glutine"><b>Contiene gluten.</b> Está en la harina. Puedes probar la misma cantidad de mezcla sin gluten para repostería: no lo hemos probado. Comprueba también la levadura y el azúcar glas.</p>
 36	<p class="group">Bizcocho</p>
 38	<li><span>Huevos grandes</span>{1}</li>
 39	<li><span>Azúcar blanco</span>{1}</li>

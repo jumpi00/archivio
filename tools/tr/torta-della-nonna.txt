@@ -8,6 +8,7 @@
 21	<div><dt>Tin</dt><dd>Ø 26 cm</dd></div>
 22	<div><dt>Pastry in the fridge</dt><dd>30 min</dd></div>
 23	<div><dt>Baking</dt><dd>50 min · 170 °C</dd></div>
+25	<p class="glutine"><b>Contains gluten.</b> It's in the flour for the pastry, the custard and the tin. You can try a gluten-free baking mix in the pastry and cornflour in the custard: we haven't tried it. Check the baking powder, vanilla powder and icing sugar too.</p>
 26	<h2>Ingredients</h2>
 28	<p class="group">Shortcrust pastry</p>
 30	<li><span>Plain (00) flour</span>{1}</li>
@@ -68,6 +69,7 @@
 21	<div><dt>Molde</dt><dd>Ø 26 cm</dd></div>
 22	<div><dt>Masa en la nevera</dt><dd>30 min</dd></div>
 23	<div><dt>Cocción</dt><dd>50 min · 170 °C</dd></div>
+25	<p class="glutine"><b>Contiene gluten.</b> Está en la harina de la masa, de la crema y del molde. Puedes probar una mezcla sin gluten para repostería en la masa y maicena en la crema: no lo hemos probado. Comprueba también la levadura, la vainillina y el azúcar glas.</p>
 26	<h2>Ingredientes</h2>
 28	<p class="group">Masa quebrada</p>
 30	<li><span>Harina de trigo 00</span>{1}</li>

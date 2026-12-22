@@ -9,6 +9,7 @@
 21	<div><dt>Cooking</dt><dd>~50 min</dd></div>
 22	<div><dt>Difficulty</dt><dd>Easy</dd></div>
 25	<h2>Ingredients</h2>
+25	<p class="glutine"><b>Contains gluten.</b> It's in the ditaloni: use a short gluten-free pasta and follow its cooking time. Check the stock cube too.</p>
 27	<p class="group">Base and herbs</p>
 29	<li><span>Extra virgin olive oil</span>{1}</li>
 30	<li><span>Garlic</span>{1}</li>
@@ -57,6 +58,7 @@
 21	<div><dt>Cocción</dt><dd>~50 min</dd></div>
 22	<div><dt>Dificultad</dt><dd>Fácil</dd></div>
 25	<h2>Ingredientes</h2>
+25	<p class="glutine"><b>Contiene gluten.</b> Está en los ditaloni: usa una pasta corta sin gluten y sigue su tiempo de cocción. Comprueba también la pastilla de caldo.</p>
 27	<p class="group">Sofrito y hierbas</p>
 29	<li><span>Aceite de oliva virgen extra</span>{1}</li>
 30	<li><span>Ajo</span>{1}</li>

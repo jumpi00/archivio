@@ -11,6 +11,7 @@
 26	<div><dt>Hydration</dt><dd>75%</dd></div>
 27	<div><dt>Time</dt><dd>~24 hours</dd></div>
 30	<h2>Ingredients</h2>
+30	<p class="glutine"><b>Contains gluten.</b> It's in the flour, and here it gives the dough its structure: a straight swap won't do. For a gluten-free version use a bread and pizza mix, with the water amounts given on the pack.</p>
 32	<p class="group">Dough</p>
 34	<li><span>Strong 0 or 00 flour (W 260–300)</span>{1}</li>
 35	<li><span>Cold water</span>{1}</li>
@@ -58,6 +59,7 @@
 26	<div><dt>Hidratación</dt><dd>75%</dd></div>
 27	<div><dt>Tiempo</dt><dd>~24 horas</dd></div>
 30	<h2>Ingredientes</h2>
+30	<p class="glutine"><b>Contiene gluten.</b> Está en la harina, y aquí da estructura a la masa: no basta con cambiarla. Para la versión sin gluten usa una mezcla para pan y pizza, con las cantidades de agua que indica el paquete.</p>
 32	<p class="group">Masa</p>
 34	<li><span>Harina 0 o 00 de fuerza (W 260–300)</span>{1}</li>
 35	<li><span>Agua fría</span>{1}</li>

@@ -9,6 +9,7 @@
 22	<div><dt>Hydration</dt><dd>70%</dd></div>
 23	<div><dt>Fridge</dt><dd>18–24 hours</dd></div>
 24	<div><dt>Oven</dt><dd>250–280 °C</dd></div>
+26	<p class="glutine"><b>Contains gluten.</b> It's in the flour and the semolina, and here they give the dough its structure: a straight swap won't do. For a gluten-free version use a bread and pizza mix, with the water amounts given on the pack.</p>
 27	<h2>Ingredients</h2>
 29	<p class="group">Dough</p>
 31	<li><span>Type 0 or 00 pizza flour, strong (W 300–350)</span>{1}</li>
@@ -61,6 +62,7 @@
 22	<div><dt>Hidratación</dt><dd>70%</dd></div>
 23	<div><dt>Nevera</dt><dd>18–24 horas</dd></div>
 24	<div><dt>Horno</dt><dd>250–280 °C</dd></div>
+26	<p class="glutine"><b>Contiene gluten.</b> Está en la harina y en la sémola, y aquí dan estructura a la masa: no basta con cambiarlas. Para la versión sin gluten usa una mezcla para pan y pizza, con las cantidades de agua que indica el paquete.</p>
 27	<h2>Ingredientes</h2>
 29	<p class="group">Masa</p>
 31	<li><span>Harina 0 o 00 para pizza, de fuerza (W 300–350)</span>{1}</li>

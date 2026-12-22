@@ -12,6 +12,7 @@
 26	<div><dt>Thickness</dt><dd>~1.5 cm</dd></div>
 27	<div><dt>Pieces</dt><dd id="pz">25</dd></div>
 30	<h2>Ingredients</h2>
+30	<p class="glutine"><b>Gluten-free, if you check the labels.</b> None of the ingredients contains flour. Check the desiccated coconut, chopped pistachios and cardamom.</p>
 31	<label class="field-label" for="pan">IKEA glass dish</label>
 33	<option value="1.25" data-pz="25">MIXTUR 27×18 cm · about 25 pieces</option>
 34	<option value="1.4" data-pz="28">FÖLJSAM 24.5×24.5 cm · about 28 pieces</option>
@@ -49,6 +50,7 @@
 26	<div><dt>Grosor</dt><dd>~1,5 cm</dd></div>
 27	<div><dt>Piezas</dt><dd id="pz">25</dd></div>
 30	<h2>Ingredientes</h2>
+30	<p class="glutine"><b>Sin gluten, si compruebas las etiquetas.</b> Ningún ingrediente lleva harina. Comprueba el coco rallado, el pistacho picado y el cardamomo.</p>
 31	<label class="field-label" for="pan">Fuente de vidrio IKEA</label>
 33	<option value="1.25" data-pz="25">MIXTUR 27×18 cm · unas 25 piezas</option>
 34	<option value="1.4" data-pz="28">FÖLJSAM 24,5×24,5 cm · unas 28 piezas</option>

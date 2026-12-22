@@ -12,6 +12,7 @@
 29	<div><dt>Baking</dt><dd>28–32 min</dd></div>
 30	<div><dt>Total</dt><dd>~1 h 30</dd></div>
 33	<h2>Ingredients</h2>
+33	<p class="glutine"><b>Contains gluten.</b> It's in the flour, and here it's what lets the dough rise and roll up: a straight swap won't do. For a gluten-free version, start from a recipe made for it.</p>
 34	<p class="group">Dough</p>
 36	<li><span>Plain (00) flour (plus a little extra)</span><span>530 g</span></li>
 37	<li><span>Instant dry yeast</span><span>14 g</span></li>
@@ -68,6 +69,7 @@
 29	<div><dt>Cocción</dt><dd>28–32 min</dd></div>
 30	<div><dt>Total</dt><dd>~1 h 30</dd></div>
 33	<h2>Ingredientes</h2>
+33	<p class="glutine"><b>Contiene gluten.</b> Está en la harina, y aquí es lo que permite que la masa suba y se enrolle: no basta con cambiarla. Para la versión sin gluten, parte de una receta pensada para ello.</p>
 34	<p class="group">Masa</p>
 36	<li><span>Harina de trigo 00 (y un poco más para añadir)</span><span>530 g</span></li>
 37	<li><span>Levadura seca instantánea</span><span>14 g</span></li>
