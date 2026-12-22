@@ -19,6 +19,7 @@
     description testo mostrato nel pannello di dettaglio
     tags        lista di etichette (servono per filtri e ricerca)
     soloIt      true se la pagina esiste solo in italiano (niente nome.en.html e nome.es.html)
+    senzaGlutine  facoltativo: indirizzo della versione senza glutine, secondo pulsante nel pannello
     passaggi    facoltativo: piano di cucina mostrato nel pannello, [{ quando: "24 dicembre", voci: [["Cosa", "dettaglio"]] }].
                 Le spunte sono le stesse della lista "Cose da fare" nella pagina (menu.js), se i nomi coincidono
     related     lista di id di altre voci collegate
@@ -276,6 +277,7 @@ window.HUB = {
       subtitle: "26 dicembre · 16 persone",
       date: "2026-12-21",
       url: "pagine/ricette/santo-stefano-2026.html",
+      senzaGlutine: "pagine/ricette/santo-stefano-2026-senza-glutine.html",
       soloIt: true,
       passaggi: [
         { quando: "24 dicembre: anticipare il più possibile", voci: [
@@ -322,6 +324,7 @@ window.HUB = {
       subtitle: "25 dicembre · 14 persone",
       date: "2026-12-21",
       url: "pagine/ricette/natale-2026.html",
+      senzaGlutine: "pagine/ricette/natale-2026-senza-glutine.html",
       soloIt: true,
       passaggi: [
         { quando: "24 dicembre: cucinare in anticipo", voci: [

@@ -248,6 +248,7 @@
       <a class="pill-btn primary" ${i.url ? `href="${esc(i.url)}"${ext ? ' target="_blank" rel="noopener"' : ""}` : 'aria-disabled="true"'}>
         ${ext ? ICON.open : ICON.arrow}${i.url ? (ext ? T({ it: "Apri link", en: "Open link", es: "Abrir enlace" }) : T({ it: "Apri pagina", en: "Open page", es: "Abrir página" })) : T({ it: "Pagina non ancora creata", en: "Page not created yet", es: "Página aún no creada" })}
       </a>
+      ${i.senzaGlutine ? `<a class="pill-btn primary" href="${esc(i.senzaGlutine)}">${ICON.arrow}${T({ it: "Apri pagina senza glutine", en: "Open gluten-free page", es: "Abrir página sin gluten" })}</a>` : ""}
       ${passaggiBlock(i)}
       ${rel.length ? `<h5>${T({ it: "Collegati", en: "Related", es: "Relacionadas" })}</h5>${rel.map(r => `
         <button class="rel" data-open="${esc(r.id)}">${ICON.arrow}<span>${esc(r.title)}<small>${esc([r.category, r.subtitle].filter(Boolean).join(" · "))}</small></span></button>`).join("")}` : ""}
