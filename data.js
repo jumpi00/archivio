@@ -335,7 +335,7 @@ window.HUB = {
           ["Sformati", "Montali con le patate ancora tiepide e cuocili già oggi, compreso quello delle bambine. Domani si scaldano e basta."],
           ["Lasagne grandi", "Besciamella e montaggio. In frigo coperte, crude."],
           ["Patè di fegatini", "Dopo il frullatore, pellicola a contatto e frigo: domani è più buono."],
-          ["Insalata russa", "Maionese, poi unisci le verdure quando sono fredde."],
+          ["Insalata russa", "Con la maionese pronta, quando le verdure sono fredde."],
           ["Mini pie", "Con il ragù ormai freddo. In frigo crude, si cuociono domani."],
           ["Crema al limone e crema al mascarpone", "In due ciotole coperte, in frigo."],
           ["Polenta e ricotta", "Taglia la polenta a quadrotti e metti la ricotta a scolare in frigo."],
