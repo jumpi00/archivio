@@ -166,6 +166,8 @@ ul.ingredients.check label { cursor: pointer; }
 .piatto .versioni { margin-bottom: 14px; }
 .piatto .group { margin-top: 18px; }
 .dosi { margin: 0 0 12px; font-size: 13px; color: var(--ink2); }
+.insieme { margin: 0 0 14px; padding: 10px 14px; border: 1.5px solid var(--ink); border-radius: 12px; font-size: 13px; break-inside: avoid; }
+.insieme b { font-weight: 500; }
 .liste-azioni { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 18px; margin-top: 10px; }
 .liste-azioni button { font: inherit; font-size: 13px; color: var(--ink); background: none; border: 0; padding: 4px 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 @media (max-width: 600px) { .voci div { grid-template-columns: 1fr; padding: 5px 0; } .menu .porzioni { gap: 6px; flex-wrap: nowrap; } .menu .porzioni .field-label { display: none; } .menu .stepper button { width: 36px; } .rapido { padding: 0 8px; font-size: 12px; white-space: nowrap; } }

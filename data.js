@@ -328,15 +328,15 @@ window.HUB = {
       soloIt: true,
       passaggi: [
         { quando: "24 dicembre: cucinare in anticipo", voci: [
-          ["Ragù", "Per primo, perché cuoce da solo. Fanne in più per le mini pie (circa 550 g) e lascialo raffreddare."],
+          ["Ragù", "Per primo, perché cuoce da solo. Uno solo per lasagne e pie: tieni da parte circa 600 g per le due pie e lascialo raffreddare."],
           ["Teglia piccola di lasagne senza glutine", "Besciamella con maizena, montata prima di aprire la farina. In frigo coperta, da cuocere domani."],
-          ["Mini pie senza glutine", "Formata nel suo stampino e messa in frigo cruda."],
+          ["Pie piccola senza glutine", "Montata nel suo stampo da 12 cm prima di aprire la farina. In frigo cruda."],
           ["Lessare patate, carote, piselli e uova", "Le patate degli sformati in una pentola con la buccia, il resto a cubetti per l'insalata russa."],
           ["Sformati", "Montali con le patate ancora tiepide e cuocili già oggi, compreso quello delle bambine. Domani si scaldano e basta."],
           ["Lasagne grandi", "Besciamella e montaggio. In frigo coperte, crude."],
           ["Patè di fegatini", "Dopo il frullatore, pellicola a contatto e frigo: domani è più buono."],
           ["Insalata russa", "Con la maionese pronta, quando le verdure sono fredde."],
-          ["Mini pie", "Con il ragù ormai freddo. In frigo crude, si cuociono domani."],
+          ["Pie grande", "Con il ragù ormai freddo. In frigo cruda e coperta, si cuoce domani."],
           ["Crema al limone e crema al mascarpone", "In due ciotole coperte, in frigo."],
           ["Polenta e ricotta", "Taglia la polenta a quadrotti e metti la ricotta a scolare in frigo."],
           ["Carne", "Quello che si può anticipare dipende dalla ricetta: è ancora da scegliere."],
@@ -347,7 +347,7 @@ window.HUB = {
           ["Carne in forno", "Tempi della ricetta scelta. Se hai un forno solo, decidi da qui l'orario di tutto il resto."],
           ["Mousse", "Ricotta e limone per i crostini, prosciutto e ricotta per le bambine."],
           ["Fagottini", "Prima quello senza glutine. Farciti e cotti stamattina: il giorno prima la sfoglia si ammorbidisce."],
-          ["Cuocere le mini pie", "Prima quella senza glutine, poi le altre, circa 25 minuti a 180 °C."],
+          ["Cuocere le pie", "Prima quella piccola senza glutine, circa 30 minuti a 180 °C. Poi la grande, 40-45 minuti."],
           ["Crostini di polenta", "Circa 15-20 minuti a 200 °C. Si farciscono all'ultimo."]
         ] },
         { quando: "25 dicembre, all'ultimo", voci: [
